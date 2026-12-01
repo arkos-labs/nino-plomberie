@@ -27,6 +27,62 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "groupe-de-securite-chauffe-eau-goutte-toulouse",
+    title: "Groupe de sécurité du chauffe-eau qui goutte à Toulouse : normal ou défaillant ?",
+    metaTitle: "Groupe de sécurité qui goutte Toulouse : que faire",
+    excerpt:
+      "Le groupe de sécurité de votre chauffe-eau goutte ? Un léger écoulement peut être normal, un goutte-à-goutte permanent non. Voici comment faire la différence à Toulouse.",
+    publishedAt: "2026-12-01",
+    category: "Entretien",
+    readTime: 4,
+    service: { slug: "chauffe-eau", label: "Chauffe-eau & Cumulus" },
+    content: `Sous le ballon d'eau chaude, un petit tuyau relié à une pièce en laiton laisse tomber de l'eau dans le siphon. Dans les appartements en copropriété de Toulouse comme dans les maisons de la métropole, cette scène inquiète beaucoup de propriétaires et de locataires. Cette pièce est le groupe de sécurité, et son écoulement n'est pas toujours le signe d'une panne. Tout dépend du moment où l'eau coule et de la quantité.
+
+## À quoi sert le groupe de sécurité
+
+Le groupe de sécurité se visse sur l'arrivée d'eau froide du chauffe-eau. Il remplit plusieurs fonctions :
+
+- il empêche l'eau chaude de refluer vers le réseau grâce à un clapet anti-retour ;
+- il permet de vidanger le ballon grâce à sa manette ;
+- il évacue l'excès de pression par une soupape de sécurité quand l'eau chauffe et se dilate.
+
+C'est donc un organe de sécurité : on ne le bouche jamais et on ne le retire pas, même si l'écoulement dérange.
+
+## Un écoulement normal pendant la chauffe
+
+Quand le chauffe-eau chauffe, l'eau se dilate et la pression monte dans le ballon. La soupape laisse alors échapper quelques gouttes, voire un petit filet, par le tuyau d'évacuation. Ce phénomène est normal s'il respecte ces trois conditions :
+
+- l'écoulement a lieu uniquement pendant la chauffe, puis s'arrête une fois l'eau à température ;
+- il reste modeste ;
+- il ne reprend pas en continu pendant des heures.
+
+Si votre installation fonctionne ainsi depuis des années, il n'y a probablement rien à faire. Vérifiez simplement que le tuyau d'évacuation reste dégagé, pente vers le siphon, sans coude écrasé ni bouchon.
+
+## Quand le goutte-à-goutte est anormal
+
+Méfiez-vous si l'eau coule en permanence, de jour comme de nuit, même quand le chauffe-eau est à l'arrêt, ou si le débit augmente avec le temps. Les causes les plus courantes sont :
+
+- **un calcaire déposé sur le siège de la soupape**, qui l'empêche de se refermer complètement ;
+- **une soupape usée** qui ne tient plus sa position fermée ;
+- **une pression d'arrivée trop élevée** sur le réseau de l'immeuble ou de la maison ;
+- **l'absence de vase d'expansion** ou un vase d'expansion défaillant, sur une installation qui en comporte un.
+
+Un groupe de sécurité qui goutte en continu use le chauffe-eau et fait tourner la facture d'eau et d'électricité, car de l'eau froide arrive sans cesse et doit être réchauffée.
+
+## Les gestes à essayer avant d'appeler
+
+1. **Manœuvrer la manette** : soulevez-la puis laissez-la retomber d'un coup sec, plusieurs fois de suite. L'eau s'écoule alors franchement et peut chasser un grain de calcaire coincé sur le siège. Prenez un seau si le siphon est loin et attention, l'eau peut être très chaude.
+2. **Observer ensuite** pendant quelques heures : si l'écoulement permanent a cessé, le problème venait sans doute d'un petit dépôt.
+3. **Répéter ce geste régulièrement** (une fois par mois est une habitude courante) : cela évite que le calcaire ne fige le mécanisme.
+4. **Ne jamais obstruer** l'orifice ou le tuyau d'évacuation : une soupape qui ne peut plus évacuer la pression rend le ballon dangereux.
+
+## Quand appeler un plombier
+
+Si le goutte-à-goutte continue après la manœuvre de la manette, si la manette est bloquée, si le raccord lui-même fuit ou si le ballon chauffe anormalement, faites appel à un professionnel. Il remplace le groupe de sécurité complet, contrôle la pression de l'installation et vérifie l'état du chauffe-eau. Ce remplacement est une intervention courante, qui ne doit pas se faire sans maîtriser la vidange du ballon et la remise en eau.
+
+Nino Plomberie, basé à Muret, intervient à Toulouse et dans toute la Haute-Garonne pour l'entretien, le dépannage et le remplacement de chauffe-eau, avec plus de 20 ans d'expérience et une garantie de 2 ans. Devis gratuit pour vos travaux, et disponibilité 24h/24 et 7j/7 en cas d'urgence : 06 50 57 96 20.`,
+  },
+  {
     slug: "robinet-mitigeur-qui-goutte-remplacer-toulouse",
     title: "Robinet ou mitigeur qui goutte à Toulouse : réparer ou remplacer ?",
     metaTitle: "Robinet qui goutte Toulouse : réparer ou remplacer",
