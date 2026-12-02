@@ -10,7 +10,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Varennes en combien de temps ?",
-        "text": "Pour rejoindre Varennes depuis Muret, j'emprunte l'A64 puis le périphérique sud-est vers le Lauragais, ou les départementales par Montgiscard et Baziège (D813 et D622) selon le trafic. Dès votre appel au 06 50 57 96 20 pour un dépannage plomberie à Varennes, je vous annonce mon heure d'arrivée réelle avant de partir.\n\nVoici le délai constaté pour arriver chez vous : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Varennes (31450)]`. En cas de fuite active, je vous guide au téléphone pour fermer la vanne d'arrêt générale dans votre garage ou au regard du compteur."
+        "text": "Pour rejoindre Varennes depuis Muret, j'emprunte l'A64 puis le périphérique sud-est vers le Lauragais, ou les départementales par Montgiscard et Baziège (D813 et D622) selon le trafic. Dès votre appel au 06 50 57 96 20 pour un dépannage plomberie à Varennes, je vous annonce mon heure d'arrivée réelle avant de partir.\n\nVoici le délai constaté pour arriver chez vous : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. En cas de fuite active, je vous guide au téléphone pour fermer la vanne d'arrêt générale dans votre garage ou au regard du compteur."
       },
       {
         "h2": "Les pannes les plus fréquentes à Varennes",
@@ -35,7 +35,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Varennes ?",
-        "text": "Je pose le diagnostic sur place et je vous remets un devis gratuit écrit avant le premier coup de clé. Aucune pièce n'est remplacée sans votre accord, et si la panne revient dans les 2 ans, je reviens sans vous refacturer.\n\nVoici mes repères tarifaires à Varennes : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et dépannage à Varennes]`.\n\nConsultez la grille complète sur ma page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que mes pages [plombier à Toulouse](/intervention/toulouse) et [plombier à Muret](/intervention/muret)."
+        "text": "Je pose le diagnostic sur place et je vous remets un devis gratuit écrit avant le premier coup de clé. Aucune pièce n'est remplacée sans votre accord, et si la panne revient dans les 2 ans, je reviens sans vous refacturer.\n\nVoici mes repères tarifaires à Varennes : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, dépannage courant à partir de 130 € TTC.\n\nConsultez la grille complète sur ma page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que mes pages [plombier à Toulouse](/intervention/toulouse) et [plombier à Muret](/intervention/muret)."
       },
       {
         "h2": "Questions fréquentes",
@@ -73,7 +73,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Lespinasse en combien de temps ?",
-        "text": "Pour rallier Lespinasse depuis Muret, la liaison est directe par l'A64 puis le périphérique ouest (A620) et la RD820 (route de Paris) en longeant Fenouillet et Saint-Jory. Dès votre appel au 06 50 57 96 20 pour un dépannage plomberie à Lespinasse, je vérifie la circulation sur la rocade et je vous communique mon heure d'arrivée exacte.\n\nVoici le délai moyen constaté : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Lespinasse (31150)]`. En cas de fuite importante, je vous explique immédiatement au téléphone comment isoler votre circuit d'eau pour protéger vos sols."
+        "text": "Pour rallier Lespinasse depuis Muret, la liaison est directe par l'A64 puis le périphérique ouest (A620) et la RD820 (route de Paris) en longeant Fenouillet et Saint-Jory. Dès votre appel au 06 50 57 96 20 pour un dépannage plomberie à Lespinasse, je vérifie la circulation sur la rocade et je vous communique mon heure d'arrivée exacte.\n\nVoici le délai moyen constaté : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. En cas de fuite importante, je vous explique immédiatement au téléphone comment isoler votre circuit d'eau pour protéger vos sols."
       },
       {
         "h2": "Les pannes les plus fréquentes à Lespinasse",
@@ -98,7 +98,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Lespinasse ?",
-        "text": "Je vous annonce toujours un tarif clair sur un devis gratuit écrit avant de sortir les outils. Vous validez le montant en toute transparence, et si la panne réapparaît dans les 2 ans sur l'élément réparé, je reviens chez vous à Lespinasse sans vous refacturer.\n\nVoici les repères tarifaires à Lespinasse : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et dépannage à Lespinasse]`.\n\nConsultez la grille complète sur ma page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que ma page [plombier à Toulouse](/intervention/toulouse)."
+        "text": "Je vous annonce toujours un tarif clair sur un devis gratuit écrit avant de sortir les outils. Vous validez le montant en toute transparence, et si la panne réapparaît dans les 2 ans sur l'élément réparé, je reviens chez vous à Lespinasse sans vous refacturer.\n\nVoici les repères tarifaires à Lespinasse : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, dépannage courant à partir de 130 € TTC.\n\nConsultez la grille complète sur ma page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que ma page [plombier à Toulouse](/intervention/toulouse)."
       },
       {
         "h2": "Questions fréquentes",
@@ -136,7 +136,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Mauvaisin en combien de temps ?",
-        "text": "Située entre la vallée de l'Ariège et le Lauragais près d'Auterive, Cintegabelle et Nailloux, la commune de Mauvaisin se rejoint depuis Muret par la D12 ou la D19 via Eaunes, Lagardelle-sur-Lèze et Venerque, puis Auterive (D820 / D25), sans aucun embouteillage toulousain. Dès votre appel au 06 50 57 96 20 pour un dépannage plomberie à Mauvaisin, je vous indique mon heure d'arrivée réelle.\n\nVoici le délai constaté depuis mon atelier : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Mauvaisin (31190)]`. En attendant mon arrivée, je vous guide au téléphone pour couper la vanne d'arrêt générale au compteur."
+        "text": "Située entre la vallée de l'Ariège et le Lauragais près d'Auterive, Cintegabelle et Nailloux, la commune de Mauvaisin se rejoint depuis Muret par la D12 ou la D19 via Eaunes, Lagardelle-sur-Lèze et Venerque, puis Auterive (D820 / D25), sans aucun embouteillage toulousain. Dès votre appel au 06 50 57 96 20 pour un dépannage plomberie à Mauvaisin, je vous indique mon heure d'arrivée réelle.\n\nVoici le délai constaté depuis mon atelier : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. En attendant mon arrivée, je vous guide au téléphone pour couper la vanne d'arrêt générale au compteur."
       },
       {
         "h2": "Les pannes les plus fréquentes à Mauvaisin",
@@ -161,7 +161,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Mauvaisin ?",
-        "text": "Avant de toucher à votre installation, j'effectue un diagnostic complet et je vous présente un devis gratuit écrit. Le prix est fixé à l'avance, et toutes mes réparations sont couvertes par une garantie de 2 ans pièces et main-d'œuvre : si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Mauvaisin : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et dépannage à Mauvaisin]`.\n\nConsultez la grille complète sur ma page [tarifs plombier à Muret et Toulouse](/tarifs) ainsi que ma page [plombier à Muret](/intervention/muret)."
+        "text": "Avant de toucher à votre installation, j'effectue un diagnostic complet et je vous présente un devis gratuit écrit. Le prix est fixé à l'avance, et toutes mes réparations sont couvertes par une garantie de 2 ans pièces et main-d'œuvre : si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Mauvaisin : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, dépannage courant à partir de 130 € TTC.\n\nConsultez la grille complète sur ma page [tarifs plombier à Muret et Toulouse](/tarifs) ainsi que ma page [plombier à Muret](/intervention/muret)."
       },
       {
         "h2": "Questions fréquentes",
@@ -199,7 +199,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Gratens en combien de temps ?",
-        "text": "Gratens est reliée très rapidement à mon atelier de Muret grâce à l'autoroute A64 (sortie 28 Capens / Noé ou sortie 29 Carbonne / Peyssies), puis quelques minutes sur la D3 ou la D48 par Bois-de-la-Pierre et Peyssies. Cet itinéraire autoroutier fluide me permet d'arriver chez vous bien plus vite qu'un dépanneur parti du centre de Toulouse.\n\nVoici le délai constaté pour arriver à Gratens : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Gratens (31430)]`. Dès votre appel au 06 50 57 96 20, je vous annonce mon heure d'arrivée exacte et les gestes pour fermer votre arrivée d'eau."
+        "text": "Gratens est reliée très rapidement à mon atelier de Muret grâce à l'autoroute A64 (sortie 28 Capens / Noé ou sortie 29 Carbonne / Peyssies), puis quelques minutes sur la D3 ou la D48 par Bois-de-la-Pierre et Peyssies. Cet itinéraire autoroutier fluide me permet d'arriver chez vous bien plus vite qu'un dépanneur parti du centre de Toulouse.\n\nVoici le délai constaté pour arriver à Gratens : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. Dès votre appel au 06 50 57 96 20, je vous annonce mon heure d'arrivée exacte et les gestes pour fermer votre arrivée d'eau."
       },
       {
         "h2": "Les pannes les plus fréquentes à Gratens",
@@ -224,7 +224,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Gratens ?",
-        "text": "Vous savez exactement ce que vous allez payer avant le début des travaux : j'établis un diagnostic sur place et je vous fais signer un devis gratuit écrit avant le premier coup de clé. Si la panne revient dans les 2 ans sur la pièce réparée, je reviens sans vous refacturer.\n\nVoici mes repères tarifaires à Gratens : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et dépannage à Gratens]`.\n\nRetrouvez l'ensemble des tarifs sur la page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que sur ma page [plombier à Muret](/intervention/muret) et la page [plombier dans le Muretain](/zones/muretain)."
+        "text": "Vous savez exactement ce que vous allez payer avant le début des travaux : j'établis un diagnostic sur place et je vous fais signer un devis gratuit écrit avant le premier coup de clé. Si la panne revient dans les 2 ans sur la pièce réparée, je reviens sans vous refacturer.\n\nVoici mes repères tarifaires à Gratens : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, dépannage courant à partir de 130 € TTC.\n\nRetrouvez l'ensemble des tarifs sur la page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que sur ma page [plombier à Muret](/intervention/muret) et la page [plombier dans le Muretain](/zones/muretain)."
       },
       {
         "h2": "Questions fréquentes",
@@ -262,7 +262,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Sabonnères en combien de temps ?",
-        "text": "Depuis mon atelier de Muret, je rejoins Sabonnères par des routes départementales roulantes et dégagées via Lherm et Saint-Clar-de-Rivière ou par Lamasquère, Saint-Lys et Bragayrac (D19, D43 et D3), totalement à l'écart des bouchons de la métropole toulousaine. Dès votre appel au 06 50 57 96 20 pour un dépannage plomberie à Sabonnères, je vous annonce mon heure d'arrivée réelle.\n\nVoici le délai constaté pour arriver chez vous : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Sabonnères (31370)]`. En cas de fuite importante, je vous guide par téléphone pour fermer votre compteur d'eau."
+        "text": "Depuis mon atelier de Muret, je rejoins Sabonnères par des routes départementales roulantes et dégagées via Lherm et Saint-Clar-de-Rivière ou par Lamasquère, Saint-Lys et Bragayrac (D19, D43 et D3), totalement à l'écart des bouchons de la métropole toulousaine. Dès votre appel au 06 50 57 96 20 pour un dépannage plomberie à Sabonnères, je vous annonce mon heure d'arrivée réelle.\n\nVoici le délai constaté pour arriver chez vous : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. En cas de fuite importante, je vous guide par téléphone pour fermer votre compteur d'eau."
       },
       {
         "h2": "Les pannes les plus fréquentes à Sabonnères",
@@ -287,7 +287,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Sabonnères ?",
-        "text": "Que vous m'appeliez pour une urgence ou pour un projet planifié à Sabonnères, je commence par établir un devis gratuit écrit sur place. Vous connaissez le prix exact avant que je ne commence à travailler, et ma garantie de 2 ans pièces et main-d'œuvre vous protège : si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Sabonnères : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et dépannage à Sabonnères]`.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que ma page [plombier à Muret](/intervention/muret)."
+        "text": "Que vous m'appeliez pour une urgence ou pour un projet planifié à Sabonnères, je commence par établir un devis gratuit écrit sur place. Vous connaissez le prix exact avant que je ne commence à travailler, et ma garantie de 2 ans pièces et main-d'œuvre vous protège : si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Sabonnères : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, dépannage courant à partir de 130 € TTC.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que ma page [plombier à Muret](/intervention/muret)."
       },
       {
         "h2": "Questions fréquentes",
@@ -325,7 +325,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier au Capitole en combien de temps ?",
-        "text": "Depuis mon atelier de Muret, je rejoins le centre de Toulouse par l'A64 puis l'avenue de Muret, les boulevards ou les quais de la Garonne jusqu'aux abords de la place du Capitole, d'Esquirol et de la place Wilson. Je connais les accès aux rues piétonnes à bornes et les zones de dépose autour du Capitole pour intervenir efficacement.\n\nVoici le délai moyen constaté : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Toulouse Capitole]`. Dès votre appel au 06 50 57 96 20, je vous indique mon heure d'arrivée réelle et comment couper votre vanne d'arrêt."
+        "text": "Depuis mon atelier de Muret, je rejoins le centre de Toulouse par l'A64 puis l'avenue de Muret, les boulevards ou les quais de la Garonne jusqu'aux abords de la place du Capitole, d'Esquirol et de la place Wilson. Je connais les accès aux rues piétonnes à bornes et les zones de dépose autour du Capitole pour intervenir efficacement.\n\nVoici le délai moyen constaté : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. Dès votre appel au 06 50 57 96 20, je vous indique mon heure d'arrivée réelle et comment couper votre vanne d'arrêt."
       },
       {
         "h2": "Les pannes les plus fréquentes au Capitole",
@@ -350,7 +350,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Toulouse Capitole ?",
-        "text": "Avec moi, le devis est gratuit et signé avant le premier coup de clé : vous connaissez le montant exact avant que je ne touche à vos tuyaux, et mes réparations sont garanties 2 ans.\n\nVoici mes repères tarifaires au Capitole : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et recherche de fuite à Toulouse Capitole]`.\n\nConsultez la grille détaillée sur la page [tarifs plombier à Muret et Toulouse](/tarifs) ou le [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse)."
+        "text": "Avec moi, le devis est gratuit et signé avant le premier coup de clé : vous connaissez le montant exact avant que je ne touche à vos tuyaux, et mes réparations sont garanties 2 ans.\n\nVoici mes repères tarifaires au Capitole : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC.\n\nConsultez la grille détaillée sur la page [tarifs plombier à Muret et Toulouse](/tarifs) ou le [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse)."
       },
       {
         "h2": "Questions fréquentes",
@@ -389,7 +389,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Jean-Jaurès en combien de temps ?",
-        "text": "Depuis Muret, je rejoins le quartier Jean-Jaurès par l'A64 puis les boulevards (boulevard de Strasbourg, boulevard Lazare-Carnot) et les allées Jean-Jaurès jusqu'au canal du Midi et la gare Matabiau. Dès votre appel au 06 50 57 96 20, je vous indique mon heure d'arrivée réelle en fonction de la circulation sur les boulevards.\n\nVoici le délai constaté pour intervenir à Jean-Jaurès : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Toulouse Jean-Jaurès]`. Avant mon arrivée, je vous aide par téléphone à repérer votre vanne d'arrêt privative, à couper l'eau et à prendre les photos utiles pour votre constat amiable."
+        "text": "Depuis Muret, je rejoins le quartier Jean-Jaurès par l'A64 puis les boulevards (boulevard de Strasbourg, boulevard Lazare-Carnot) et les allées Jean-Jaurès jusqu'au canal du Midi et la gare Matabiau. Dès votre appel au 06 50 57 96 20, je vous indique mon heure d'arrivée réelle en fonction de la circulation sur les boulevards.\n\nVoici le délai constaté pour intervenir à Jean-Jaurès : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. Avant mon arrivée, je vous aide par téléphone à repérer votre vanne d'arrêt privative, à couper l'eau et à prendre les photos utiles pour votre constat amiable."
       },
       {
         "h2": "Les pannes les plus fréquentes à Jean-Jaurès",
@@ -414,7 +414,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Toulouse Jean-Jaurès ?",
-        "text": "Pas de mauvaise surprise : je pose mon diagnostic sur place et vous validez un devis gratuit écrit avant le premier coup de clé. Mes réparations sont garanties 2 ans pièces et main-d'œuvre : si la panne réapparaît dans les deux ans, je reviens sans vous refacturer.\n\nVoici mes repères tarifaires à Jean-Jaurès : `[À CONFIRMER PAR NINO : ordres de prix déplacement, recherche de fuite et débouchage à Toulouse Jean-Jaurès]`.\n\nRetrouvez la grille complète sur la page [tarifs plombier à Muret et Toulouse](/tarifs) ainsi que ma page [plombier urgence à Toulouse](/services/urgence-plombier-toulouse)."
+        "text": "Pas de mauvaise surprise : je pose mon diagnostic sur place et vous validez un devis gratuit écrit avant le premier coup de clé. Mes réparations sont garanties 2 ans pièces et main-d'œuvre : si la panne réapparaît dans les deux ans, je reviens sans vous refacturer.\n\nVoici mes repères tarifaires à Jean-Jaurès : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC.\n\nRetrouvez la grille complète sur la page [tarifs plombier à Muret et Toulouse](/tarifs) ainsi que ma page [plombier urgence à Toulouse](/services/urgence-plombier-toulouse)."
       },
       {
         "h2": "Questions fréquentes",
@@ -453,7 +453,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier aux Minimes en combien de temps ?",
-        "text": "Depuis mon atelier de Muret, je rejoins le quartier des Minimes rapidement par l'A64 puis le périphérique ouest (A620) jusqu'aux sorties Ponts-Jumeaux ou Sesquières / Barrière de Paris, ce qui évite de traverser l'hypercentre toulousain. Dès votre appel au 06 50 57 96 20, je vous donne mon délai d'arrivée réel avant de partir.\n\nVoici le temps de trajet constaté vers Les Minimes : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Toulouse Les Minimes]`. En cas d'urgence, je vous guide par téléphone pour fermer votre arrivée d'eau au compteur ou dans la cave."
+        "text": "Depuis mon atelier de Muret, je rejoins le quartier des Minimes rapidement par l'A64 puis le périphérique ouest (A620) jusqu'aux sorties Ponts-Jumeaux ou Sesquières / Barrière de Paris, ce qui évite de traverser l'hypercentre toulousain. Dès votre appel au 06 50 57 96 20, je vous donne mon délai d'arrivée réel avant de partir.\n\nVoici le temps de trajet constaté vers Les Minimes : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. En cas d'urgence, je vous guide par téléphone pour fermer votre arrivée d'eau au compteur ou dans la cave."
       },
       {
         "h2": "Les pannes les plus fréquentes aux Minimes",
@@ -478,7 +478,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Toulouse Les Minimes ?",
-        "text": "Qu'il s'agisse d'un dépannage en urgence ou du chiffrage d'une salle de bain aux Minimes, le devis est gratuit et signé avant le début des travaux. Je coordonne toute la plomberie et les finitions avec un second professionnel de confiance, et tout mon travail est garanti 2 ans.\n\nVoici mes repères tarifaires aux Minimes : `[À CONFIRMER PAR NINO : ordres de prix déplacement, dépannage et budget plomberie rénovation salle de bain aux Minimes]`.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs) pour plus de détails."
+        "text": "Qu'il s'agisse d'un dépannage en urgence ou du chiffrage d'une salle de bain aux Minimes, le devis est gratuit et signé avant le début des travaux. Je coordonne toute la plomberie et les finitions avec un second professionnel de confiance, et tout mon travail est garanti 2 ans.\n\nVoici mes repères tarifaires aux Minimes : déplacement et diagnostic à 130 € TTC, rénovation de salle de bain à partir de 5 000 € TTC, sur devis, dépannage courant à partir de 130 € TTC.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs) pour plus de détails."
       },
       {
         "h2": "Questions fréquentes",
@@ -517,7 +517,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Purpan en combien de temps ?",
-        "text": "Purpan est l'un des secteurs toulousains les plus rapides d'accès depuis mon atelier de Muret : je prends directement l'A64 puis la bifurcation vers le périphérique ouest (A620 / A624, sortie Purpan / CHU / Cartoucherie) sans traverser la ville. Dès votre appel au 06 50 57 96 20, je vous confirme mon heure d'arrivée réelle.\n\nVoici le délai constaté pour rejoindre Purpan : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Toulouse Purpan]`. Si vous travaillez en horaires décalés au CHU ou dans l'aéronautique, je m'adapte aussi à vos créneaux."
+        "text": "Purpan est l'un des secteurs toulousains les plus rapides d'accès depuis mon atelier de Muret : je prends directement l'A64 puis la bifurcation vers le périphérique ouest (A620 / A624, sortie Purpan / CHU / Cartoucherie) sans traverser la ville. Dès votre appel au 06 50 57 96 20, je vous confirme mon heure d'arrivée réelle.\n\nVoici le délai constaté pour rejoindre Purpan : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. Si vous travaillez en horaires décalés au CHU ou dans l'aéronautique, je m'adapte aussi à vos créneaux."
       },
       {
         "h2": "Les pannes les plus fréquentes à Purpan",
@@ -542,7 +542,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Toulouse Purpan ?",
-        "text": "Que vous soyez propriétaire ou locataire à Purpan, je vérifie votre installation et je vous remets un devis gratuit écrit avant le premier coup de clé. Je ne remplace que ce qui est réellement défectueux, avec une garantie de 2 ans.\n\nVoici mes repères tarifaires à Purpan : `[À CONFIRMER PAR NINO : ordres de prix déplacement, dépannage chauffe-eau et débouchage à Toulouse Purpan]`.\n\nConsultez la grille complète sur la page [tarifs plombier à Muret et Toulouse](/tarifs) ou la page [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse)."
+        "text": "Que vous soyez propriétaire ou locataire à Purpan, je vérifie votre installation et je vous remets un devis gratuit écrit avant le premier coup de clé. Je ne remplace que ce qui est réellement défectueux, avec une garantie de 2 ans.\n\nVoici mes repères tarifaires à Purpan : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, chauffe-eau 200 L posé de 650 à 1 100 € TTC.\n\nConsultez la grille complète sur la page [tarifs plombier à Muret et Toulouse](/tarifs) ou la page [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse)."
       },
       {
         "h2": "Questions fréquentes",
@@ -581,7 +581,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Rangueil en combien de temps ?",
-        "text": "Depuis Muret, Rangueil est directement accessible par l'A64 puis le périphérique sud (A620, sorties Empalot, Saint-Agne ou Rangueil / Université Paul-Sabatier) en une ligne droite autoroutière. Dès votre appel au 06 50 57 96 20, je vous indique mon heure d'arrivée réelle.\n\nVoici le délai constaté pour rejoindre Rangueil : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Toulouse Rangueil]`. Que vous soyez étudiant locataire, propriétaire bailleur ou résident en maison individuelle, je vous guide au téléphone pour couper l'eau immédiatement."
+        "text": "Depuis Muret, Rangueil est directement accessible par l'A64 puis le périphérique sud (A620, sorties Empalot, Saint-Agne ou Rangueil / Université Paul-Sabatier) en une ligne droite autoroutière. Dès votre appel au 06 50 57 96 20, je vous indique mon heure d'arrivée réelle.\n\nVoici le délai constaté pour rejoindre Rangueil : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. Que vous soyez étudiant locataire, propriétaire bailleur ou résident en maison individuelle, je vous guide au téléphone pour couper l'eau immédiatement."
       },
       {
         "h2": "Les pannes les plus fréquentes à Rangueil",
@@ -606,7 +606,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Toulouse Rangueil ?",
-        "text": "En location comme en résidence principale à Rangueil, la clarté du devis évite tout malentendu. Je vous présente un devis gratuit écrit avant le premier coup de clé, et ma facture précise l'origine exacte de la panne (joint d'entretien locatif ou vétusté à la charge du propriétaire). Toutes mes réparations sont garanties 2 ans.\n\nVoici mes repères tarifaires à Rangueil : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et dépannage chauffe-eau à Toulouse Rangueil]`.\n\nConsultez la grille complète sur ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "En location comme en résidence principale à Rangueil, la clarté du devis évite tout malentendu. Je vous présente un devis gratuit écrit avant le premier coup de clé, et ma facture précise l'origine exacte de la panne (joint d'entretien locatif ou vétusté à la charge du propriétaire). Toutes mes réparations sont garanties 2 ans.\n\nVoici mes repères tarifaires à Rangueil : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, chauffe-eau 200 L posé de 650 à 1 100 € TTC.\n\nConsultez la grille complète sur ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       },
       {
         "h2": "Questions fréquentes",
@@ -645,7 +645,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Saint-Cyprien en combien de temps ?",
-        "text": "Situé sur la rive gauche de la Garonne, le quartier Saint-Cyprien est directement accessible depuis mon atelier de Muret par l'A64 puis l'avenue de Muret et la Croix-de-Pierre, ou par la sortie Fontaine-Lestang / Arènes sans même avoir à franchir les ponts vers l'hypercentre. Dès votre appel au 06 50 57 96 20, je vous indique mon heure d'arrivée réelle.\n\nVoici le délai constaté pour arriver à Saint-Cyprien : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Toulouse Saint-Cyprien]`. En cas de fuite active en appartement, je vous guide au téléphone pour couper l'eau avant mon arrivée."
+        "text": "Situé sur la rive gauche de la Garonne, le quartier Saint-Cyprien est directement accessible depuis mon atelier de Muret par l'A64 puis l'avenue de Muret et la Croix-de-Pierre, ou par la sortie Fontaine-Lestang / Arènes sans même avoir à franchir les ponts vers l'hypercentre. Dès votre appel au 06 50 57 96 20, je vous indique mon heure d'arrivée réelle.\n\nVoici le délai constaté pour arriver à Saint-Cyprien : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. En cas de fuite active en appartement, je vous guide au téléphone pour couper l'eau avant mon arrivée."
       },
       {
         "h2": "Les pannes les plus fréquentes à Saint-Cyprien",
@@ -670,7 +670,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Toulouse Saint-Cyprien ?",
-        "text": "Avant d'ouvrir une trappe ou de démonter un siphon à Saint-Cyprien, je vous explique l'origine de la panne et je vous remets un devis gratuit écrit. Vous signez le tarif avant le début des travaux, et mes réparations bénéficient d'une garantie de 2 ans pièces et main-d'œuvre.\n\nVoici mes repères tarifaires à Saint-Cyprien : `[À CONFIRMER PAR NINO : ordres de prix déplacement, recherche de fuite et débouchage à Toulouse Saint-Cyprien]`.\n\nConsultez la grille complète sur ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Avant d'ouvrir une trappe ou de démonter un siphon à Saint-Cyprien, je vous explique l'origine de la panne et je vous remets un devis gratuit écrit. Vous signez le tarif avant le début des travaux, et mes réparations bénéficient d'une garantie de 2 ans pièces et main-d'œuvre.\n\nVoici mes repères tarifaires à Saint-Cyprien : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC.\n\nConsultez la grille complète sur ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       },
       {
         "h2": "Questions fréquentes",
@@ -709,7 +709,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier aux Carmes en combien de temps ?",
-        "text": "Pour rejoindre Les Carmes depuis mon atelier de Muret, l'accès est direct par l'A64 puis l'avenue de Muret, le pont Saint-Michel, la place du Salin et la rue du Languedoc, sans traverser le nord de Toulouse. Dès votre appel au 06 50 57 96 20, je vous annonce mon heure d'arrivée réelle en tenant compte des accès du centre historique.\n\nVoici le délai constaté pour arriver aux Carmes : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Toulouse Les Carmes]`. En attendant mon arrivée, je vous indique comment fermer votre robinet d'arrêt sans forcer."
+        "text": "Pour rejoindre Les Carmes depuis mon atelier de Muret, l'accès est direct par l'A64 puis l'avenue de Muret, le pont Saint-Michel, la place du Salin et la rue du Languedoc, sans traverser le nord de Toulouse. Dès votre appel au 06 50 57 96 20, je vous annonce mon heure d'arrivée réelle en tenant compte des accès du centre historique.\n\nVoici le délai constaté pour arriver aux Carmes : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. En attendant mon arrivée, je vous indique comment fermer votre robinet d'arrêt sans forcer."
       },
       {
         "h2": "Les pannes les plus fréquentes aux Carmes",
@@ -734,7 +734,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Toulouse Les Carmes ?",
-        "text": "Aux Carmes comme partout à Toulouse, c'est moi qui viens, je pose le diagnostic et je vous fais signer un devis gratuit écrit avant le premier coup de clé. Si la panne revient dans les 2 ans, je reviens sans vous refacturer.\n\nVoici mes repères tarifaires aux Carmes : `[À CONFIRMER PAR NINO : ordres de prix déplacement, recherche de fuite et dépannage aux Carmes]`.\n\nRetrouvez la grille complète sur ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Aux Carmes comme partout à Toulouse, c'est moi qui viens, je pose le diagnostic et je vous fais signer un devis gratuit écrit avant le premier coup de clé. Si la panne revient dans les 2 ans, je reviens sans vous refacturer.\n\nVoici mes repères tarifaires aux Carmes : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, dépannage courant à partir de 130 € TTC.\n\nRetrouvez la grille complète sur ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       },
       {
         "h2": "Questions fréquentes",
@@ -773,7 +773,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier aux Arènes en combien de temps ?",
-        "text": "Le quartier des Arènes se situe directement au débouché de l'autoroute A64 en venant de mon atelier de Muret (sortie Croix-de-Pierre / Cépière / Fontaine-Lestang par le boulevard Déodat-de-Séverac). C'est l'un des quartiers de Toulouse que je rejoins le plus rapidement, de jour comme de nuit.\n\nVoici le délai constaté pour arriver aux Arènes : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Toulouse Les Arènes]`. Dès votre appel au 06 50 57 96 20, je vous confirme mon heure d'arrivée exacte et je vous guide pour fermer votre arrivée d'eau."
+        "text": "Le quartier des Arènes se situe directement au débouché de l'autoroute A64 en venant de mon atelier de Muret (sortie Croix-de-Pierre / Cépière / Fontaine-Lestang par le boulevard Déodat-de-Séverac). C'est l'un des quartiers de Toulouse que je rejoins le plus rapidement, de jour comme de nuit.\n\nVoici le délai constaté pour arriver aux Arènes : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. Dès votre appel au 06 50 57 96 20, je vous confirme mon heure d'arrivée exacte et je vous guide pour fermer votre arrivée d'eau."
       },
       {
         "h2": "Les pannes les plus fréquentes aux Arènes",
@@ -798,7 +798,7 @@ export const zoneBatch4: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Toulouse Les Arènes ?",
-        "text": "Chaque intervention aux Arènes commence par un diagnostic précis et un devis gratuit signé avant le premier coup de clé. Aucune réparation n'est lancée sans votre accord, et ma garantie de 2 ans pièces et main-d'œuvre s'applique à tous mes travaux : si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici mes repères tarifaires aux Arènes : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et dépannage à Toulouse Les Arènes]`.\n\nConsultez la grille complète sur la page [tarifs plombier à Muret et Toulouse](/tarifs) ou le [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse)."
+        "text": "Chaque intervention aux Arènes commence par un diagnostic précis et un devis gratuit signé avant le premier coup de clé. Aucune réparation n'est lancée sans votre accord, et ma garantie de 2 ans pièces et main-d'œuvre s'applique à tous mes travaux : si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici mes repères tarifaires aux Arènes : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, dépannage courant à partir de 130 € TTC.\n\nConsultez la grille complète sur la page [tarifs plombier à Muret et Toulouse](/tarifs) ou le [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse)."
       },
       {
         "h2": "Questions fréquentes",

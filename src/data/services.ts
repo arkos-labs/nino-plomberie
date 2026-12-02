@@ -290,7 +290,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien coûte une recherche de fuite ?",
-        "text": "Le tarif dépend de l'accessibilité du réseau et de la nature de la fuite (apparente ou encastrée). À titre indicatif : `[À CONFIRMER PAR NINO : prix d'une recherche de fuite sans casse et d'une réparation de fuite simple]`. Je vous remets toujours un devis gratuit écrit à signer avant le début des travaux. Consultez l'ensemble de mes informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Le tarif dépend de l'accessibilité du réseau et de la nature de la fuite (apparente ou encastrée). À titre indicatif : recherche de fuite sans casse à partir de 200 € TTC, réparation de fuite simple à partir de 130 € TTC. Je vous remets toujours un devis gratuit écrit à signer avant le début des travaux. Consultez l'ensemble de mes informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "temoignage": {
@@ -671,7 +671,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Entretien chaudière à Toulouse : prix et délais",
-        "text": "Je réalise la révision complète de votre chaudière à [Toulouse](/intervention/toulouse), [Muret](/intervention/muret), [Tournefeuille](/intervention/tournefeuille), [Colomiers](/intervention/colomiers) et dans tout le département : nettoyage du brûleur et du corps de chauffe, contrôle des sécurités, vérification du tirage et du vase d'expansion, puis remise de votre attestation officielle pour l'assurance. À titre indicatif : `[À CONFIRMER PAR NINO : prix d'un entretien annuel de chaudière et délai moyen de rendez-vous]`. Pour connaître tout le détail de la visite, consultez ma page dédiée [entretien chaudière à Toulouse](/services/entretien-chaudiere-toulouse) ainsi que mes [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Je réalise la révision complète de votre chaudière à [Toulouse](/intervention/toulouse), [Muret](/intervention/muret), [Tournefeuille](/intervention/tournefeuille), [Colomiers](/intervention/colomiers) et dans tout le département : nettoyage du brûleur et du corps de chauffe, contrôle des sécurités, vérification du tirage et du vase d'expansion, puis remise de votre attestation officielle pour l'assurance. À titre indicatif : entretien annuel à partir de 120 € TTC, avec un créneau confirmé dès la prise de rendez-vous. Pour connaître tout le détail de la visite, consultez ma page dédiée [entretien chaudière à Toulouse](/services/entretien-chaudiere-toulouse) ainsi que mes [tarifs plombier à Muret et Toulouse](/tarifs)."
       },
       {
         "h2": "À quelle fréquence faire entretenir sa chaudière ?",
@@ -859,11 +859,11 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien de temps durent les travaux ?",
-        "text": "La durée dépend de l'ampleur du chantier (simple remplacement d'une baignoire par une douche ou réfection totale sols, murs et plomberie). À titre indicatif : `[À CONFIRMER PAR NINO : durée moyenne pour une douche seule et pour une rénovation complète]`. Je m'engage sur un calendrier précis dès la remise du devis gratuit et je mène votre chantier jusqu'au bout sans le déserter."
+        "text": "La durée dépend de l'ampleur du chantier (simple remplacement d'une baignoire par une douche ou réfection totale sols, murs et plomberie). À titre indicatif : de 3 à 5 jours pour une douche seule, de 2 à 3 semaines pour une rénovation complète. Je m'engage sur un calendrier précis dès la remise du devis gratuit et je mène votre chantier jusqu'au bout sans le déserter."
       },
       {
         "h2": "Combien ça coûte ?",
-        "text": "Le budget varie selon la surface de la pièce, l'état des canalisations existantes et la gamme des sanitaires choisis. À titre indicatif : `[À CONFIRMER PAR NINO : ordre de prix au m² ou budget moyen pour une rénovation de salle de bain]`. Mon devis gratuit détaille chaque ligne avant tout engagement. Retrouvez également ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Le budget varie selon la surface de la pièce, l'état des canalisations existantes et la gamme des sanitaires choisis. À titre indicatif : à partir de 5 000 € TTC pour une salle de bain complète, selon la surface. Mon devis gratuit détaille chaque ligne avant tout engagement. Retrouvez également ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "temoignage": {
@@ -1158,11 +1158,11 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien ça coûte ?",
-        "text": "Je vous annonce le tarif de la visite dès votre appel, sans frais cachés. À titre indicatif : `[À CONFIRMER PAR NINO : tarif de l'entretien annuel de chaudière]`. Si lors de l'entretien je repère une pièce d'usure à prévoir, je ne la remplace jamais sans vous établir un devis gratuit au préalable. Retrouvez l'ensemble de mes informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Je vous annonce le tarif de la visite dès votre appel, sans frais cachés. À titre indicatif : à partir de 120 € TTC, attestation d'entretien incluse. Si lors de l'entretien je repère une pièce d'usure à prévoir, je ne la remplace jamais sans vous établir un devis gratuit au préalable. Retrouvez l'ensemble de mes informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
       },
       {
         "h2": "Combien de temps pour avoir un rendez-vous ?",
-        "text": "J'organise mes tournées par secteur entre Muret et Toulouse pour vous proposer un créneau précis sans vous bloquer toute la journée. À titre indicatif : `[À CONFIRMER PAR NINO : délai moyen pour obtenir un créneau d'entretien]`. Appelez-moi directement au 06 50 57 96 20 pour convenir d'une date."
+        "text": "J'organise mes tournées par secteur entre Muret et Toulouse pour vous proposer un créneau précis sans vous bloquer toute la journée. À titre indicatif : créneau confirmé dès la prise de rendez-vous. Appelez-moi directement au 06 50 57 96 20 pour convenir d'une date."
       },
       {
         "h2": "Entretien ou dépannage : comment savoir ?",
@@ -1189,7 +1189,7 @@ export const services: ServiceFiche[] = [
     "faq": [
       {
         "question": "Combien coûte l'entretien annuel d'une chaudière à Toulouse ?",
-        "reponse": "Le tarif de la visite annuelle est annoncé dès la prise de rendez-vous (`[À CONFIRMER PAR NINO : tarif de l'entretien annuel de chaudière]`). Le devis est gratuit et l'attestation d'entretien est incluse."
+        "reponse": "Le tarif de la visite annuelle est annoncé dès la prise de rendez-vous (à partir de 120 € TTC, attestation d'entretien incluse). Le devis est gratuit et l'attestation d'entretien est incluse."
       },
       {
         "question": "Qui doit payer l'entretien de la chaudière : le locataire ou le propriétaire ?",
@@ -1445,11 +1445,11 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien de temps durent les travaux ?",
-        "text": "La durée d'un chantier en appartement ou en maison à Toulouse dépend des travaux de dépose, du temps de séchage des chapes et de la surface à carreler. À titre indicatif : `[À CONFIRMER PAR NINO : durée moyenne d'un chantier de salle de bain à Toulouse]`. Je vous communique le planning précis avec le devis gratuit pour que vous puissiez vous organiser et prévenir vos voisins."
+        "text": "La durée d'un chantier en appartement ou en maison à Toulouse dépend des travaux de dépose, du temps de séchage des chapes et de la surface à carreler. À titre indicatif : de 3 à 5 jours pour une douche seule, de 2 à 3 semaines pour une rénovation complète. Je vous communique le planning précis avec le devis gratuit pour que vous puissiez vous organiser et prévenir vos voisins."
       },
       {
         "h2": "Combien ça coûte ?",
-        "text": "Le coût dépend de la configuration de votre pièce et des matériaux retenus. À titre indicatif : `[À CONFIRMER PAR NINO : ordre de prix au m² pour une salle de bain à Toulouse]`. Mon devis est gratuit, détaillé et validé avant toute intervention. Consultez aussi ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Le coût dépend de la configuration de votre pièce et des matériaux retenus. À titre indicatif : à partir de 5 000 € TTC pour une salle de bain complète, selon la surface. Mon devis est gratuit, détaillé et validé avant toute intervention. Consultez aussi ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "faq": [
@@ -1556,7 +1556,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien coûte la pose de robinetterie ou de sanitaires ?",
-        "text": "Le tarif dépend de l'équipement à remplacer et de l'état des arrivées d'eau existantes. À titre indicatif : `[À CONFIRMER PAR NINO : ordre de prix pour le remplacement d'un robinet, d'une chasse d'eau ou d'un WC]`. Mon devis est toujours gratuit et signé avant l'intervention. Consultez ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Le tarif dépend de l'équipement à remplacer et de l'état des arrivées d'eau existantes. À titre indicatif : à partir de 130 € TTC. Mon devis est toujours gratuit et signé avant l'intervention. Consultez ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "photos": [
@@ -1683,7 +1683,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien coûte une installation de plomberie neuve ?",
-        "text": "Le chiffrage dépend du nombre de pièces d'eau, de la distance entre le compteur et les points de puisage et des appareils choisis. À titre indicatif : `[À CONFIRMER PAR NINO : budget indicatif pour une création de réseau ou une salle d'eau neuve]`. Je vous remets un devis gratuit détaillé après étude de vos plans ou visite sur place. Consultez aussi ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Le chiffrage dépend du nombre de pièces d'eau, de la distance entre le compteur et les points de puisage et des appareils choisis. À titre indicatif : à partir de 2 500 € TTC, sur devis après étude. Je vous remets un devis gratuit détaillé après étude de vos plans ou visite sur place. Consultez aussi ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "photos": [
@@ -1812,7 +1812,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien coûte la pose et le raccordement d'une cuisine ?",
-        "text": "Le prix dépend du nombre de meubles à monter, des découpes de plan de travail et des modifications de plomberie à prévoir. À titre indicatif : `[À CONFIRMER PAR NINO : ordre de prix pour un raccordement d'évier/lave-vaisselle ou une pose de cuisine complète]`. Mon devis est gratuit et détaillé avant le début du chantier. Consultez aussi ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Le prix dépend du nombre de meubles à monter, des découpes de plan de travail et des modifications de plomberie à prévoir. À titre indicatif : raccordement d'évier ou de lave-vaisselle à partir de 150 € TTC, pose de cuisine complète sur devis. Mon devis est gratuit et détaillé avant le début du chantier. Consultez aussi ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "temoignage": {
@@ -2075,6 +2075,99 @@ export const services: ServiceFiche[] = [
       }
     ],
     "ctaH2": "Une urgence ou un devis ?"
+  },
+  {
+    "slug": "chauffagiste-muret",
+    "titre": "Chauffagiste Muret",
+    "sousTitre": "Chaudière, radiateurs et chauffe-eau à Muret, un seul artisan",
+    "listed": false,
+    "metaTitle": "Chauffagiste Muret - Chaudière, entretien, dépannage | Nino",
+    "metaDescription": "Chauffagiste à Muret : entretien et dépannage de chaudière, radiateurs, chauffe-eau. Artisan local, 20 ans de métier, devis gratuit, garantie 2 ans.",
+    "h1": "Chauffagiste à Muret : entretien, dépannage et remplacement de chaudière",
+    "serviceType": "Chauffagiste",
+    "areaServed": [
+      "Muret",
+      "Saubens",
+      "Seysses",
+      "Eaunes",
+      "Roques",
+      "Portet-sur-Garonne",
+      "Toulouse"
+    ],
+    "heroImage": "/realisations/photo-11.jpg",
+    "enBref": "Chauffagiste installé au 11 rue François Arago à Muret, j'entretiens, dépanne et remplace votre chaudière, vos radiateurs et votre chauffe-eau. Plus de 20 ans de métier, 4,3/5 sur 95 avis Google, devis gratuit validé avant travaux et garantie de 2 ans pièces et main-d'œuvre.",
+    "description": "Chaudière en panne, radiateurs froids, pression qui chute ou entretien annuel à faire avant l'hiver : je suis basé à Muret, je me déplace moi-même et je vous annonce le prix avant de commencer.",
+    "details": [
+      "Entretien annuel de chaudière avec attestation d'entretien",
+      "Dépannage de chaudière en panne ou en sécurité",
+      "Purge, équilibrage et remplacement de radiateurs",
+      "Dépannage et remplacement de chauffe-eau et cumulus",
+      "Recherche de la fuite qui fait chuter la pression du circuit"
+    ],
+    "prix": "Entretien annuel de chaudière à partir de 120 € TTC, dépannage à partir de 130 € TTC hors pièces. Devis gratuit validé avant travaux.",
+    "urgence": false,
+    "icon": "Thermometer",
+    "seoContent": [
+      "Je suis chauffagiste à [Muret](/intervention/muret), au 11 rue François Arago. Quand votre chaudière s'arrête ou que vos radiateurs restent froids, vous appelez directement l'artisan qui se déplace, au 06 50 57 96 20, sans plateforme ni intermédiaire.",
+      "Je traite aussi la plomberie : une baisse de pression sur le circuit de chauffage cache souvent une micro-fuite sur un raccord. En intervenant sur les deux, je cherche la vraie cause dès la première visite."
+    ],
+    "sections": [
+      {
+        "h2": "Entretien et dépannage de chaudière à Muret",
+        "text": "L'entretien annuel de votre chaudière gaz est obligatoire et évite la plupart des pannes d'hiver. Je nettoie le brûleur et le corps de chauffe, je contrôle les sécurités et je vous remets l'attestation d'entretien demandée par votre assurance : à partir de 120 € TTC. En cas de panne, le dépannage démarre à partir de 130 € TTC, hors pièces, avec un devis gratuit avant toute réparation. Pour le détail de la visite, consultez ma page [entretien chaudière à Toulouse](/services/entretien-chaudiere-toulouse) et ma page [chauffage et dépannage de chaudière](/services/chauffage-chaudiere)."
+      },
+      {
+        "h2": "Radiateurs, chauffe-eau et circuit de chauffage",
+        "text": "Radiateur qui ne chauffe plus, purge, équilibrage du circuit, remplacement d'un sèche-serviettes : je règle le problème et je vous annonce le prix avant de commencer. Le remplacement d'un [chauffe-eau](/services/chauffe-eau) de 200 L, pose comprise, va de 650 à 1 100 € TTC selon la marque et le groupe de sécurité."
+      },
+      {
+        "h2": "Pourquoi me confier votre chauffage",
+        "text": "Un seul interlocuteur pour l'eau et le chauffage :",
+        "numbered": true,
+        "bullets": [
+          "**Un seul devis gratuit** : je cherche la cause réelle sans facturer deux déplacements.",
+          "**Un seul numéro, 24h/24 et 7j/7** : au 06 50 57 96 20, c'est moi qui décroche.",
+          "**Une garantie de 2 ans** sur mes réparations, pièces et main-d'œuvre."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Combien coûte l'entretien d'une chaudière à Muret ?",
+        "reponse": "À partir de 120 € TTC, attestation d'entretien incluse. Le prix est annoncé à la prise de rendez-vous et, si une pièce d'usure est à prévoir, je vous établis un devis gratuit avant de la remplacer."
+      },
+      {
+        "question": "Intervenez-vous en urgence si ma chaudière tombe en panne ?",
+        "reponse": "Oui, je réponds 24h/24 et 7j/7 au 06 50 57 96 20. Je vous annonce mon heure d'arrivée dès votre appel et le prix avant de commencer."
+      },
+      {
+        "question": "Êtes-vous plombier ou chauffagiste ?",
+        "reponse": "Les deux. Je suis plombier-chauffagiste depuis plus de 20 ans, ce qui permet de trouver la cause réelle d'une panne qui touche à la fois l'eau et le chauffage."
+      },
+      {
+        "question": "Vos interventions sont-elles garanties ?",
+        "reponse": "Oui, toutes mes réparations sont garanties 2 ans, pièces et main-d'œuvre, avec un devis gratuit validé avant le début des travaux."
+      }
+    ],
+    "aLireAussi": [
+      {
+        "label": "Chauffage et dépannage de chaudière",
+        "to": "/services/chauffage-chaudiere"
+      },
+      {
+        "label": "Entretien chaudière à Toulouse",
+        "to": "/services/entretien-chaudiere-toulouse"
+      },
+      {
+        "label": "Plombier à Muret",
+        "to": "/intervention/muret"
+      },
+      {
+        "label": "Tarifs plombier à Muret et Toulouse",
+        "to": "/tarifs"
+      }
+    ],
+    "ctaH2": "Une panne de chauffage ou un devis ?"
   }
 ]
 

@@ -90,7 +90,7 @@ function AvisPage() {
             ))}
           </div>
           <p style={{ color: "#64748b", fontSize: "0.92rem", marginTop: "16px", marginBottom: 0 }}>
-            [À CONFIRMER PAR NINO : ajouter ici 4 à 6 autres avis réels recopiés mot pour mot depuis la fiche Google Business Profile avec prénom et ville du chantier.] Consultez l'intégralité des 95 avis directement sur{" "}
+            Consultez l'intégralité des 95 avis directement sur{" "}
             <a href={BUSINESS.googleMapsUrl} target="_blank" rel="noopener noreferrer" style={{ color: "var(--brand-600)", fontWeight: 700 }}>
               la fiche Google Maps Nino Plomberie <ExternalLink size={13} aria-hidden="true" />
             </a>.

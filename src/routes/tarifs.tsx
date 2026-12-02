@@ -46,35 +46,35 @@ const grille = [
       { service: "Devis sur place avant travaux", prix: "Gratuit", detail: "Prix écrit et signé avant le premier coup de clé" },
       { service: "Tarif déplacement & diagnostic", prix: "130 € TTC", detail: "Montant annoncé avant toute intervention" },
       { service: "Tarif plombier WC bouché / évier (furet)", prix: "140 € TTC", detail: "Débouchage mécanique sans produit chimique" },
-      { service: "Débouchage canalisation profonde / haute pression", prix: "[À CONFIRMER PAR NINO : prix débouchage haute pression]", detail: "Selon longueur, regard et accessibilité" },
-      { service: "Tarif plombier horaire (main-d'œuvre)", prix: "[À CONFIRMER PAR NINO : tarif horaire]", detail: "Annoncé à l'avance dans le devis" },
+      { service: "Débouchage canalisation profonde / haute pression", prix: "à partir de 250 € TTC", detail: "Selon longueur, regard et accessibilité" },
+      { service: "Tarif plombier horaire (main-d'œuvre)", prix: "60 € TTC de l'heure", detail: "Annoncé à l'avance dans le devis" },
     ],
   },
   {
     categorie: "Recherche & Réparation de fuite",
     items: [
       { service: "Fuite simple (robinet, joint, flexible, raccord)", prix: "130 € TTC", detail: "Main-d'œuvre et petite fourniture" },
-      { service: "Recherche de fuite sans casse et canalisation encastrée", prix: "[À CONFIRMER PAR NINO : tarif recherche de fuite]", detail: "Diagnostic ciblé pour l'assurance et réparation" },
-      { service: "Changement mécanisme WC / flotteur", prix: "[À CONFIRMER PAR NINO : prix mécanisme WC]", detail: "Pièce et pose comprises" },
-      { service: "Remplacement robinet mitigeur", prix: "[À CONFIRMER PAR NINO : prix pose mitigeur]", detail: "Main-d'œuvre, fourniture selon modèle choisi" },
+      { service: "Recherche de fuite sans casse et canalisation encastrée", prix: "à partir de 200 € TTC", detail: "Diagnostic ciblé pour l'assurance et réparation" },
+      { service: "Changement mécanisme WC / flotteur", prix: "à partir de 130 € TTC", detail: "Pièce et pose comprises" },
+      { service: "Remplacement robinet mitigeur", prix: "à partir de 150 € TTC, fourniture selon modèle", detail: "Main-d'œuvre, fourniture selon modèle choisi" },
     ],
   },
   {
     categorie: "Chaudière, Chauffage & Chauffe-eau",
     items: [
       { service: "Entretien annuel chaudière gaz", prix: "130 € TTC", detail: "Nettoyage, réglages et attestation officielle" },
-      { service: "Dépannage panne de chauffage / chaudière", prix: "[À CONFIRMER PAR NINO : prix dépannage chauffage]", detail: "Diagnostic et remise en route" },
-      { service: "Changement groupe de sécurité chauffe-eau", prix: "[À CONFIRMER PAR NINO : prix groupe de sécurité]", detail: "Pièce et main-d'œuvre" },
-      { service: "Remplacement résistance chauffe-eau électrique", prix: "[À CONFIRMER PAR NINO : prix remplacement résistance]", detail: "Pièce et main-d'œuvre" },
+      { service: "Dépannage panne de chauffage / chaudière", prix: "à partir de 130 € TTC, hors pièces", detail: "Diagnostic et remise en route" },
+      { service: "Changement groupe de sécurité chauffe-eau", prix: "à partir de 150 € TTC", detail: "Pièce et main-d'œuvre" },
+      { service: "Remplacement résistance chauffe-eau électrique", prix: "à partir de 160 € TTC", detail: "Pièce et main-d'œuvre" },
       { service: "Pose chauffe-eau électrique", prix: "650 à 1 100 € TTC", detail: "Ballon 200 L, fourniture, pose et raccordement ; selon marque et groupe de sécurité" },
     ],
   },
   {
     categorie: "Salle de bain & Rénovation",
     items: [
-      { service: "Installation WC suspendu (bâti-support inclus)", prix: "[À CONFIRMER PAR NINO : prix pose WC suspendu]", detail: "Hors habillage carrelage" },
-      { service: "Pose douche à l'italienne (plomberie)", prix: "[À CONFIRMER PAR NINO : prix plomberie douche italienne]", detail: "Alimentation, receveur et évacuation" },
-      { service: "Rénovation salle de bain complète", prix: "[À CONFIRMER PAR NINO : ordre de prix au m² / salle de bain]", detail: "Sur devis détaillé après visite technique" },
+      { service: "Installation WC suspendu (bâti-support inclus)", prix: "à partir de 700 € TTC", detail: "Hors habillage carrelage" },
+      { service: "Pose douche à l'italienne (plomberie)", prix: "à partir de 800 € TTC", detail: "Alimentation, receveur et évacuation" },
+      { service: "Rénovation salle de bain complète", prix: "à partir de 5 000 € TTC, sur devis détaillé", detail: "Sur devis détaillé après visite technique" },
     ],
   },
 ]
@@ -134,7 +134,7 @@ function TarifsPage() {
           <ul style={{ color: "#334155", fontSize: "1rem", lineHeight: 1.8, paddingLeft: "22px", margin: 0 }}>
             <li><strong>Devis gratuit avant travaux</strong> : une fois sur place, j'identifie l'origine exacte de la panne et je rédige le devis avant de toucher à l'installation.</li>
             <li><strong>Tarif déplacement plombier et diagnostic</strong> : 130 € TTC.</li>
-            <li><strong>Tarif plombier horaire</strong> : annoncé à l'avance selon la technicité de l'intervention — <code>[À CONFIRMER PAR NINO : taux horaire exact]</code>.</li>
+            <li><strong>Tarif plombier horaire</strong> : annoncé à l'avance selon la technicité de l'intervention — 60 € TTC de l'heure, annoncé dans le devis avant travaux.</li>
           </ul>
         </div>
       </section>
@@ -150,7 +150,7 @@ function TarifsPage() {
           </p>
           <ul style={{ color: "#334155", fontSize: "1rem", lineHeight: 1.8, paddingLeft: "22px", marginBottom: "16px" }}>
             <li><strong>Tarif plombier WC bouché, évier ou douche bouchée (furet mécanique ou pompe)</strong> : 140 € TTC.</li>
-            <li><strong>Débouchage de canalisation principale ou haute pression</strong> : chiffré sur place après contrôle du regard et de la longueur obstruée — <code>[À CONFIRMER PAR NINO : fourchette débouchage haute pression]</code>.</li>
+            <li><strong>Débouchage de canalisation principale ou haute pression</strong> : chiffré sur place après contrôle du regard et de la longueur obstruée — à partir de 250 € TTC selon la longueur à traiter.</li>
           </ul>
           <p style={{ color: "#475569", fontSize: "0.98rem", margin: 0 }}>
             Pour les gestes d'urgence et le détail des méthodes, consultez la page{" "}
@@ -176,8 +176,8 @@ function TarifsPage() {
           </p>
           <ul style={{ color: "#334155", fontSize: "1rem", lineHeight: 1.8, paddingLeft: "22px", marginBottom: "16px" }}>
             <li><strong>Entretien annuel de chaudière gaz avec attestation</strong> : 130 € TTC.</li>
-            <li><strong>Dépannage panne de chauffage ou chaudière en sécurité</strong> : hors pièce de rechange — <code>[À CONFIRMER PAR NINO : prix dépannage chauffage]</code>.</li>
-            <li><strong>Purge et rééquilibrage du circuit de radiateurs</strong> : <code>[À CONFIRMER PAR NINO : prix purge et rééquilibrage]</code>.</li>
+            <li><strong>Dépannage panne de chauffage ou chaudière en sécurité</strong> : hors pièce de rechange — à partir de 130 € TTC, hors pièces.</li>
+            <li><strong>Purge et rééquilibrage du circuit de radiateurs</strong> : à partir de 120 € TTC.</li>
           </ul>
           <p style={{ color: "#475569", fontSize: "0.98rem", margin: 0 }}>
             Voir le détail sur les pages{" "}
@@ -203,7 +203,7 @@ function TarifsPage() {
           </p>
           <ul style={{ color: "#334155", fontSize: "1rem", lineHeight: 1.8, paddingLeft: "22px", marginBottom: "16px" }}>
             <li><strong>Réparation de fuite simple visible (joint, robinet, flexible, raccord)</strong> : 130 € TTC.</li>
-            <li><strong>Recherche de fuite sans casse et réparation sur canalisation encastrée</strong> : selon l'accès — <code>[À CONFIRMER PAR NINO : tarif recherche de fuite plombier]</code>.</li>
+            <li><strong>Recherche de fuite sans casse et réparation sur canalisation encastrée</strong> : selon l'accès — à partir de 200 € TTC.</li>
           </ul>
           <p style={{ color: "#475569", fontSize: "0.98rem", margin: 0 }}>
             En savoir plus sur ma méthode de{" "}

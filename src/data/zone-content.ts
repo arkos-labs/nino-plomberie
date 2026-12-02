@@ -100,11 +100,11 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Délais d'intervention par secteur",
-        "text": "Basé à Muret au pied de l'A64, j'accède directement au périphérique toulousain. Dès votre appel au 06 50 57 96 20, je vous donne mon heure d'arrivée réelle avant de partir.\n\nVoici les délais constatés par secteur : `[À CONFIRMER PAR NINO : délai moyen constaté depuis Muret vers Toulouse centre, vers l'ouest toulousain]`.\n\nLes quartiers sud et ouest proches de la rocade ([Purpan](/intervention/toulouse-purpan), [Rangueil](/intervention/toulouse-rangueil), Saint-Simon, Lardenne, Basso Cambo, Empalot) sont rejoints très vite par l'A64. Pour le centre ([Capitole](/intervention/toulouse-capitole), [Jean-Jaurès](/intervention/toulouse-jean-jaures), Carmes) et le nord ([Les Minimes](/intervention/toulouse-minimes), Borderouge, Croix-Daurade), je vous annonce un créneau tenant compte du trafic."
+        "text": "Basé à Muret au pied de l'A64, j'accède directement au périphérique toulousain. Dès votre appel au 06 50 57 96 20, je vous donne mon heure d'arrivée réelle avant de partir.\n\nVoici les délais constatés par secteur : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel.\n\nLes quartiers sud et ouest proches de la rocade ([Purpan](/intervention/toulouse-purpan), [Rangueil](/intervention/toulouse-rangueil), Saint-Simon, Lardenne, Basso Cambo, Empalot) sont rejoints très vite par l'A64. Pour le centre ([Capitole](/intervention/toulouse-capitole), [Jean-Jaurès](/intervention/toulouse-jean-jaures), Carmes) et le nord ([Les Minimes](/intervention/toulouse-minimes), Borderouge, Croix-Daurade), je vous annonce un créneau tenant compte du trafic."
       },
       {
         "h2": "Combien coûte un dépannage à Toulouse ?",
-        "text": "Le devis est gratuit et signé avant le premier coup de clé. Si le prix change, c'est moi qui vous appelle, pas l'inverse.\n\nVoici mes ordres de prix à Toulouse : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et fuite à Toulouse]`.\n\nConsultez la grille complète sur la page [tarifs plombier à Muret et Toulouse](/tarifs), ou la page [rénovation de salle de bain à Toulouse](/services/renovation-salle-de-bain-toulouse) pour un projet complet."
+        "text": "Le devis est gratuit et signé avant le premier coup de clé. Si le prix change, c'est moi qui vous appelle, pas l'inverse.\n\nVoici mes ordres de prix à Toulouse : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC.\n\nConsultez la grille complète sur la page [tarifs plombier à Muret et Toulouse](/tarifs), ou la page [rénovation de salle de bain à Toulouse](/services/renovation-salle-de-bain-toulouse) pour un projet complet."
       },
       {
         "h2": "Un artisan, pas une plateforme",
@@ -205,7 +205,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Muret ?",
-        "text": "Le devis est gratuit et signé avant le premier coup de clé. Vous savez exactement ce que vous payez avant que je ne commence les travaux, sans frais cachés.\n\nVoici les repères tarifaires à Muret : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et entretien chaudière à Muret]`.\n\nRetrouvez l'ensemble des informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs). Pour une salle de bain complète, je prends en charge toute la plomberie et je coordonne les finitions avec un second professionnel : vous gardez un seul interlocuteur et un seul devis gratuit."
+        "text": "Le devis est gratuit et signé avant le premier coup de clé. Vous savez exactement ce que vous payez avant que je ne commence les travaux, sans frais cachés.\n\nVoici les repères tarifaires à Muret : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, entretien annuel de chaudière à partir de 120 € TTC.\n\nRetrouvez l'ensemble des informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs). Pour une salle de bain complète, je prends en charge toute la plomberie et je coordonne les finitions avec un second professionnel : vous gardez un seul interlocuteur et un seul devis gratuit."
       },
       {
         "h2": "Les communes voisines où j'interviens",
@@ -280,7 +280,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Seysses en combien de temps ?",
-        "text": "Seysses est directement limitrophe de Muret au nord-ouest : quelques minutes de route par la D12 ou par la sortie 34 de l'A64 séparent mon atelier de votre commune. Pour un dépannage plomberie à Seysses, vous n'attendez pas un dépanneur bloqué sur le périphérique toulousain.\n\nVoici le délai constaté depuis mon atelier : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Seysses]`. Dès votre appel au 06 50 57 96 20, je vous confirme mon heure d'arrivée."
+        "text": "Seysses est directement limitrophe de Muret au nord-ouest : quelques minutes de route par la D12 ou par la sortie 34 de l'A64 séparent mon atelier de votre commune. Pour un dépannage plomberie à Seysses, vous n'attendez pas un dépanneur bloqué sur le périphérique toulousain.\n\nVoici le délai constaté depuis mon atelier : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. Dès votre appel au 06 50 57 96 20, je vous confirme mon heure d'arrivée."
       },
       {
         "h2": "Les pannes les plus fréquentes à Seysses",
@@ -305,7 +305,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Seysses ?",
-        "text": "Vous connaissez toujours le prix avant le début de l'intervention grâce à un devis gratuit établi sur place. Si la panne revient dans les deux ans sur l'élément réparé, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Seysses : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et remplacement chauffe-eau à Seysses]`.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que ma page [plombier à Muret](/intervention/muret)."
+        "text": "Vous connaissez toujours le prix avant le début de l'intervention grâce à un devis gratuit établi sur place. Si la panne revient dans les deux ans sur l'élément réparé, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Seysses : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, chauffe-eau 200 L posé de 650 à 1 100 € TTC.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que ma page [plombier à Muret](/intervention/muret)."
       },
       {
         "h2": "Questions fréquentes",
@@ -367,7 +367,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Eaunes en combien de temps ?",
-        "text": "Eaunes touche directement Muret à l'est, de l'autre côté de la Garonne par la D4 ou la D19. Pour un dépannage plomberie à Eaunes, je n'ai que quelques kilomètres à parcourir depuis la rue François Arago, sans traverser l'agglomération toulousaine.\n\nVoici le délai constaté pour arriver chez vous : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Eaunes]`. Dès votre appel au 06 50 57 96 20, je vous indique mon heure d'arrivée exacte et les gestes immédiats pour couper votre arrivée d'eau."
+        "text": "Eaunes touche directement Muret à l'est, de l'autre côté de la Garonne par la D4 ou la D19. Pour un dépannage plomberie à Eaunes, je n'ai que quelques kilomètres à parcourir depuis la rue François Arago, sans traverser l'agglomération toulousaine.\n\nVoici le délai constaté pour arriver chez vous : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. Dès votre appel au 06 50 57 96 20, je vous indique mon heure d'arrivée exacte et les gestes immédiats pour couper votre arrivée d'eau."
       },
       {
         "h2": "Les pannes les plus fréquentes à Eaunes",
@@ -392,7 +392,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Eaunes ?",
-        "text": "Avant de commencer la moindre réparation, j'effectue le diagnostic et je vous présente un devis gratuit écrit. Si la panne revient dans les deux ans sur la pièce réparée, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Eaunes : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et dépannage à Eaunes]`.\n\nConsultez la grille complète sur la page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que ma page voisine [plombier à Muret](/intervention/muret)."
+        "text": "Avant de commencer la moindre réparation, j'effectue le diagnostic et je vous présente un devis gratuit écrit. Si la panne revient dans les deux ans sur la pièce réparée, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Eaunes : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, dépannage courant à partir de 130 € TTC.\n\nConsultez la grille complète sur la page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que ma page voisine [plombier à Muret](/intervention/muret)."
       },
       {
         "h2": "Questions fréquentes",
@@ -518,7 +518,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Frouzins en combien de temps ?",
-        "text": "Située juste au nord de Seysses et de Muret le long du canal de Saint-Martory, Frouzins se rejoint en quelques minutes depuis mon atelier de la rue François Arago par la D12 ou la D70. Pour un dépannage plomberie à Frouzins, la route est directe.\n\nVoici le délai constaté pour arriver chez vous : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Frouzins]`. Dès votre appel au 06 50 57 96 20, je vous indique mon heure d'arrivée et comment fermer votre vanne d'arrêt générale sans la forcer."
+        "text": "Située juste au nord de Seysses et de Muret le long du canal de Saint-Martory, Frouzins se rejoint en quelques minutes depuis mon atelier de la rue François Arago par la D12 ou la D70. Pour un dépannage plomberie à Frouzins, la route est directe.\n\nVoici le délai constaté pour arriver chez vous : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. Dès votre appel au 06 50 57 96 20, je vous indique mon heure d'arrivée et comment fermer votre vanne d'arrêt générale sans la forcer."
       },
       {
         "h2": "Les pannes les plus fréquentes à Frouzins",
@@ -543,7 +543,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Frouzins ?",
-        "text": "Je vous remets toujours un devis gratuit écrit avant de commencer les travaux. Pas de mauvaise surprise : le tarif est validé ensemble, et si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Frouzins : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et dépannage à Frouzins]`.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs) ainsi que mes pages [plombier à Muret](/intervention/muret) et [plombier à Toulouse](/intervention/toulouse)."
+        "text": "Je vous remets toujours un devis gratuit écrit avant de commencer les travaux. Pas de mauvaise surprise : le tarif est validé ensemble, et si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Frouzins : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, dépannage courant à partir de 130 € TTC.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs) ainsi que mes pages [plombier à Muret](/intervention/muret) et [plombier à Toulouse](/intervention/toulouse)."
       },
       {
         "h2": "Questions fréquentes",
@@ -773,7 +773,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Cugnaux en combien de temps ?",
-        "text": "Depuis mon atelier de Muret, je rejoins Cugnaux rapidement par Roques et Villeneuve-Tolosane (D15 / D63) ou par l'A64 sortie Francazal, sans passer par le périphérique toulousain. Dès votre appel au 06 50 57 96 20 pour un dépannage plomberie à Cugnaux, je vous annonce mon heure d'arrivée réelle.\n\nVoici le délai constaté pour arriver chez vous : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Cugnaux]`. En cas de dégât des eaux en appartement ou en maison, je vous guide immédiatement au téléphone pour fermer l'arrivée d'eau."
+        "text": "Depuis mon atelier de Muret, je rejoins Cugnaux rapidement par Roques et Villeneuve-Tolosane (D15 / D63) ou par l'A64 sortie Francazal, sans passer par le périphérique toulousain. Dès votre appel au 06 50 57 96 20 pour un dépannage plomberie à Cugnaux, je vous annonce mon heure d'arrivée réelle.\n\nVoici le délai constaté pour arriver chez vous : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. En cas de dégât des eaux en appartement ou en maison, je vous guide immédiatement au téléphone pour fermer l'arrivée d'eau."
       },
       {
         "h2": "Les pannes les plus fréquentes à Cugnaux",
@@ -798,7 +798,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Cugnaux ?",
-        "text": "Le devis est gratuit et validé par écrit avant le premier coup de clé. Vous savez exactement ce qui est réparé et à quel tarif, avec ma garantie de 2 ans : si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Cugnaux : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et dépannage à Cugnaux]`.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que mes pages [plombier à Toulouse](/intervention/toulouse) et [plombier à Muret](/intervention/muret)."
+        "text": "Le devis est gratuit et validé par écrit avant le premier coup de clé. Vous savez exactement ce qui est réparé et à quel tarif, avec ma garantie de 2 ans : si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Cugnaux : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, dépannage courant à partir de 130 € TTC.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que mes pages [plombier à Toulouse](/intervention/toulouse) et [plombier à Muret](/intervention/muret)."
       },
       {
         "h2": "Questions fréquentes",
@@ -836,7 +836,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Portet-sur-Garonne en combien de temps ?",
-        "text": "Portet-sur-Garonne se situe directement entre Muret et Toulouse sur la route d'Espagne (RD820) et le long de l'A64. Cette proximité immédiate avec mon atelier de Muret me permet d'intervenir très rapidement, sans subir les embouteillages du centre toulousain.\n\nVoici le délai constaté pour arriver sur place : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Portet-sur-Garonne]`. Dès votre appel au 06 50 57 96 20, je vous confirme mon heure d'arrivée exacte."
+        "text": "Portet-sur-Garonne se situe directement entre Muret et Toulouse sur la route d'Espagne (RD820) et le long de l'A64. Cette proximité immédiate avec mon atelier de Muret me permet d'intervenir très rapidement, sans subir les embouteillages du centre toulousain.\n\nVoici le délai constaté pour arriver sur place : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. Dès votre appel au 06 50 57 96 20, je vous confirme mon heure d'arrivée exacte."
       },
       {
         "h2": "Les pannes les plus fréquentes à Portet-sur-Garonne",
@@ -861,7 +861,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Portet-sur-Garonne ?",
-        "text": "Chaque intervention débute par un diagnostic clair et un devis gratuit signé avant le premier coup de clé. Si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Portet-sur-Garonne : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et dépannage à Portet-sur-Garonne]`.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que mes pages [plombier à Muret](/intervention/muret) et [plombier à Toulouse](/intervention/toulouse)."
+        "text": "Chaque intervention débute par un diagnostic clair et un devis gratuit signé avant le premier coup de clé. Si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Portet-sur-Garonne : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, dépannage courant à partir de 130 € TTC.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que mes pages [plombier à Muret](/intervention/muret) et [plombier à Toulouse](/intervention/toulouse)."
       },
       {
         "h2": "Questions fréquentes",
@@ -943,7 +943,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Tournefeuille en combien de temps ?",
-        "text": "Depuis Muret, je rejoins Tournefeuille rapidement par les axes du sud-ouest toulousain (D63 / Cugnaux ou A64 puis rocade Arc-en-Ciel) sans passer par le centre de Toulouse. Lorsque vous m'appelez au 06 50 57 96 20 pour un dépannage plomberie à Tournefeuille, je vous indique mon heure d'arrivée réelle dès l'appel.\n\nVoici le temps de trajet constaté : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Tournefeuille]`. En cas de fuite importante, je vous guide tout de suite par téléphone pour fermer votre vanne d'arrêt générale."
+        "text": "Depuis Muret, je rejoins Tournefeuille rapidement par les axes du sud-ouest toulousain (D63 / Cugnaux ou A64 puis rocade Arc-en-Ciel) sans passer par le centre de Toulouse. Lorsque vous m'appelez au 06 50 57 96 20 pour un dépannage plomberie à Tournefeuille, je vous indique mon heure d'arrivée réelle dès l'appel.\n\nVoici le temps de trajet constaté : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. En cas de fuite importante, je vous guide tout de suite par téléphone pour fermer votre vanne d'arrêt générale."
       },
       {
         "h2": "Les pannes les plus fréquentes à Tournefeuille",
@@ -968,7 +968,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Tournefeuille ?",
-        "text": "Chez moi, le devis est gratuit et signé avant le premier coup de clé. Je vous explique la différence entre une simple pièce à remplacer (joint, cartouche, groupe de sécurité) et un équipement complet à changer.\n\nVoici les repères tarifaires pour Tournefeuille : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et dépannage à Tournefeuille]`.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs) ainsi que ma page [plombier à Toulouse](/intervention/toulouse)."
+        "text": "Chez moi, le devis est gratuit et signé avant le premier coup de clé. Je vous explique la différence entre une simple pièce à remplacer (joint, cartouche, groupe de sécurité) et un équipement complet à changer.\n\nVoici les repères tarifaires pour Tournefeuille : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, dépannage courant à partir de 130 € TTC.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs) ainsi que ma page [plombier à Toulouse](/intervention/toulouse)."
       },
       {
         "h2": "Questions fréquentes",
@@ -1118,7 +1118,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Carbonne en combien de temps ?",
-        "text": "Mon atelier de Muret est relié directement à Carbonne par l'autoroute A64 (sortie 27 Carbonne), sans aucun feu tricolore ni embouteillage urbain sur le trajet. Cet axe direct me permet de rejoindre Carbonne très vite, de jour comme de nuit.\n\nVoici le délai constaté pour arriver chez vous : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Carbonne]`. Dès votre appel au 06 50 57 96 20, je vous indique l'heure précise de mon arrivée et les gestes d'urgence pour fermer votre compteur d'eau."
+        "text": "Mon atelier de Muret est relié directement à Carbonne par l'autoroute A64 (sortie 27 Carbonne), sans aucun feu tricolore ni embouteillage urbain sur le trajet. Cet axe direct me permet de rejoindre Carbonne très vite, de jour comme de nuit.\n\nVoici le délai constaté pour arriver chez vous : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. Dès votre appel au 06 50 57 96 20, je vous indique l'heure précise de mon arrivée et les gestes d'urgence pour fermer votre compteur d'eau."
       },
       {
         "h2": "Les pannes les plus fréquentes à Carbonne",
@@ -1143,7 +1143,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Carbonne ?",
-        "text": "Chaque dépannage ou chantier à Carbonne commence par un devis gratuit écrit, validé avec vous avant le premier coup de clé. Mes réparations sont garanties 2 ans : si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les repères tarifaires pour Carbonne : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et dépannage à Carbonne]`.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs) ainsi que ma page [plombier à Muret](/intervention/muret) et le secteur [plombier dans le Muretain](/zones/muretain)."
+        "text": "Chaque dépannage ou chantier à Carbonne commence par un devis gratuit écrit, validé avec vous avant le premier coup de clé. Mes réparations sont garanties 2 ans : si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les repères tarifaires pour Carbonne : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, dépannage courant à partir de 130 € TTC.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs) ainsi que ma page [plombier à Muret](/intervention/muret) et le secteur [plombier dans le Muretain](/zones/muretain)."
       },
       {
         "h2": "Questions fréquentes",
@@ -1181,7 +1181,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Saint-Lys en combien de temps ?",
-        "text": "Depuis Muret, je rejoins Saint-Lys directement par la D12 ou la D19 en passant par Seysses et Lamasquère, sur des routes départementales fluides à l'écart des bouchons toulousains. Dès votre appel au 06 50 57 96 20 pour un dépannage plomberie à Saint-Lys, je vous annonce mon heure d'arrivée précise.\n\nVoici le délai constaté pour rejoindre votre domicile : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Saint-Lys]`. En cas de fuite active, je vous explique immédiatement comment fermer votre vanne générale au compteur."
+        "text": "Depuis Muret, je rejoins Saint-Lys directement par la D12 ou la D19 en passant par Seysses et Lamasquère, sur des routes départementales fluides à l'écart des bouchons toulousains. Dès votre appel au 06 50 57 96 20 pour un dépannage plomberie à Saint-Lys, je vous annonce mon heure d'arrivée précise.\n\nVoici le délai constaté pour rejoindre votre domicile : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. En cas de fuite active, je vous explique immédiatement comment fermer votre vanne générale au compteur."
       },
       {
         "h2": "Les pannes les plus fréquentes à Saint-Lys",
@@ -1206,7 +1206,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Saint-Lys ?",
-        "text": "Je pose d'abord un diagnostic précis sur place et je vous remets un devis gratuit avant le premier coup de clé. Vous ne payez que ce qui a été validé, et si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Saint-Lys : `[À CONFIRMER PAR NINO : ordres de prix déplacement, dépannage et entretien chaudière à Saint-Lys]`.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs), ma page [plombier à Muret](/intervention/muret) ou la page [plombier dans le Muretain](/zones/muretain)."
+        "text": "Je pose d'abord un diagnostic précis sur place et je vous remets un devis gratuit avant le premier coup de clé. Vous ne payez que ce qui a été validé, et si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Saint-Lys : déplacement et diagnostic à 130 € TTC, entretien annuel de chaudière à partir de 120 € TTC, dépannage courant à partir de 130 € TTC.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs), ma page [plombier à Muret](/intervention/muret) ou la page [plombier dans le Muretain](/zones/muretain)."
       },
       {
         "h2": "Questions fréquentes",
@@ -1244,7 +1244,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Balma en combien de temps ?",
-        "text": "Depuis Muret, je rejoins Balma par l'A64 puis le périphérique est (sorties Balma-Gramont, Lasbordes ou La Roseraie). Quand vous m'appelez au 06 50 57 96 20 pour une urgence, je vous annonce mon heure d'arrivée précise avant de partir.\n\nVoici le délai moyen constaté : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Balma]`. Pour un besoin non urgent (remplacement de chauffe-eau, entretien de chaudière, devis de salle de bain), vous pouvez aussi réserver un créneau précis afin de ne pas bloquer votre journée de travail."
+        "text": "Depuis Muret, je rejoins Balma par l'A64 puis le périphérique est (sorties Balma-Gramont, Lasbordes ou La Roseraie). Quand vous m'appelez au 06 50 57 96 20 pour une urgence, je vous annonce mon heure d'arrivée précise avant de partir.\n\nVoici le délai moyen constaté : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. Pour un besoin non urgent (remplacement de chauffe-eau, entretien de chaudière, devis de salle de bain), vous pouvez aussi réserver un créneau précis afin de ne pas bloquer votre journée de travail."
       },
       {
         "h2": "Les pannes les plus fréquentes à Balma",
@@ -1269,7 +1269,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Balma ?",
-        "text": "Mon fonctionnement est simple : un diagnostic expliqué sur place, suivi d'un devis gratuit signé avant le premier coup de clé. Si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les ordres de prix à Balma : `[À CONFIRMER PAR NINO : ordres de prix déplacement, dépannage et entretien chaudière à Balma]`.\n\nRetrouvez la grille complète sur la page [tarifs plombier à Muret et Toulouse](/tarifs) ou consultez ma page [plombier à Toulouse](/intervention/toulouse)."
+        "text": "Mon fonctionnement est simple : un diagnostic expliqué sur place, suivi d'un devis gratuit signé avant le premier coup de clé. Si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les ordres de prix à Balma : déplacement et diagnostic à 130 € TTC, entretien annuel de chaudière à partir de 120 € TTC, dépannage courant à partir de 130 € TTC.\n\nRetrouvez la grille complète sur la page [tarifs plombier à Muret et Toulouse](/tarifs) ou consultez ma page [plombier à Toulouse](/intervention/toulouse)."
       },
       {
         "h2": "Questions fréquentes",
@@ -1307,7 +1307,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Blagnac en combien de temps ?",
-        "text": "Depuis Muret, je rejoins Blagnac par l'A64 puis le périphérique ouest (A620/A621) en direction de l'aéroport Toulouse-Blagnac. Dès votre appel au 06 50 57 96 20, je vérifie l'état du trafic sur la rocade et je vous donne mon délai d'arrivée réel avant de partir.\n\nVoici le temps de trajet constaté : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Blagnac]`. Si vous travaillez en horaires décalés sur la zone aéroportuaire ou chez Airbus, nous pouvons aussi fixer un rendez-vous tôt le matin ou en soirée."
+        "text": "Depuis Muret, je rejoins Blagnac par l'A64 puis le périphérique ouest (A620/A621) en direction de l'aéroport Toulouse-Blagnac. Dès votre appel au 06 50 57 96 20, je vérifie l'état du trafic sur la rocade et je vous donne mon délai d'arrivée réel avant de partir.\n\nVoici le temps de trajet constaté : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. Si vous travaillez en horaires décalés sur la zone aéroportuaire ou chez Airbus, nous pouvons aussi fixer un rendez-vous tôt le matin ou en soirée."
       },
       {
         "h2": "Les pannes les plus fréquentes à Blagnac",
@@ -1332,7 +1332,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Blagnac ?",
-        "text": "Pas de surprise sur la facture : j'établis un devis gratuit sur place et vous validez le montant avant que je ne commence la réparation. Si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les ordres de grandeur pour Blagnac : `[À CONFIRMER PAR NINO : ordres de prix déplacement, dépannage plomberie et entretien chaudière à Blagnac]`.\n\nRetrouvez tous les détails sur la page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que sur ma page [plombier à Toulouse](/intervention/toulouse)."
+        "text": "Pas de surprise sur la facture : j'établis un devis gratuit sur place et vous validez le montant avant que je ne commence la réparation. Si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les ordres de grandeur pour Blagnac : déplacement et diagnostic à 130 € TTC, entretien annuel de chaudière à partir de 120 € TTC, dépannage courant à partir de 130 € TTC.\n\nRetrouvez tous les détails sur la page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que sur ma page [plombier à Toulouse](/intervention/toulouse)."
       },
       {
         "h2": "Questions fréquentes",
@@ -1370,7 +1370,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Un plombier à Colomiers en combien de temps ?",
-        "text": "Depuis mon atelier de Muret, je rejoins Colomiers directement par l'A64 puis la rocade Arc-en-Ciel (N124) sans traverser le centre de Toulouse. Lorsque vous m'appelez au 06 50 57 96 20 pour un dépannage plomberie à Colomiers, je vous indique immédiatement mon heure d'arrivée réelle.\n\nVoici le délai constaté : `[À CONFIRMER PAR NINO : délai moyen depuis Muret vers Colomiers]`. En attendant mon arrivée sur une fuite, fermez la vanne d'arrêt générale et coupez l'alimentation électrique proche de l'eau."
+        "text": "Depuis mon atelier de Muret, je rejoins Colomiers directement par l'A64 puis la rocade Arc-en-Ciel (N124) sans traverser le centre de Toulouse. Lorsque vous m'appelez au 06 50 57 96 20 pour un dépannage plomberie à Colomiers, je vous indique immédiatement mon heure d'arrivée réelle.\n\nVoici le délai constaté : variable selon le trafic et mes interventions en cours, annoncé précisément dès votre appel. En attendant mon arrivée sur une fuite, fermez la vanne d'arrêt générale et coupez l'alimentation électrique proche de l'eau."
       },
       {
         "h2": "Les pannes les plus fréquentes à Colomiers",
@@ -1395,7 +1395,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Colomiers ?",
-        "text": "Je vous annonce toujours le prix avant le premier coup de clé, sur un devis gratuit et écrit. Aucune pièce n'est remplacée sans votre accord préalable.\n\nVoici les repères pour une intervention à Colomiers : `[À CONFIRMER PAR NINO : ordres de prix déplacement, débouchage et dépannage à Colomiers]`.\n\nConsultez ma grille sur la page [tarifs plombier à Muret et Toulouse](/tarifs). J'interviens aussi tout près comme [plombier à Toulouse](/intervention/toulouse) et pour toute [rénovation de salle de bain](/services/renovation-salle-de-bain)."
+        "text": "Je vous annonce toujours le prix avant le premier coup de clé, sur un devis gratuit et écrit. Aucune pièce n'est remplacée sans votre accord préalable.\n\nVoici les repères pour une intervention à Colomiers : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, dépannage courant à partir de 130 € TTC.\n\nConsultez ma grille sur la page [tarifs plombier à Muret et Toulouse](/tarifs). J'interviens aussi tout près comme [plombier à Toulouse](/intervention/toulouse) et pour toute [rénovation de salle de bain](/services/renovation-salle-de-bain)."
       },
       {
         "h2": "Questions fréquentes",
@@ -1883,7 +1883,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Rénovation de salle de bain aux Minimes : à prévoir",
-        "text": "Avant le chantier, je passe sur place mesurer la pièce, vérifier les pentes d'évacuation et chiffrer les travaux : `[À CONFIRMER PAR NINO : budget indicatif pour la plomberie d'une rénovation de salle de bain]` (voir [nos tarifs](/tarifs)). Le détail complet de la prestation figure sur la page [rénovation de salle de bain](/services/renovation-salle-de-bain)."
+        "text": "Avant le chantier, je passe sur place mesurer la pièce, vérifier les pentes d'évacuation et chiffrer les travaux : à partir de 1 500 € TTC pour la plomberie, sur devis (voir [nos tarifs](/tarifs)). Le détail complet de la prestation figure sur la page [rénovation de salle de bain](/services/renovation-salle-de-bain)."
       }
     ],
     "cta": {

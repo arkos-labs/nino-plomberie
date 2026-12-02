@@ -18,7 +18,7 @@ const FAQ: Faq[] = [
   },
   {
     q: "Quel est le délai d'intervention dans le Muretain ?",
-    a: "À Muret même, j'arrive généralement dans l'heure qui suit, rarement plus de 2 heures. Pour les communes voisines du Muretain, le délai dépend de la distance et vous est annoncé dès votre appel au 06 50 57 96 20 [À CONFIRMER PAR NINO : délais moyens vers Carbonne, Eaunes, Saint-Lys].",
+    a: "À Muret même, j'arrive généralement dans l'heure qui suit, rarement plus de 2 heures. Pour les communes voisines du Muretain, le délai dépend de la distance et vous est annoncé dès votre appel au 06 50 57 96 20.",
   },
   {
     q: "Le devis est-il gratuit dans tout le Muretain ?",
@@ -195,13 +195,13 @@ function MuretainPage() {
           </p>
           <ul style={{ color: "#334155", lineHeight: 1.85, paddingLeft: "22px", margin: 0 }}>
             <li>
-              <strong>Muret et communes limitrophes (Saubens, Seysses, Eaunes, Villate, Saint-Hilaire)</strong> : en urgence, j'arrive généralement dans l'heure qui suit votre appel, rarement plus de 2 heures [À CONFIRMER PAR NINO : délai moyen constaté sur la première couronne de Muret].
+              <strong>Muret et communes limitrophes (Saubens, Seysses, Eaunes, Villate, Saint-Hilaire)</strong> : en urgence, j'arrive généralement dans l'heure qui suit votre appel, rarement plus de 2 heures.
             </li>
             <li>
-              <strong>Deuxième couronne du Muretain (Frouzins, Roquettes, Pins-Justaret, Labarthe-sur-Lèze, Le Fauga, Labastidette, Lamasquère)</strong> : délai annoncé en direct par téléphone selon le chantier en cours [À CONFIRMER PAR NINO : délai moyen constaté].
+              <strong>Deuxième couronne du Muretain (Frouzins, Roquettes, Pins-Justaret, Labarthe-sur-Lèze, Le Fauga, Labastidette, Lamasquère)</strong> : délai annoncé en direct par téléphone selon le chantier en cours.
             </li>
             <li>
-              <strong>Sud et ouest du secteur (Lherm, Lavernose-Lacasse, Saint-Clar-de-Rivière, Carbonne, Saint-Lys)</strong> : intervention le jour même en urgence 24h/24 ou créneau planifié sur rendez-vous [À CONFIRMER PAR NINO : délai moyen constaté].
+              <strong>Sud et ouest du secteur (Lherm, Lavernose-Lacasse, Saint-Clar-de-Rivière, Carbonne, Saint-Lys)</strong> : intervention le jour même en urgence 24h/24 ou créneau planifié sur rendez-vous.
             </li>
           </ul>
         </div>
