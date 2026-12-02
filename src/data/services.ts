@@ -671,7 +671,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Entretien chaudière à Toulouse : prix et délais",
-        "text": "Je réalise la révision complète de votre chaudière à [Toulouse](/intervention/toulouse), [Muret](/intervention/muret), [Tournefeuille](/intervention/tournefeuille), [Colomiers](/intervention/colomiers) et dans tout le département : nettoyage du brûleur et du corps de chauffe, contrôle des sécurités, vérification du tirage et du vase d'expansion, puis remise de votre attestation officielle pour l'assurance. À titre indicatif : entretien annuel à partir de 120 € TTC, avec un créneau confirmé dès la prise de rendez-vous. Pour connaître tout le détail de la visite, consultez ma page dédiée [entretien chaudière à Toulouse](/services/entretien-chaudiere-toulouse) ainsi que mes [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Je réalise la révision complète de votre chaudière à [Toulouse](/intervention/toulouse), [Muret](/intervention/muret), [Tournefeuille](/intervention/tournefeuille), [Colomiers](/intervention/colomiers) et dans tout le département : nettoyage du brûleur et du corps de chauffe, contrôle des sécurités, vérification du tirage et du vase d'expansion, puis remise de votre attestation officielle pour l'assurance. À titre indicatif : entretien annuel à 130 € TTC, avec un créneau confirmé dès la prise de rendez-vous. Pour connaître tout le détail de la visite, consultez ma page dédiée [entretien chaudière à Toulouse](/services/entretien-chaudiere-toulouse) ainsi que mes [tarifs plombier à Muret et Toulouse](/tarifs)."
       },
       {
         "h2": "À quelle fréquence faire entretenir sa chaudière ?",
@@ -1158,7 +1158,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien ça coûte ?",
-        "text": "Je vous annonce le tarif de la visite dès votre appel, sans frais cachés. À titre indicatif : à partir de 120 € TTC, attestation d'entretien incluse. Si lors de l'entretien je repère une pièce d'usure à prévoir, je ne la remplace jamais sans vous établir un devis gratuit au préalable. Retrouvez l'ensemble de mes informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Je vous annonce le tarif de la visite dès votre appel, sans frais cachés. À titre indicatif : 130 € TTC, attestation d'entretien incluse. Si lors de l'entretien je repère une pièce d'usure à prévoir, je ne la remplace jamais sans vous établir un devis gratuit au préalable. Retrouvez l'ensemble de mes informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
       },
       {
         "h2": "Combien de temps pour avoir un rendez-vous ?",
@@ -1189,7 +1189,7 @@ export const services: ServiceFiche[] = [
     "faq": [
       {
         "question": "Combien coûte l'entretien annuel d'une chaudière à Toulouse ?",
-        "reponse": "Le tarif de la visite annuelle est annoncé dès la prise de rendez-vous (à partir de 120 € TTC, attestation d'entretien incluse). Le devis est gratuit et l'attestation d'entretien est incluse."
+        "reponse": "Le tarif de la visite annuelle est annoncé dès la prise de rendez-vous (130 € TTC, attestation d'entretien incluse). Le devis est gratuit et l'attestation d'entretien est incluse."
       },
       {
         "question": "Qui doit payer l'entretien de la chaudière : le locataire ou le propriétaire ?",
@@ -2104,7 +2104,7 @@ export const services: ServiceFiche[] = [
       "Dépannage et remplacement de chauffe-eau et cumulus",
       "Recherche de la fuite qui fait chuter la pression du circuit"
     ],
-    "prix": "Entretien annuel de chaudière à partir de 120 € TTC, dépannage à partir de 130 € TTC hors pièces. Devis gratuit validé avant travaux.",
+    "prix": "Entretien annuel de chaudière à 130 € TTC, dépannage à partir de 130 € TTC hors pièces. Devis gratuit validé avant travaux.",
     "urgence": false,
     "icon": "Thermometer",
     "seoContent": [
@@ -2114,7 +2114,7 @@ export const services: ServiceFiche[] = [
     "sections": [
       {
         "h2": "Entretien et dépannage de chaudière à Muret",
-        "text": "L'entretien annuel de votre chaudière gaz est obligatoire et évite la plupart des pannes d'hiver. Je nettoie le brûleur et le corps de chauffe, je contrôle les sécurités et je vous remets l'attestation d'entretien demandée par votre assurance : à partir de 120 € TTC. En cas de panne, le dépannage démarre à partir de 130 € TTC, hors pièces, avec un devis gratuit avant toute réparation. Pour le détail de la visite, consultez ma page [entretien chaudière à Toulouse](/services/entretien-chaudiere-toulouse) et ma page [chauffage et dépannage de chaudière](/services/chauffage-chaudiere)."
+        "text": "L'entretien annuel de votre chaudière gaz est obligatoire et évite la plupart des pannes d'hiver. Je nettoie le brûleur et le corps de chauffe, je contrôle les sécurités et je vous remets l'attestation d'entretien demandée par votre assurance : 130 € TTC. En cas de panne, le dépannage démarre à partir de 130 € TTC, hors pièces, avec un devis gratuit avant toute réparation. Pour le détail de la visite, consultez ma page [entretien chaudière à Toulouse](/services/entretien-chaudiere-toulouse) et ma page [chauffage et dépannage de chaudière](/services/chauffage-chaudiere)."
       },
       {
         "h2": "Radiateurs, chauffe-eau et circuit de chauffage",
@@ -2134,7 +2134,7 @@ export const services: ServiceFiche[] = [
     "faq": [
       {
         "question": "Combien coûte l'entretien d'une chaudière à Muret ?",
-        "reponse": "À partir de 120 € TTC, attestation d'entretien incluse. Le prix est annoncé à la prise de rendez-vous et, si une pièce d'usure est à prévoir, je vous établis un devis gratuit avant de la remplacer."
+        "reponse": "À partir de 130 € TTC, attestation d'entretien incluse. Le prix est annoncé à la prise de rendez-vous et, si une pièce d'usure est à prévoir, je vous établis un devis gratuit avant de la remplacer."
       },
       {
         "question": "Intervenez-vous en urgence si ma chaudière tombe en panne ?",

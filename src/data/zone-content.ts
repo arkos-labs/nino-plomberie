@@ -205,7 +205,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Muret ?",
-        "text": "Le devis est gratuit et signé avant le premier coup de clé. Vous savez exactement ce que vous payez avant que je ne commence les travaux, sans frais cachés.\n\nVoici les repères tarifaires à Muret : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, entretien annuel de chaudière à partir de 120 € TTC.\n\nRetrouvez l'ensemble des informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs). Pour une salle de bain complète, je prends en charge toute la plomberie et je coordonne les finitions avec un second professionnel : vous gardez un seul interlocuteur et un seul devis gratuit."
+        "text": "Le devis est gratuit et signé avant le premier coup de clé. Vous savez exactement ce que vous payez avant que je ne commence les travaux, sans frais cachés.\n\nVoici les repères tarifaires à Muret : déplacement et diagnostic à 130 € TTC, WC ou évier bouché à 140 € TTC, entretien annuel de chaudière à partir de 130 € TTC.\n\nRetrouvez l'ensemble des informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs). Pour une salle de bain complète, je prends en charge toute la plomberie et je coordonne les finitions avec un second professionnel : vous gardez un seul interlocuteur et un seul devis gratuit."
       },
       {
         "h2": "Les communes voisines où j'interviens",
@@ -1206,7 +1206,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Saint-Lys ?",
-        "text": "Je pose d'abord un diagnostic précis sur place et je vous remets un devis gratuit avant le premier coup de clé. Vous ne payez que ce qui a été validé, et si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Saint-Lys : déplacement et diagnostic à 130 € TTC, entretien annuel de chaudière à partir de 120 € TTC, dépannage courant à partir de 130 € TTC.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs), ma page [plombier à Muret](/intervention/muret) ou la page [plombier dans le Muretain](/zones/muretain)."
+        "text": "Je pose d'abord un diagnostic précis sur place et je vous remets un devis gratuit avant le premier coup de clé. Vous ne payez que ce qui a été validé, et si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les repères tarifaires à Saint-Lys : déplacement et diagnostic à 130 € TTC, entretien annuel de chaudière à partir de 130 € TTC, dépannage courant à partir de 130 € TTC.\n\nConsultez la page [tarifs plombier à Muret et Toulouse](/tarifs), ma page [plombier à Muret](/intervention/muret) ou la page [plombier dans le Muretain](/zones/muretain)."
       },
       {
         "h2": "Questions fréquentes",
@@ -1269,7 +1269,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Balma ?",
-        "text": "Mon fonctionnement est simple : un diagnostic expliqué sur place, suivi d'un devis gratuit signé avant le premier coup de clé. Si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les ordres de prix à Balma : déplacement et diagnostic à 130 € TTC, entretien annuel de chaudière à partir de 120 € TTC, dépannage courant à partir de 130 € TTC.\n\nRetrouvez la grille complète sur la page [tarifs plombier à Muret et Toulouse](/tarifs) ou consultez ma page [plombier à Toulouse](/intervention/toulouse)."
+        "text": "Mon fonctionnement est simple : un diagnostic expliqué sur place, suivi d'un devis gratuit signé avant le premier coup de clé. Si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les ordres de prix à Balma : déplacement et diagnostic à 130 € TTC, entretien annuel de chaudière à partir de 130 € TTC, dépannage courant à partir de 130 € TTC.\n\nRetrouvez la grille complète sur la page [tarifs plombier à Muret et Toulouse](/tarifs) ou consultez ma page [plombier à Toulouse](/intervention/toulouse)."
       },
       {
         "h2": "Questions fréquentes",
@@ -1332,7 +1332,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Combien coûte une intervention à Blagnac ?",
-        "text": "Pas de surprise sur la facture : j'établis un devis gratuit sur place et vous validez le montant avant que je ne commence la réparation. Si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les ordres de grandeur pour Blagnac : déplacement et diagnostic à 130 € TTC, entretien annuel de chaudière à partir de 120 € TTC, dépannage courant à partir de 130 € TTC.\n\nRetrouvez tous les détails sur la page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que sur ma page [plombier à Toulouse](/intervention/toulouse)."
+        "text": "Pas de surprise sur la facture : j'établis un devis gratuit sur place et vous validez le montant avant que je ne commence la réparation. Si la panne revient dans les deux ans, je reviens sans vous refacturer.\n\nVoici les ordres de grandeur pour Blagnac : déplacement et diagnostic à 130 € TTC, entretien annuel de chaudière à partir de 130 € TTC, dépannage courant à partir de 130 € TTC.\n\nRetrouvez tous les détails sur la page [tarifs plombier à Muret et Toulouse](/tarifs), ainsi que sur ma page [plombier à Toulouse](/intervention/toulouse)."
       },
       {
         "h2": "Questions fréquentes",

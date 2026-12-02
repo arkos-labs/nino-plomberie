@@ -534,7 +534,7 @@ Respecter cette **fréquence entretien chaudière** annuelle prolonge nettement 
 
 ## Combien ça coûte à Toulouse
 
-Le prix d'un **entretien chaudière toulouse** doit être annoncé à l'avance, sans surprise. Voici mon repère tarifaire : à partir de 120 € TTC, attestation d'entretien incluse. Vous pouvez aussi consulter ma page [tarifs](/tarifs) pour plus de détails.
+Le prix d'un **entretien chaudière toulouse** doit être annoncé à l'avance, sans surprise. Voici mon repère tarifaire : 130 € TTC, attestation d'entretien incluse. Vous pouvez aussi consulter ma page [tarifs](/tarifs) pour plus de détails.
 
 - **Ce qui est compris dans ma visite** : mon déplacement à Toulouse, Muret ou dans l'agglomération, le nettoyage complet de la chaudière, les contrôles de sécurité et de pression, les réglages et la remise de l'attestation officielle.
 - **Si une pièce d'usure est fatiguée** : si je repère un joint sec ou un purgeur qui suinte, je vous montre la pièce et je valide toujours un devis gratuit avec vous avant de la remplacer.
