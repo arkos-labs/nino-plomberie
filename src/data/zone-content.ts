@@ -1,6 +1,6 @@
 // Contenu éditorial des pages de zone (/intervention/$ville).
 // Chaque page a son propre angle, sa structure et son appel à l'action : ne pas dupliquer d'une commune à l'autre.
-// Faits utilisables : 24h/24 7j/7, plus de 20 ans d'expérience, garantie 2 ans, devis gratuit, 4,4/5 sur 79 avis Google.
+// Faits utilisables : 24h/24 7j/7, plus de 20 ans d'expérience, garantie 2 ans, devis gratuit, 4,3/5 sur 95 avis Google.
 
 export type ZoneCta = "tel" | "form" | "rdv" | "avis"
 
@@ -46,7 +46,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "title": "Plombier Toulouse 24h/24 - Artisan local, devis gratuit",
     "description": "Plombier artisan à Toulouse, pas une plateforme. Dépannage urgence 24h/24 7j/7, devis gratuit validé avant travaux, garantie 2 ans. Basé à Muret, 20 ans de métier.",
     "h1": "Plombier à Toulouse : dépannage 24h/24, artisan basé à Muret",
-    "intro": "Une fuite sous l'évier qui traverse le plancher, un WC bouché en plein dimanche ou un chauffe-eau à l'arrêt : quand vous cherchez un plombier à Toulouse, vous voulez parler directement à l'artisan qui viendra chez vous. Installé au 11 rue François Arago à Muret avec plus de 20 ans de métier, j'interviens 24h/24 et 7j/7 à Toulouse. Noté 4,4/5 sur 79 avis Google, je remets un devis gratuit avant travaux et mes réparations ont une garantie 2 ans : si la panne revient dans les deux ans, je reviens sans vous refacturer.",
+    "intro": "Une fuite sous l'évier qui traverse le plancher, un WC bouché en plein dimanche ou un chauffe-eau à l'arrêt : quand vous cherchez un plombier à Toulouse, vous voulez parler directement à l'artisan qui viendra chez vous. Installé au 11 rue François Arago à Muret avec plus de 20 ans de métier, j'interviens 24h/24 et 7j/7 à Toulouse. Noté 4,3/5 sur 95 avis Google, je remets un devis gratuit avant travaux et mes réparations ont une garantie 2 ans : si la panne revient dans les deux ans, je reviens sans vous refacturer.",
     "sections": [
       {
         "h2": "Quel plombier appeler à Toulouse quand ça fuit ?",
@@ -113,7 +113,7 @@ export const zoneContent: Record<string, ZoneContent> = {
           "**Un seul interlocuteur** : celui qui décroche au 06 50 57 96 20 est l'artisan qui vient réparer chez vous.",
           "**Devis gratuit avant travaux** : diagnostic expliqué et prix écrit avant toute intervention.",
           "**Garantie 2 ans pièces et main-d'œuvre** : si la panne revient dans les deux ans, je reviens sans vous refacturer.",
-          "**4,4/5 sur 79 avis Google** : avis vérifiables sur la page [avis clients](/avis-clients)."
+          "**4,3/5 sur 95 avis Google** : avis vérifiables sur la page [avis clients](/avis-clients)."
         ]
       },
       {
@@ -162,7 +162,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "title": "Plombier Muret - Dépannage 24h/24, artisan local | Nino",
     "description": "Plombier à Muret depuis plus de 20 ans. Dépannage urgence 24h/24, devis gratuit avant travaux, garantie 2 ans. Appelez le 06 50 57 96 20.",
     "h1": "Plombier à Muret : dépannage 24h/24, artisan depuis 20 ans",
-    "intro": "Vous cherchez un plombier à Muret qui habite et travaille réellement dans votre commune ? Mon entreprise, Nino Plomberie, est installée au 11 rue François Arago à Muret (31600) depuis plus de 20 ans. Quand vous composez le 06 50 57 96 20, de jour comme de nuit 24h/24 et 7j/7, vous ne tombez pas sur un standard téléphonique : c'est moi qui décroche et qui me déplace chez vous. Noté 4,4/5 sur 79 avis Google, j'établis toujours un devis gratuit validé avant travaux et si la panne revient dans les 2 ans, je reviens sans vous refacturer.",
+    "intro": "Vous cherchez un plombier à Muret qui habite et travaille réellement dans votre commune ? Mon entreprise, Nino Plomberie, est installée au 11 rue François Arago à Muret (31600) depuis plus de 20 ans. Quand vous composez le 06 50 57 96 20, de jour comme de nuit 24h/24 et 7j/7, vous ne tombez pas sur un standard téléphonique : c'est moi qui décroche et qui me déplace chez vous. Noté 4,3/5 sur 95 avis Google, j'établis toujours un devis gratuit validé avant travaux et si la panne revient dans les 2 ans, je reviens sans vous refacturer.",
     "sections": [
       {
         "h2": "Votre plombier est à Muret, pas à l'autre bout de Toulouse",
@@ -276,7 +276,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "title": "Plombier Seysses - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Seysses : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Seysses : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Vous habitez à Seysses (31600) et vous faites face à une fuite d'eau, un WC bouché ou un chauffe-eau en panne ? Installé dans la commune voisine de Muret au 11 rue François Arago depuis plus de 20 ans, j'interviens 24h/24 et 7j/7 comme plombier à Seysses. Noté 4,4/5 sur 79 avis Google, je vous réponds personnellement au 06 50 57 96 20, j'annonce un devis gratuit avant travaux et j'applique une garantie de 2 ans pièces et main-d'œuvre sur toutes mes réparations.",
+    "intro": "Vous habitez à Seysses (31600) et vous faites face à une fuite d'eau, un WC bouché ou un chauffe-eau en panne ? Installé dans la commune voisine de Muret au 11 rue François Arago depuis plus de 20 ans, j'interviens 24h/24 et 7j/7 comme plombier à Seysses. Noté 4,3/5 sur 95 avis Google, je vous réponds personnellement au 06 50 57 96 20, j'annonce un devis gratuit avant travaux et j'applique une garantie de 2 ans pièces et main-d'œuvre sur toutes mes réparations.",
     "sections": [
       {
         "h2": "Un plombier à Seysses en combien de temps ?",
@@ -363,7 +363,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "title": "Plombier Eaunes - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Eaunes : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Eaunes : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une fuite d'eau sous un évier, un WC bouché ou plus d'eau chaude un soir de semaine ? Si vous cherchez un plombier à Eaunes (31600), mon atelier est situé juste à côté, au 11 rue François Arago à Muret. Artisan indépendant depuis plus de 20 ans et noté 4,4/5 sur 79 avis Google, je vous réponds en direct au 06 50 57 96 20, 24h/24 et 7j/7. Vous obtenez un devis gratuit signé avant travaux et mes réparations sont couvertes par une garantie de 2 ans pièces et main-d'œuvre.",
+    "intro": "Une fuite d'eau sous un évier, un WC bouché ou plus d'eau chaude un soir de semaine ? Si vous cherchez un plombier à Eaunes (31600), mon atelier est situé juste à côté, au 11 rue François Arago à Muret. Artisan indépendant depuis plus de 20 ans et noté 4,3/5 sur 95 avis Google, je vous réponds en direct au 06 50 57 96 20, 24h/24 et 7j/7. Vous obtenez un devis gratuit signé avant travaux et mes réparations sont couvertes par une garantie de 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Eaunes en combien de temps ?",
@@ -466,10 +466,10 @@ export const zoneContent: Record<string, ZoneContent> = {
     }
   },
   "saint-hilaire": {
-    "title": "Plombier Saint-Hilaire (31) : 4,4/5 sur Google",
-    "description": "Plombier à Saint-Hilaire : Nino Plomberie, 4,4/5 sur 79 avis Google, plus de 20 ans d'expérience. Devis gratuit. 06 50 57 96 20.",
+    "title": "Plombier Saint-Hilaire (31) : 4,3/5 sur Google",
+    "description": "Plombier à Saint-Hilaire : Nino Plomberie, 4,3/5 sur 95 avis Google, plus de 20 ans d'expérience. Devis gratuit. 06 50 57 96 20.",
     "h1": "Plombier à Saint-Hilaire : choisir un plombier dont les clients parlent bien",
-    "intro": "Dans les communes autour de Muret, le choix d'un artisan passe beaucoup par les recommandations. Nino Plomberie est noté 4,4/5 sur 79 avis Google, et compte plus de 20 ans d'expérience.",
+    "intro": "Dans les communes autour de Muret, le choix d'un artisan passe beaucoup par les recommandations. Nino Plomberie est noté 4,3/5 sur 95 avis Google, et compte plus de 20 ans d'expérience.",
     "sections": [
       {
         "h2": "Ce que disent les clients",
@@ -514,7 +514,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "title": "Plombier Frouzins - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Frouzins : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Frouzins : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une fuite sur une arrivée d'eau, un WC bouché ou une chaudière qui ne démarre plus ? Si vous cherchez un plombier à Frouzins (31270), j'interviens 24h/24 et 7j/7 depuis mon atelier voisin de Muret. Artisan indépendant avec plus de 20 ans de métier et une note de 4,4/5 sur 79 avis Google, je vous réponds directement au 06 50 57 96 20 sans centre d'appels. Vous bénéficiez d'un devis gratuit signé avant travaux et d'une garantie 2 ans pièces et main-d'œuvre.",
+    "intro": "Une fuite sur une arrivée d'eau, un WC bouché ou une chaudière qui ne démarre plus ? Si vous cherchez un plombier à Frouzins (31270), j'interviens 24h/24 et 7j/7 depuis mon atelier voisin de Muret. Artisan indépendant avec plus de 20 ans de métier et une note de 4,3/5 sur 95 avis Google, je vous réponds directement au 06 50 57 96 20 sans centre d'appels. Vous bénéficiez d'un devis gratuit signé avant travaux et d'une garantie 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Frouzins en combien de temps ?",
@@ -742,9 +742,9 @@ export const zoneContent: Record<string, ZoneContent> = {
   },
   "bois-de-la-pierre": {
     "title": "Plombier Bois-de-la-Pierre : artisan de confiance",
-    "description": "Bois-de-la-Pierre : Nino Plomberie, 4,4/5 sur 79 avis Google. Artisan de Muret, devis gratuit, garantie 2 ans. 06 50 57 96 20.",
+    "description": "Bois-de-la-Pierre : Nino Plomberie, 4,3/5 sur 95 avis Google. Artisan de Muret, devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Bois-de-la-Pierre : choisissez un artisan dont les avis sont publics",
-    "intro": "Quand on habite un petit village, on veut un artisan fiable. Nino Plomberie affiche 4,4/5 sur 79 avis Google : vous pouvez les consulter avant d'appeler.",
+    "intro": "Quand on habite un petit village, on veut un artisan fiable. Nino Plomberie affiche 4,3/5 sur 95 avis Google : vous pouvez les consulter avant d'appeler.",
     "sections": [
       {
         "h2": "Ce qu'il faut savoir avant de choisir",
@@ -769,7 +769,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "title": "Plombier Cugnaux - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Cugnaux : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Cugnaux : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Vous cherchez un plombier à Cugnaux (31270) pour une fuite d'eau urgente, un WC bouché ou une panne de chauffe-eau ? Installé à Muret depuis plus de 20 ans (noté 4,4/5 sur 79 avis Google), j'interviens 24h/24 et 7j/7 dans tous les quartiers de Cugnaux. Quand vous appelez le 06 50 57 96 20, vous parlez directement à l'artisan qui se déplace chez vous, avec un devis gratuit signé avant travaux et une garantie 2 ans pièces et main-d'œuvre.",
+    "intro": "Vous cherchez un plombier à Cugnaux (31270) pour une fuite d'eau urgente, un WC bouché ou une panne de chauffe-eau ? Installé à Muret depuis plus de 20 ans (noté 4,3/5 sur 95 avis Google), j'interviens 24h/24 et 7j/7 dans tous les quartiers de Cugnaux. Quand vous appelez le 06 50 57 96 20, vous parlez directement à l'artisan qui se déplace chez vous, avec un devis gratuit signé avant travaux et une garantie 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Cugnaux en combien de temps ?",
@@ -832,7 +832,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "title": "Plombier Portet-sur-Garonne - Dépannage 24h/24 | Nino",
     "description": "Plombier à Portet-sur-Garonne : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Portet-sur-Garonne : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Vous cherchez un plombier à Portet-sur-Garonne (31120) pour stopper une fuite d'eau, déboucher une canalisation ou dépanner un chauffe-eau chez vous ou dans votre commerce ? Mon atelier est situé tout près, à Muret, sur le même axe de la RD820. Artisan indépendant depuis plus de 20 ans (4,4/5 sur 79 avis Google), j'interviens 24h/24 et 7j/7 avec un devis gratuit validé avant travaux et une garantie 2 ans pièces et main-d'œuvre. Appelez le 06 50 57 96 20.",
+    "intro": "Vous cherchez un plombier à Portet-sur-Garonne (31120) pour stopper une fuite d'eau, déboucher une canalisation ou dépanner un chauffe-eau chez vous ou dans votre commerce ? Mon atelier est situé tout près, à Muret, sur le même axe de la RD820. Artisan indépendant depuis plus de 20 ans (4,3/5 sur 95 avis Google), j'interviens 24h/24 et 7j/7 avec un devis gratuit validé avant travaux et une garantie 2 ans pièces et main-d'œuvre. Appelez le 06 50 57 96 20.",
     "sections": [
       {
         "h2": "Un plombier à Portet-sur-Garonne en combien de temps ?",
@@ -939,7 +939,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "title": "Plombier Tournefeuille - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Tournefeuille : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Tournefeuille : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une fuite sous évier, une canalisation bouchée ou une panne d'eau chaude dans l'ouest toulousain ? Si vous cherchez un plombier à Tournefeuille (31170), j'interviens 24h/24 et 7j/7 depuis mon atelier de Muret. Artisan indépendant avec plus de 20 ans de métier et une note de 4,4/5 sur 79 avis Google, je me déplace personnellement sans passer par une plateforme. Vous bénéficiez d'un devis gratuit validé avant travaux et d'une garantie 2 ans pièces et main-d'œuvre. Appelez le 06 50 57 96 20.",
+    "intro": "Une fuite sous évier, une canalisation bouchée ou une panne d'eau chaude dans l'ouest toulousain ? Si vous cherchez un plombier à Tournefeuille (31170), j'interviens 24h/24 et 7j/7 depuis mon atelier de Muret. Artisan indépendant avec plus de 20 ans de métier et une note de 4,3/5 sur 95 avis Google, je me déplace personnellement sans passer par une plateforme. Vous bénéficiez d'un devis gratuit validé avant travaux et d'une garantie 2 ans pièces et main-d'œuvre. Appelez le 06 50 57 96 20.",
     "sections": [
       {
         "h2": "Un plombier à Tournefeuille en combien de temps ?",
@@ -1066,10 +1066,10 @@ export const zoneContent: Record<string, ZoneContent> = {
     }
   },
   "noe": {
-    "title": "Plombier Noé : artisan noté 4,4/5 sur Google",
-    "description": "Plombier à Noé : Nino Plomberie, 4,4/5 sur 79 avis Google. Artisan de Muret, devis gratuit, garantie 2 ans. 06 50 57 96 20.",
+    "title": "Plombier Noé : artisan noté 4,3/5 sur Google",
+    "description": "Plombier à Noé : Nino Plomberie, 4,3/5 sur 95 avis Google. Artisan de Muret, devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Noé : un plombier choisi sur avis, pas sur promesse",
-    "intro": "Dans un village comme Noé, on choisit son artisan avec soin. Nino Plomberie affiche 4,4/5 sur 79 avis Google, consultables sur sa fiche.",
+    "intro": "Dans un village comme Noé, on choisit son artisan avec soin. Nino Plomberie affiche 4,3/5 sur 95 avis Google, consultables sur sa fiche.",
     "sections": [
       {
         "h2": "Ce que vous pouvez attendre",
@@ -1114,7 +1114,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "title": "Plombier Carbonne - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Carbonne : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Carbonne : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Vous habitez dans le Volvestre et vous cherchez un plombier à Carbonne capable de se déplacer rapidement pour une fuite d'eau, un WC bouché ou un chauffe-eau en panne ? Installé à Muret au pied de l'A64 avec plus de 20 ans de métier (noté 4,4/5 sur 79 avis Google), j'interviens 24h/24 et 7j/7 à Carbonne (31390). Vous parlez directement à l'artisan qui réalise les travaux, avec un devis gratuit validé avant intervention et une garantie de 2 ans pièces et main-d'œuvre. Appelez le 06 50 57 96 20.",
+    "intro": "Vous habitez dans le Volvestre et vous cherchez un plombier à Carbonne capable de se déplacer rapidement pour une fuite d'eau, un WC bouché ou un chauffe-eau en panne ? Installé à Muret au pied de l'A64 avec plus de 20 ans de métier (noté 4,3/5 sur 95 avis Google), j'interviens 24h/24 et 7j/7 à Carbonne (31390). Vous parlez directement à l'artisan qui réalise les travaux, avec un devis gratuit validé avant intervention et une garantie de 2 ans pièces et main-d'œuvre. Appelez le 06 50 57 96 20.",
     "sections": [
       {
         "h2": "Un plombier à Carbonne en combien de temps ?",
@@ -1177,7 +1177,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "title": "Plombier Saint-Lys - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Saint-Lys : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Saint-Lys : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une fuite d'eau, une chaudière en arrêt ou un ballon d'eau chaude qui ne chauffe plus à l'ouest du Muretain ? Si vous cherchez un plombier à Saint-Lys (31470), j'interviens 24h/24 et 7j/7 depuis mon atelier de Muret. Artisan plombier-chauffagiste avec plus de 20 ans de métier et noté 4,4/5 sur 79 avis Google, je vous réponds en direct au 06 50 57 96 20, sans plateforme ni sous-traitance. Devis gratuit avant travaux et garantie 2 ans pièces et main-d'œuvre.",
+    "intro": "Une fuite d'eau, une chaudière en arrêt ou un ballon d'eau chaude qui ne chauffe plus à l'ouest du Muretain ? Si vous cherchez un plombier à Saint-Lys (31470), j'interviens 24h/24 et 7j/7 depuis mon atelier de Muret. Artisan plombier-chauffagiste avec plus de 20 ans de métier et noté 4,3/5 sur 95 avis Google, je vous réponds en direct au 06 50 57 96 20, sans plateforme ni sous-traitance. Devis gratuit avant travaux et garantie 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Saint-Lys en combien de temps ?",
@@ -1240,7 +1240,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "title": "Plombier Balma - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Balma : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Balma : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une fuite d'eau, un chauffe-eau à l'arrêt ou une chaudière qui ne chauffe plus à l'est de Toulouse ? Si vous cherchez un plombier à Balma réactif et ponctuel, j'interviens 24h/24 et 7j/7 depuis mon atelier de Muret. Artisan indépendant avec plus de 20 ans de métier et une note de 4,4/5 sur 79 avis Google, je vous réponds directement au 06 50 57 96 20. Le devis gratuit est validé avant travaux et chaque réparation est couverte par ma garantie 2 ans pièces et main-d'œuvre.",
+    "intro": "Une fuite d'eau, un chauffe-eau à l'arrêt ou une chaudière qui ne chauffe plus à l'est de Toulouse ? Si vous cherchez un plombier à Balma réactif et ponctuel, j'interviens 24h/24 et 7j/7 depuis mon atelier de Muret. Artisan indépendant avec plus de 20 ans de métier et une note de 4,3/5 sur 95 avis Google, je vous réponds directement au 06 50 57 96 20. Le devis gratuit est validé avant travaux et chaque réparation est couverte par ma garantie 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Balma en combien de temps ?",
@@ -1303,7 +1303,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "title": "Plombier Blagnac - Dépannage 24h/24, chauffage | Nino",
     "description": "Plombier à Blagnac : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Blagnac : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une fuite d'eau à 6 h du matin avant de partir travailler, une chaudière en sécurité en rentrant de poste à 22 h ou un WC bouché : si vous cherchez un plombier à Blagnac, je vous réponds en direct au 06 50 57 96 20, 24h/24 et 7j/7. Artisan plombier et chauffagiste installé à Muret avec plus de 20 ans de métier (4,4/5 sur 79 avis Google), j'interviens sans intermédiaire avec un devis gratuit signé avant travaux et une garantie de 2 ans pièces et main-d'œuvre.",
+    "intro": "Une fuite d'eau à 6 h du matin avant de partir travailler, une chaudière en sécurité en rentrant de poste à 22 h ou un WC bouché : si vous cherchez un plombier à Blagnac, je vous réponds en direct au 06 50 57 96 20, 24h/24 et 7j/7. Artisan plombier et chauffagiste installé à Muret avec plus de 20 ans de métier (4,3/5 sur 95 avis Google), j'interviens sans intermédiaire avec un devis gratuit signé avant travaux et une garantie de 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Blagnac en combien de temps ?",
@@ -1366,7 +1366,7 @@ export const zoneContent: Record<string, ZoneContent> = {
     "title": "Plombier Colomiers - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Colomiers : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Colomiers : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Vous avez une fuite d'eau, une canalisation bouchée ou un chauffe-eau en panne et vous cherchez un plombier à Colomiers ? Artisan indépendant basé à Muret depuis plus de 20 ans, j'interviens 24h/24 et 7j/7 dans tous les quartiers columérins. Noté 4,4/5 sur 79 avis Google, je me déplace personnellement sans passer par une plateforme ni un sous-traitant. Vous recevez un devis gratuit validé avant travaux et mes interventions bénéficient d'une garantie 2 ans pièces et main-d'œuvre. Appelez-moi au 06 50 57 96 20.",
+    "intro": "Vous avez une fuite d'eau, une canalisation bouchée ou un chauffe-eau en panne et vous cherchez un plombier à Colomiers ? Artisan indépendant basé à Muret depuis plus de 20 ans, j'interviens 24h/24 et 7j/7 dans tous les quartiers columérins. Noté 4,3/5 sur 95 avis Google, je me déplace personnellement sans passer par une plateforme ni un sous-traitant. Vous recevez un devis gratuit validé avant travaux et mes interventions bénéficient d'une garantie 2 ans pièces et main-d'œuvre. Appelez-moi au 06 50 57 96 20.",
     "sections": [
       {
         "h2": "Un plombier à Colomiers en combien de temps ?",
@@ -1482,7 +1482,7 @@ export const zoneContent: Record<string, ZoneContent> = {
   },
   "aucamville": {
     "title": "Plombier Aucamville : artisan de confiance, devis gratuit",
-    "description": "Aucamville : Nino Plomberie, plus de 20 ans d'expérience, 4,4/5 sur Google. Dépannage, chauffe-eau, salle de bain. 06 50 57 96 20.",
+    "description": "Aucamville : Nino Plomberie, plus de 20 ans d'expérience, 4,3/5 sur Google. Dépannage, chauffe-eau, salle de bain. 06 50 57 96 20.",
     "h1": "Plombier à Aucamville : un artisan qui explique avant de réparer",
     "intro": "Au nord de Toulouse, Aucamville est une commune où se côtoient pavillons et petits collectifs. Un plombier qui explique clairement le problème évite les mauvaises surprises.",
     "sections": [
@@ -1492,7 +1492,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Ce que disent les avis",
-        "text": "4,4/5 sur 79 avis Google, à consulter avant d'appeler."
+        "text": "4,3/5 sur 95 avis Google, à consulter avant d'appeler."
       }
     ],
     "cta": {
@@ -1616,13 +1616,13 @@ export const zoneContent: Record<string, ZoneContent> = {
   },
   "saint-jory": {
     "title": "Plombier Saint-Jory : artisan fiable, garantie 2 ans",
-    "description": "Saint-Jory : Nino Plomberie, 4,4/5 sur 79 avis Google. Dépannage, chauffe-eau, plomberie neuve. Devis gratuit. 06 50 57 96 20.",
+    "description": "Saint-Jory : Nino Plomberie, 4,3/5 sur 95 avis Google. Dépannage, chauffe-eau, plomberie neuve. Devis gratuit. 06 50 57 96 20.",
     "h1": "Plombier à Saint-Jory : un plombier dont les avis parlent pour lui",
     "intro": "Au nord de Toulouse, Saint-Jory associe habitat résidentiel et zone logistique. Pour ses habitants, choisir un artisan fiable passe souvent par les avis.",
     "sections": [
       {
         "h2": "Ce que disent les clients",
-        "text": "4,4/5 sur 79 avis Google, à lire avant d'appeler."
+        "text": "4,3/5 sur 95 avis Google, à lire avant d'appeler."
       },
       {
         "h2": "Ce que vous obtenez",

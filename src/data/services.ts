@@ -87,7 +87,7 @@ export const services: ServiceFiche[] = [
     "urgence": true,
     "icon": "Droplets",
     "seoContent": [
-      "Basé au 11 rue François Arago à Muret, j'exerce comme plombier-chauffagiste depuis plus de 20 ans (plus de 150 interventions à Toulouse sur trois ans, note de 4,4/5 sur 79 avis Google). La nuit ou le dimanche, c'est moi qui décroche et qui interviens avec un devis gratuit signé avant travaux."
+      "Basé au 11 rue François Arago à Muret, j'exerce comme plombier-chauffagiste depuis plus de 20 ans (plus de 150 interventions à Toulouse sur trois ans, note de 4,3/5 sur 95 avis Google). La nuit ou le dimanche, c'est moi qui décroche et qui interviens avec un devis gratuit signé avant travaux."
     ],
     "sections": [
       {
@@ -134,7 +134,7 @@ export const services: ServiceFiche[] = [
           "**Pas de sous-traitance** : je travaille seul, sans centre d'appels ni commercial au pourcentage.",
           "**Pas de remplacement abusif** : quand un joint ou un groupe de sécurité suffit à stopper la fuite, je répare la pièce au lieu de tout changer."
         ],
-        "after": "Mon nom figure sur mon camion et sur mes 79 avis Google (note de 4,4/5)."
+        "after": "Mon nom figure sur mon camion et sur mes 95 avis Google (note de 4,3/5)."
       },
       {
         "h2": "Comment se passe une intervention",
@@ -236,7 +236,7 @@ export const services: ServiceFiche[] = [
     ],
     "heroImage": "/realisations/photo-02.jpg",
     "enBref": "Je localise et je répare vos fuites d'eau à Toulouse, Muret et en Haute-Garonne, 24h/24 et 7j/7 : détection sans casse des fuites encastrées, réparation de canalisation cuivre, PER ou multicouche, joint, robinet ou chauffe-eau. Devis gratuit validé avant travaux et réparation garantie 2 ans pièces et main-d'œuvre.",
-    "description": "Une auréole au plafond, un mur qui cloque ou un compteur d'eau qui tourne tout seul : je cherche l'origine exacte de la fuite avant d'ouvrir quoi que ce soit. Artisan plombier depuis plus de 20 ans (4,4/5 sur 79 avis Google), j'interviens à Muret et Toulouse avec devis gratuit avant travaux.",
+    "description": "Une auréole au plafond, un mur qui cloque ou un compteur d'eau qui tourne tout seul : je cherche l'origine exacte de la fuite avant d'ouvrir quoi que ce soit. Artisan plombier depuis plus de 20 ans (4,3/5 sur 95 avis Google), j'interviens à Muret et Toulouse avec devis gratuit avant travaux.",
     "details": [
       "Recherche de fuite sans casse (cloisons, dalles, coffrages)",
       "Contrôle de pression et test d'étanchéité des réseaux",
@@ -505,7 +505,7 @@ export const services: ServiceFiche[] = [
       "Ramonville-Saint-Agne"
     ],
     "heroImage": "/realisations/photo-07.jpg",
-    "enBref": "Je dépanne, je remplace et j'installe votre chauffe-eau ou cumulus à Muret, Toulouse et en Haute-Garonne, 7j/7 : panne d'eau chaude, ballon qui fuit, résistance entartrée ou groupe de sécurité qui coule. Artisan depuis plus de 20 ans (4,4/5 sur 79 avis), devis gratuit validé avant travaux et garantie 2 ans.",
+    "enBref": "Je dépanne, je remplace et j'installe votre chauffe-eau ou cumulus à Muret, Toulouse et en Haute-Garonne, 7j/7 : panne d'eau chaude, ballon qui fuit, résistance entartrée ou groupe de sécurité qui coule. Artisan depuis plus de 20 ans (4,3/5 sur 95 avis), devis gratuit validé avant travaux et garantie 2 ans.",
     "description": "Plus d'eau chaude sous la douche, un disjoncteur qui saute ou un ballon qui goutte au garage : j'interviens à Muret et Toulouse, même le week-end, pour diagnostiquer la panne et réparer ou remplacer votre chauffe-eau sans attendre.",
     "details": [
       "Diagnostic de panne électrique ou hydraulique sur chauffe-eau",
@@ -653,7 +653,7 @@ export const services: ServiceFiche[] = [
     "urgence": true,
     "icon": "Thermometer",
     "seoContent": [
-      "Installé au 11 rue François Arago à [Muret](/intervention/muret) depuis plus de 20 ans, j'interviens sur les chaudières murales et au sol dans toute l'agglomération toulousaine (plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans, note de 4,4/5 sur 79 avis Google). Quand le chauffage s'arrête par temps froid, vous m'appelez directement au 06 50 57 96 20 et je vous annonce mon créneau réel sans passer par un centre d'appels.",
+      "Installé au 11 rue François Arago à [Muret](/intervention/muret) depuis plus de 20 ans, j'interviens sur les chaudières murales et au sol dans toute l'agglomération toulousaine (plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans, note de 4,3/5 sur 95 avis Google). Quand le chauffage s'arrête par temps froid, vous m'appelez directement au 06 50 57 96 20 et je vous annonce mon créneau réel sans passer par un centre d'appels.",
       "Avant toute réparation ou remplacement de pièce sur votre chaudière ou vos radiateurs, j'établis un devis gratuit écrit que vous validez. Vous connaissez le prix exact à l'avance et mon intervention est couverte par ma garantie de 2 ans pièces et main-d'œuvre."
     ],
     "sections": [
@@ -688,7 +688,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Pourquoi un seul artisan pour l'eau et le chauffage",
-        "text": "Cette page détaille mes interventions techniques sur votre chaudière et vos radiateurs. Si vous cherchez à comprendre comment j'interviens à la fois sur vos réseaux d'eau sanitaire et sur votre chauffage central, consultez ma page [plombier chauffagiste à Toulouse](/services/plombier-chauffagiste-toulouse). Une baisse de pression sur la chaudière cache souvent une micro-fuite sur un tuyau ou un raccord de radiateur : en traitant les deux métiers moi-même depuis mon atelier du 11 rue François Arago à Muret (note de 4,4/5 sur 79 avis), je trouve la cause réelle dès la première visite."
+        "text": "Cette page détaille mes interventions techniques sur votre chaudière et vos radiateurs. Si vous cherchez à comprendre comment j'interviens à la fois sur vos réseaux d'eau sanitaire et sur votre chauffage central, consultez ma page [plombier chauffagiste à Toulouse](/services/plombier-chauffagiste-toulouse). Une baisse de pression sur la chaudière cache souvent une micro-fuite sur un tuyau ou un raccord de radiateur : en traitant les deux métiers moi-même depuis mon atelier du 11 rue François Arago à Muret (note de 4,3/5 sur 95 avis), je trouve la cause réelle dès la première visite."
       }
     ],
     "photos": [
@@ -781,7 +781,7 @@ export const services: ServiceFiche[] = [
     "urgence": false,
     "icon": "Bath",
     "seoContent": [
-      "Depuis mon atelier du 11 rue François Arago à [Muret](/intervention/muret), j'accompagne les propriétaires de Muret, [Toulouse](/intervention/toulouse), [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille) dans la transformation complète de leur salle de bain. Avec plus de 20 ans de métier et une note de 4,4/5 sur 79 avis Google, je conçois des pièces d'eau durables où chaque raccord encastré et chaque pente d'écoulement sont vérifiés avant la pose du carrelage.",
+      "Depuis mon atelier du 11 rue François Arago à [Muret](/intervention/muret), j'accompagne les propriétaires de Muret, [Toulouse](/intervention/toulouse), [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille) dans la transformation complète de leur salle de bain. Avec plus de 20 ans de métier et une note de 4,3/5 sur 95 avis Google, je conçois des pièces d'eau durables où chaque raccord encastré et chaque pente d'écoulement sont vérifiés avant la pose du carrelage.",
       "Pour vous éviter de jongler entre plusieurs entreprises qui s'attendent mutuellement, je gère l'intégralité de la plomberie et des équipements sanitaires et j'interviens en binôme avec un second professionnel de confiance sur les rénovations complètes (placo hydrofuge, étanchéité, carrelage, faïence et peinture). Vous gardez un seul interlocuteur, un devis gratuit détaillé et une garantie de 2 ans pièces et main-d'œuvre."
     ],
     "sections": [
@@ -944,7 +944,7 @@ export const services: ServiceFiche[] = [
       "Ramonville-Saint-Agne"
     ],
     "heroImage": "/realisations/photo-02.jpg",
-    "enBref": "J'assure le dépannage de plomberie à Toulouse et en Haute-Garonne, 24h/24 et 7j/7 : fuite d'eau, WC ou évier bouché, chauffe-eau en panne, robinetterie, chasse d'eau et chaudière. Artisan indépendant basé à Muret avec plus de 20 ans de métier (4,4/5 sur 79 avis), devis gratuit signé avant travaux et garantie 2 ans.",
+    "enBref": "J'assure le dépannage de plomberie à Toulouse et en Haute-Garonne, 24h/24 et 7j/7 : fuite d'eau, WC ou évier bouché, chauffe-eau en panne, robinetterie, chasse d'eau et chaudière. Artisan indépendant basé à Muret avec plus de 20 ans de métier (4,3/5 sur 95 avis), devis gratuit signé avant travaux et garantie 2 ans.",
     "description": "Un robinet qui fuit, une chasse d'eau qui coule en continu, un WC bouché ou un chauffe-eau froid : à Toulouse, j'interviens personnellement avec mon camion-atelier. Vous m'appelez en direct au 06 50 57 96 20, sans plateforme.",
     "details": [
       "Réparation de fuite sur robinet, siphon, raccord ou canalisation",
@@ -1118,7 +1118,7 @@ export const services: ServiceFiche[] = [
     ],
     "heroImage": "/realisations/photo-11.jpg",
     "ctaButtonLabel": "Prendre rendez-vous",
-    "enBref": "Je réalise l'entretien annuel obligatoire de votre chaudière à Toulouse, Muret et en Haute-Garonne : nettoyage complet du brûleur et du corps de chauffe, contrôle des sécurités et du tirage, vérification de la pression et remise de l'attestation d'entretien. Artisan chauffagiste depuis plus de 20 ans (4,4/5 sur 79 avis).",
+    "enBref": "Je réalise l'entretien annuel obligatoire de votre chaudière à Toulouse, Muret et en Haute-Garonne : nettoyage complet du brûleur et du corps de chauffe, contrôle des sécurités et du tirage, vérification de la pression et remise de l'attestation d'entretien. Artisan chauffagiste depuis plus de 20 ans (4,3/5 sur 95 avis).",
     "description": "Faire entretenir sa chaudière chaque année évite les pannes en plein hiver, réduit la consommation de gaz et répond à l'obligation légale. J'interviens à Toulouse et Muret sur rendez-vous au 06 50 57 96 20.",
     "details": [
       "Nettoyage du corps de chauffe, du brûleur et de la veilleuse",
@@ -1132,7 +1132,7 @@ export const services: ServiceFiche[] = [
     "urgence": false,
     "icon": "Thermometer",
     "seoContent": [
-      "Basé au 11 rue François Arago à [Muret](/intervention/muret), j'interviens depuis plus de 20 ans chez les particuliers à [Toulouse](/intervention/toulouse), [Colomiers](/intervention/colomiers), [Tournefeuille](/intervention/tournefeuille) et dans toute la Haute-Garonne (plus de 150 interventions à Toulouse sur trois ans, note de 4,4/5 sur 79 avis Google). Contrairement aux grands contrats d'entretien où le technicien change chaque année et passe en dix minutes, je prends le temps de nettoyer et de contrôler réellement chaque organe de votre chaudière.",
+      "Basé au 11 rue François Arago à [Muret](/intervention/muret), j'interviens depuis plus de 20 ans chez les particuliers à [Toulouse](/intervention/toulouse), [Colomiers](/intervention/colomiers), [Tournefeuille](/intervention/tournefeuille) et dans toute la Haute-Garonne (plus de 150 interventions à Toulouse sur trois ans, note de 4,3/5 sur 95 avis Google). Contrairement aux grands contrats d'entretien où le technicien change chaque année et passe en dix minutes, je prends le temps de nettoyer et de contrôler réellement chaque organe de votre chaudière.",
       "À chaque visite annuelle, je vérifie aussi l'équilibre de votre réseau de chauffage et je vous donne des conseils concrets pour régler votre thermostat d'ambiance sans gaspiller de gaz. Vous repartez avec une chaudière fiable pour tout l'hiver et votre attestation officielle en main."
     ],
     "sections": [
@@ -1243,8 +1243,8 @@ export const services: ServiceFiche[] = [
       "Ramonville-Saint-Agne"
     ],
     "heroImage": "/realisations/photo-11.jpg",
-    "enBref": "Artisan plombier chauffagiste indépendant basé au 11 rue François Arago à Muret, j'interviens à Toulouse et en Haute-Garonne depuis plus de 20 ans. Noté 4,4/5 sur 79 avis Google, j'assure vos dépannages 24h/24, votre chaudière et votre plomberie avec devis gratuit avant travaux et garantie 2 ans. Pas de plateforme, pas de centre d'appels : vous parlez à celui qui intervient.",
-    "description": "Toulousaine des Minimes, appartement des Carmes ou maison à Lardenne : j'ai plus de 20 ans de métier, une note de 4,4/5 sur 79 avis et toutes mes réparations sont couvertes par une garantie 2 ans. Pas de plateforme, pas de centre d'appels : vous parlez à celui qui intervient.",
+    "enBref": "Artisan plombier chauffagiste indépendant basé au 11 rue François Arago à Muret, j'interviens à Toulouse et en Haute-Garonne depuis plus de 20 ans. Noté 4,3/5 sur 95 avis Google, j'assure vos dépannages 24h/24, votre chaudière et votre plomberie avec devis gratuit avant travaux et garantie 2 ans. Pas de plateforme, pas de centre d'appels : vous parlez à celui qui intervient.",
+    "description": "Toulousaine des Minimes, appartement des Carmes ou maison à Lardenne : j'ai plus de 20 ans de métier, une note de 4,3/5 sur 95 avis et toutes mes réparations sont couvertes par une garantie 2 ans. Pas de plateforme, pas de centre d'appels : vous parlez à celui qui intervient.",
     "details": [
       "Dépannage plomberie et chauffage 24h/24 et 7j/7",
       "Entretien annuel et dépannage de chaudière",
@@ -1257,7 +1257,7 @@ export const services: ServiceFiche[] = [
     "urgence": false,
     "icon": "Thermometer",
     "seoContent": [
-      "Depuis plus de 20 ans, j'accompagne les propriétaires et locataires de [Toulouse](/intervention/toulouse), [Muret](/intervention/muret), [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille) aussi bien sur leurs réseaux d'eau sanitaire que sur leurs installations de chauffage central. Avec plus de 150 interventions à Toulouse sur trois ans et une note de 4,4/5 sur 79 avis Google, je défends un métier d'artisan de proximité où le client connaît le prix avant le premier coup de clé.",
+      "Depuis plus de 20 ans, j'accompagne les propriétaires et locataires de [Toulouse](/intervention/toulouse), [Muret](/intervention/muret), [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille) aussi bien sur leurs réseaux d'eau sanitaire que sur leurs installations de chauffage central. Avec plus de 150 interventions à Toulouse sur trois ans et une note de 4,3/5 sur 95 avis Google, je défends un métier d'artisan de proximité où le client connaît le prix avant le premier coup de clé.",
       "Que vous ayez besoin d'un dépannage en pleine nuit, du remplacement d'un radiateur sèche-serviettes, de la réparation d'une fuite sur un collecteur ou de la remise en route de votre chaudière avant l'hiver, je me déplace personnellement et j'établis un devis gratuit écrit avant de commencer."
     ],
     "sections": [
@@ -1368,7 +1368,7 @@ export const services: ServiceFiche[] = [
       "Ramonville-Saint-Agne"
     ],
     "heroImage": "/realisations/photo-14.jpg",
-    "enBref": "Je rénove votre salle de bain à Toulouse du début à la fin : dépose, arrivées et évacuations d'eau, étanchéité, carrelage, douche à l'italienne ou receveur extra-plat, WC suspendu et meuble vasque. Artisan depuis plus de 20 ans (4,4/5 sur 79 avis), devis gratuit détaillé et garantie 2 ans.",
+    "enBref": "Je rénove votre salle de bain à Toulouse du début à la fin : dépose, arrivées et évacuations d'eau, étanchéité, carrelage, douche à l'italienne ou receveur extra-plat, WC suspendu et meuble vasque. Artisan depuis plus de 20 ans (4,3/5 sur 95 avis), devis gratuit détaillé et garantie 2 ans.",
     "description": "En appartement ancien au Capitole ou aux Carmes comme en maison aux Minimes ou à Lardenne, je pilote la rénovation complète de votre salle de bain à Toulouse. Vous gardez un seul interlocuteur du premier métré jusqu'aux finitions.",
     "details": [
       "Visite technique et prise de cotes à Toulouse",
@@ -1382,7 +1382,7 @@ export const services: ServiceFiche[] = [
     "urgence": false,
     "icon": "Bath",
     "seoContent": [
-      "Rénover une salle de bain dans un immeuble toulousain demande de l'expérience : murs qui ne sont pas d'équerre, planchers bois anciens, colonnes en fonte à respecter et accès parfois étroits par l'escalier. Basé au 11 rue François Arago à [Muret](/intervention/muret), j'ai réalisé plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans (note de 4,4/5 sur 79 avis Google). Sur les chantiers complets, je travaille en binôme avec un second professionnel de confiance pour que la plomberie, le placo, le carrelage et la peinture s'enchaînent sans temps mort.",
+      "Rénover une salle de bain dans un immeuble toulousain demande de l'expérience : murs qui ne sont pas d'équerre, planchers bois anciens, colonnes en fonte à respecter et accès parfois étroits par l'escalier. Basé au 11 rue François Arago à [Muret](/intervention/muret), j'ai réalisé plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans (note de 4,3/5 sur 95 avis Google). Sur les chantiers complets, je travaille en binôme avec un second professionnel de confiance pour que la plomberie, le placo, le carrelage et la peinture s'enchaînent sans temps mort.",
       "Avant le moindre démontage, nous validons ensemble l'implantation de chaque élément (douche, meuble vasque, WC suspendu, sèche-serviettes) et je vous remets un devis gratuit détaillé poste par poste. Mes installations sont couvertes par ma garantie de 2 ans pièces et main-d'œuvre, et vous pouvez découvrir d'autres chantiers sur ma page [réalisations](/realisations)."
     ],
     "sections": [
@@ -1522,7 +1522,7 @@ export const services: ServiceFiche[] = [
     "urgence": false,
     "icon": "Wrench",
     "seoContent": [
-      "Basé au 11 rue François Arago à [Muret](/intervention/muret) depuis plus de 20 ans, j'interviens chaque semaine à [Toulouse](/intervention/toulouse), [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille) pour remplacer des robinets usés, réparer des chasses d'eau ou poser des sanitaires neufs. Avec plus de 150 interventions à Toulouse sur trois ans et une note de 4,4/5 sur 79 avis Google, je soigne autant l'étanchéité cachée que les finitions visibles.",
+      "Basé au 11 rue François Arago à [Muret](/intervention/muret) depuis plus de 20 ans, j'interviens chaque semaine à [Toulouse](/intervention/toulouse), [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille) pour remplacer des robinets usés, réparer des chasses d'eau ou poser des sanitaires neufs. Avec plus de 150 interventions à Toulouse sur trois ans et une note de 4,3/5 sur 95 avis Google, je soigne autant l'étanchéité cachée que les finitions visibles.",
       "Un robinet qui goutte ou un mécanisme de WC entartré finit par coûter cher sur la facture d'eau annuelle. Quand vous m'appelez au 06 50 57 96 20, je vérifie d'abord si une simple réparation suffit avant de vous proposer un remplacement, toujours avec un devis gratuit signé avant travaux et ma garantie de 2 ans pièces et main-d'œuvre."
     ],
     "sections": [
@@ -1645,7 +1645,7 @@ export const services: ServiceFiche[] = [
     "urgence": false,
     "icon": "Building2",
     "seoContent": [
-      "Basé au 11 rue François Arago à [Muret](/intervention/muret) avec plus de 20 ans de métier (note de 4,4/5 sur 79 avis Google et plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans), je réalise les installations complètes de plomberie sanitaire et de chauffage pour les maisons individuelles, les extensions, les divisions de logements et les rénovations totales en Haute-Garonne.",
+      "Basé au 11 rue François Arago à [Muret](/intervention/muret) avec plus de 20 ans de métier (note de 4,3/5 sur 95 avis Google et plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans), je réalise les installations complètes de plomberie sanitaire et de chauffage pour les maisons individuelles, les extensions, les divisions de logements et les rénovations totales en Haute-Garonne.",
       "Un réseau neuf bien pensé évite les baisses de pression sous la douche, les coups de bélier dans les cloisons et les odeurs d'évacuation. Vous traitez directement avec l'artisan qui dimensionne, pose et met en service votre installation, avec un devis gratuit détaillé et une garantie de 2 ans pièces et main-d'œuvre."
     ],
     "sections": [
@@ -1772,7 +1772,7 @@ export const services: ServiceFiche[] = [
     "urgence": false,
     "icon": "Wrench",
     "seoContent": [
-      "Installé au 11 rue François Arago à [Muret](/intervention/muret) depuis plus de 20 ans (note de 4,4/5 sur 79 avis Google et plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans), j'assure à la fois la modification des réseaux de plomberie et la pose complète de votre cuisine équipée à Muret, Toulouse, [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille).",
+      "Installé au 11 rue François Arago à [Muret](/intervention/muret) depuis plus de 20 ans (note de 4,3/5 sur 95 avis Google et plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans), j'assure à la fois la modification des réseaux de plomberie et la pose complète de votre cuisine équipée à Muret, Toulouse, [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille).",
       "Que vous ayez commandé vos meubles chez un cuisiniste ou en grande surface d'aménagement, je prends votre chantier en main de la dépose de l'ancienne cuisine jusqu'à la mise en eau de l'évier et du lave-vaisselle, avec un devis gratuit détaillé et une garantie de 2 ans pièces et main-d'œuvre."
     ],
     "sections": [
@@ -1893,7 +1893,7 @@ export const services: ServiceFiche[] = [
       "Ramonville-Saint-Agne"
     ],
     "heroImage": "/realisations/photo-02.jpg",
-    "enBref": "À Toulouse et Muret, je travaille avec une règle simple : mon devis est gratuit et le prix est écrit et validé avec vous avant le début des travaux. Artisan indépendant depuis plus de 20 ans (4,4/5 sur 79 avis Google), je travaille sans plateforme ni intermédiaire, avec une garantie de 2 ans pièces et main-d'œuvre.",
+    "enBref": "À Toulouse et Muret, je travaille avec une règle simple : mon devis est gratuit et le prix est écrit et validé avec vous avant le début des travaux. Artisan indépendant depuis plus de 20 ans (4,3/5 sur 95 avis Google), je travaille sans plateforme ni intermédiaire, avec une garantie de 2 ans pièces et main-d'œuvre.",
     "description": "Un plombier honnête n'est pas celui qui promet un prix dérisoire au téléphone pour tripler la note une fois la pièce démontée : c'est celui dont la facture finale correspond au centime près au devis signé avant travaux.",
     "details": [
       "Devis gratuit écrit avant toute intervention",
@@ -1922,7 +1922,7 @@ export const services: ServiceFiche[] = [
         "bullets": [
           "**Méfiez-vous des prix d'appel irréalistes sur Internet** : un tarif minuscule affiché sur un prospectus sert uniquement à faire entrer un commercial chez vous.",
           "**Exigez un devis écrit avant le démontage** : tant que vous n'avez pas signé le devis, le technicien n'a pas le droit de démonter votre installation.",
-          "**Vérifiez l'adresse et les avis de l'entreprise** : mon entreprise est immatriculée à Muret et cumule 79 avis vérifiés sur Google (note de 4,4/5)."
+          "**Vérifiez l'adresse et les avis de l'entreprise** : mon entreprise est immatriculée à Muret et cumule 95 avis vérifiés sur Google (note de 4,3/5)."
         ],
         "after": "Besoin d'une intervention rapide aujourd'hui ? Consultez ma page [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse) ou ma page [plombier urgence à Toulouse](/services/urgence-plombier-toulouse)."
       }

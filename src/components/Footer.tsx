@@ -160,7 +160,7 @@ export function Footer() {
             <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "9px" }}>
               {[
                 { label: "Tarifs indicatifs",         to: "/tarifs" },
-                { label: "Avis clients (4,4/5)",       to: "/avis-clients" },
+                { label: "Avis clients (4,3/5)",       to: "/avis-clients" },
                 { label: "Nos réalisations",           to: "/realisations" },
                 { label: "Prendre rendez-vous",        to: "/rendez-vous" },
                 { label: "Demander un devis",          to: "/contact" },

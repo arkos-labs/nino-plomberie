@@ -275,7 +275,7 @@ function ContactPage() {
             </ul>
 
             <a href={BUSINESS.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="ct-maps">
-              Voir sur Google Maps · 4,4/5 <ExternalLink size={14} aria-hidden="true" />
+              Voir sur Google Maps · 4,3/5 <ExternalLink size={14} aria-hidden="true" />
             </a>
           </div>
         </div>
