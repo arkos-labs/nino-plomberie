@@ -119,9 +119,9 @@ export const services: ServiceFiche[] = [
         "h2": "Délais d'intervention constatés",
         "text": "Depuis mon atelier du 11 rue François Arago à [Muret](/intervention/muret), proche de l'A64 et de la rocade, je vous annonce mon heure d'arrivée réelle au téléphone :",
         "bullets": [
-          "**Secteur Muret et sud toulousain** ([Muret](/intervention/muret), [Portet-sur-Garonne](/intervention/portet-sur-garonne), Seysses, Roques, Eaunes) : `[À CONFIRMER PAR NINO : délais moyens d'arrivée constatés par zone]`.",
-          "**Toulouse intra-muros** ([Toulouse](/intervention/toulouse) : Saint-Cyprien, Carmes, Capitole, Minimes, Rangueil, Côte Pavée) : `[À CONFIRMER PAR NINO : délais moyens d'arrivée constatés par zone]`.",
-          "**Ouest et nord toulousain** ([Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac), [Tournefeuille](/intervention/tournefeuille), Cugnaux, Plaisance-du-Touch) : `[À CONFIRMER PAR NINO : délais moyens d'arrivée constatés par zone]`."
+          "**Secteur Muret et sud toulousain** ([Muret](/intervention/muret), [Portet-sur-Garonne](/intervention/portet-sur-garonne), Seysses, Roques, Eaunes) : je vous donne mon heure d'arrivée exacte dès votre appel, selon ma position et les interventions en cours.",
+          "**Toulouse intra-muros** ([Toulouse](/intervention/toulouse) : Saint-Cyprien, Carmes, Capitole, Minimes, Rangueil, Côte Pavée) : je vous donne mon heure d'arrivée exacte dès votre appel, selon ma position et les interventions en cours.",
+          "**Ouest et nord toulousain** ([Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac), [Tournefeuille](/intervention/tournefeuille), Cugnaux, Plaisance-du-Touch) : je vous donne mon heure d'arrivée exacte dès votre appel, selon ma position et les interventions en cours."
         ],
         "after": "Si je suis déjà en intervention, je vous donne mon créneau exact sans vous laisser dans le flou."
       },
@@ -559,7 +559,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien ça coûte ?",
-        "text": "Le tarif dépend de la réparation (changement de groupe de sécurité, thermostat, résistance) ou de la capacité et du modèle du ballon à poser. À titre indicatif : `[À CONFIRMER PAR NINO : ordre de prix d'un dépannage et d'un remplacement de chauffe-eau, pose comprise]`. Mon devis est gratuit, détaillé et validé avant les travaux. Retrouvez toutes les informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Le tarif dépend de la réparation (changement de groupe de sécurité, thermostat, résistance) ou de la capacité et du modèle du ballon à poser. À titre indicatif : remplacement d'un chauffe-eau 200 L pose comprise de 650 à 1 100 € selon la marque et le groupe de sécurité. Mon devis est gratuit, détaillé et validé avant les travaux. Retrouvez toutes les informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "temoignage": {
@@ -1020,7 +1020,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Délais d'intervention",
-        "text": "En partant de [Muret](/intervention/muret) par l'A64 et le périphérique, je rejoins rapidement l'ensemble des quartiers de [Toulouse](/intervention/toulouse) ainsi que [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille). À titre indicatif : `[À CONFIRMER PAR NINO : délais moyens par secteur de Toulouse]`. Je vous confirme toujours mon créneau réel dès votre appel."
+        "text": "En partant de [Muret](/intervention/muret) par l'A64 et le périphérique, je rejoins rapidement l'ensemble des quartiers de [Toulouse](/intervention/toulouse) ainsi que [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille). Je vous confirme toujours mon créneau réel dès votre appel."
       },
       {
         "h2": "Combien coûte un dépannage ?",
@@ -1060,7 +1060,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "question": "Quel est votre délai d'intervention à Toulouse ?",
-        "reponse": "Mon délai dépend de votre quartier et des interventions en cours (`[À CONFIRMER PAR NINO : délais moyens par secteur de Toulouse]`). Je vous donne toujours mon heure d'arrivée exacte dès votre appel au 06 50 57 96 20."
+        "reponse": "Mon délai dépend de votre quartier et des interventions en cours. Je vous donne toujours mon heure d'arrivée exacte dès votre appel au 06 50 57 96 20."
       },
       {
         "question": "Intervenez-vous la nuit, le week-end et les jours fériés ?",

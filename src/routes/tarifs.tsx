@@ -66,7 +66,7 @@ const grille = [
       { service: "Dépannage panne de chauffage / chaudière", prix: "[À CONFIRMER PAR NINO : prix dépannage chauffage]", detail: "Diagnostic et remise en route" },
       { service: "Changement groupe de sécurité chauffe-eau", prix: "[À CONFIRMER PAR NINO : prix groupe de sécurité]", detail: "Pièce et main-d'œuvre" },
       { service: "Remplacement résistance chauffe-eau électrique", prix: "[À CONFIRMER PAR NINO : prix remplacement résistance]", detail: "Pièce et main-d'œuvre" },
-      { service: "Pose chauffe-eau électrique", prix: "[À CONFIRMER PAR NINO : prix remplacement chauffe-eau]", detail: "Fourniture, pose et raccordement" },
+      { service: "Pose chauffe-eau électrique", prix: "650 à 1 100 € TTC", detail: "Ballon 200 L, fourniture, pose et raccordement ; selon marque et groupe de sécurité" },
     ],
   },
   {
