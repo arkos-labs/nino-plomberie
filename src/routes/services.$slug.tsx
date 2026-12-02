@@ -9,6 +9,7 @@ import {
 } from "lucide-react"
 import { PageHero } from "../components/PageHero"
 import { Gallery } from "../components/Gallery"
+import { QuickContactForm } from "../components/QuickContactForm"
 import { richText } from "../components/RichText"
 import { SITE_URL, BUSINESS, BUSINESS_ID, ldScript, breadcrumbJsonLd, faqJsonLd } from "../lib/site"
 
@@ -371,14 +372,19 @@ function ServiceDetailPage() {
                   {[...Array(5)].map((_, i) => <Star key={i} size={14} fill={i < 4 ? "#eab308" : "none"} color="#eab308" />)}
                 </div>
                 <div>
-                  <div style={{ fontSize: "0.9rem", fontWeight: 700, color: "#1e293b" }}>4,4 / 5 sur Google</div>
-                  <div style={{ fontSize: "0.75rem", color: "#64748b", marginTop: "1px" }}>79 avis clients</div>
+                  <div style={{ fontSize: "0.9rem", fontWeight: 700, color: "#1e293b" }}>4,3 / 5 sur Google</div>
+                  <div style={{ fontSize: "0.75rem", color: "#64748b", marginTop: "1px" }}>95 avis clients</div>
                 </div>
               </a>
             </aside>
           </div>
         </div>
       </section>
+
+      <QuickContactForm
+        title={service.urgence ? "Une urgence ? Laissez votre numéro, je vous rappelle" : `${service.titre} : laissez votre numéro, je vous rappelle`}
+        source={`service_${service.slug}`}
+      />
 
       {/* ── Autres services ──────────────────────────────────────────────── */}
       <section style={{ background: "var(--sand-50)", padding: "56px 0 64px", borderTop: "1px solid #f1f5f9" }}>

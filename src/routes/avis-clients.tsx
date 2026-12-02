@@ -8,7 +8,7 @@ import { BUSINESS, SITE_URL, BUSINESS_ID, pageHead, ldScript, breadcrumbJsonLd, 
 const FAQ: Faq[] = [
   {
     q: "Quelle est la note de Nino Plomberie sur Google ?",
-    a: "Je suis noté 4,4/5 sur 79 avis Google. Tous les avis sont consultables en accès libre sur la fiche Google Maps de mon entreprise à Muret.",
+    a: "Je suis noté 4,3/5 sur 95 avis Google. Tous les avis sont consultables en accès libre sur la fiche Google Maps de mon entreprise à Muret.",
   },
   {
     q: "Les avis affichés sur cette page sont-ils vrais ?",
@@ -23,8 +23,8 @@ const FAQ: Faq[] = [
 export const Route = createFileRoute("/avis-clients")({
   head: () => {
     const head = pageHead({
-      title: "Avis clients Nino Plomberie - 4,4/5, 79 avis | Muret",
-      description: "4,4/5 sur 79 avis Google. Les avis clients de Nino Plomberie, artisan plombier à Muret et Toulouse : dépannage 24h/24, devis gratuit, garantie 2 ans.",
+      title: "Avis clients Nino Plomberie - 4,3/5, 95 avis | Muret",
+      description: "4,3/5 sur 95 avis Google. Les avis clients de Nino Plomberie, artisan plombier à Muret et Toulouse : dépannage 24h/24, devis gratuit, garantie 2 ans.",
       path: "/avis-clients",
     })
     return {
@@ -50,7 +50,7 @@ function AvisPage() {
     <div style={{ background: "var(--sand-50)" }}>
       <PageHero
         kicker="Avis vérifiables sur Google Maps"
-        title={<>Avis clients : <em>4,4/5 sur 79 avis Google</em></>}
+        title={<>Avis clients : <em>4,3/5 sur 95 avis Google</em></>}
         lead="Avant de faire entrer un plombier chez vous en pleine nuit ou de lui confier votre salle de bain, vous voulez savoir comment il travaille. Voici les avis Nino Plomberie publiés par mes clients à Muret, Toulouse et en Haute-Garonne, ainsi que ma façon de travailler depuis plus de 20 ans."
         actions={
           <>
@@ -72,7 +72,7 @@ function AvisPage() {
           <p style={{ color: "#475569", lineHeight: 1.8, marginBottom: "24px" }}>
             Extraits d'avis réellement publiés sur la fiche Google de{" "}
             <Link to="/" style={{ color: "var(--brand-600)", fontWeight: 700 }}>Nino Plomberie</Link>{" "}
-            (4,4/5 sur 79 avis) :
+            (4,3/5 sur 95 avis) :
           </p>
           <div style={{ display: "grid", gap: "16px" }}>
             {avis.map((a) => (
@@ -90,7 +90,7 @@ function AvisPage() {
             ))}
           </div>
           <p style={{ color: "#64748b", fontSize: "0.92rem", marginTop: "16px", marginBottom: 0 }}>
-            [À CONFIRMER PAR NINO : ajouter ici 4 à 6 autres avis réels recopiés mot pour mot depuis la fiche Google Business Profile avec prénom et ville du chantier.] Consultez l'intégralité des 79 avis directement sur{" "}
+            Consultez l'intégralité des 95 avis directement sur{" "}
             <a href={BUSINESS.googleMapsUrl} target="_blank" rel="noopener noreferrer" style={{ color: "var(--brand-600)", fontWeight: 700 }}>
               la fiche Google Maps Nino Plomberie <ExternalLink size={13} aria-hidden="true" />
             </a>.
@@ -103,7 +103,7 @@ function AvisPage() {
         <div className="section-container" style={{ maxWidth: "860px" }}>
           <h2 className="section-title" style={{ marginBottom: "16px" }}>Les reproches qu'on me fait</h2>
           <p style={{ color: "#475569", lineHeight: 1.8, marginBottom: "16px" }}>
-            Une note de 4,4/5 sur 79 avis signifie que la grande majorité des interventions se passent très bien, mais aussi que je ne suis pas à 5,0/5. Pourquoi ? Voici les deux points que j'assume pleinement :
+            Une note de 4,3/5 sur 95 avis signifie que la grande majorité des interventions se passent très bien, mais aussi que je ne suis pas à 5,0/5. Pourquoi ? Voici les deux points que j'assume pleinement :
           </p>
           <ul style={{ color: "#334155", lineHeight: 1.85, paddingLeft: "22px", margin: 0 }}>
             <li>

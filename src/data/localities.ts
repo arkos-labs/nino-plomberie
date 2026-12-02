@@ -232,7 +232,7 @@ export const localities: Locality[] = [
     faqTop: [
       {
         q: "Plombier fiable Empalot Toulouse ?",
-        a: "Nino Plomberie: 20+ ans expérience, 4.4/5 avis, garantie 2 ans. Délai à Empalot 1h15-1h30.",
+        a: "Nino Plomberie: 20+ ans expérience, 4.3/5 avis, garantie 2 ans. Délai à Empalot 1h15-1h30.",
       },
       {
         q: "Fuite d'eau Empalot Toulouse, tarif ?",
@@ -306,7 +306,7 @@ export const localities: Locality[] = [
       },
       {
         q: "Rénovation salle de bain Lardenne, entreprise fiable ?",
-        a: "Nino: 20+ ans, 4.4/5 avis, garantie 2 ans. Devis gratuit, plomberie + pose carrelage + peinture.",
+        a: "Nino: 20+ ans, 4.3/5 avis, garantie 2 ans. Devis gratuit, plomberie + pose carrelage + peinture.",
       },
       {
         q: "Radiateur froid Lardenne, perte de chauffage ?",
@@ -342,7 +342,7 @@ export const localities: Locality[] = [
       },
       {
         q: "Plombier fiable Colomiers banlieue Toulouse ?",
-        a: "Nino: 20+ ans, 4.4/5 avis, garantie 2 ans. Déplacements gratuits Colomiers.",
+        a: "Nino: 20+ ans, 4.3/5 avis, garantie 2 ans. Déplacements gratuits Colomiers.",
       },
     ],
   },
@@ -458,7 +458,7 @@ export const localities: Locality[] = [
       },
       {
         q: "Plombier fiable Cugnaux ?",
-        a: "Nino: 20+ ans, 4.4/5 avis, garantie 2 ans. Déplacements gratuits Cugnaux.",
+        a: "Nino: 20+ ans, 4.3/5 avis, garantie 2 ans. Déplacements gratuits Cugnaux.",
       },
     ],
   },
@@ -600,7 +600,7 @@ export const localities: Locality[] = [
       },
       {
         q: "Plombier fiable Saint-Orens ?",
-        a: "Nino: 20+ ans, 4.4/5 avis, garantie 2 ans. Déplacements gratuits.",
+        a: "Nino: 20+ ans, 4.3/5 avis, garantie 2 ans. Déplacements gratuits.",
       },
     ],
   },
@@ -646,7 +646,7 @@ export const localities: Locality[] = [
       },
       {
         q: "Plombier Aucamville fiable ?",
-        a: "Nino: 20+ ans, 4.4/5 avis, garantie 2 ans.",
+        a: "Nino: 20+ ans, 4.3/5 avis, garantie 2 ans.",
       },
     ],
   },

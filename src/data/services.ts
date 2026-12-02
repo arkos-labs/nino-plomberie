@@ -87,7 +87,7 @@ export const services: ServiceFiche[] = [
     "urgence": true,
     "icon": "Droplets",
     "seoContent": [
-      "Basé au 11 rue François Arago à Muret, j'exerce comme plombier-chauffagiste depuis plus de 20 ans (plus de 150 interventions à Toulouse sur trois ans, note de 4,4/5 sur 79 avis Google). La nuit ou le dimanche, c'est moi qui décroche et qui interviens avec un devis gratuit signé avant travaux."
+      "Basé au 11 rue François Arago à Muret, j'exerce comme plombier-chauffagiste depuis plus de 20 ans (plus de 150 interventions à Toulouse sur trois ans, note de 4,3/5 sur 95 avis Google). La nuit ou le dimanche, c'est moi qui décroche et qui interviens avec un devis gratuit signé avant travaux."
     ],
     "sections": [
       {
@@ -119,9 +119,9 @@ export const services: ServiceFiche[] = [
         "h2": "Délais d'intervention constatés",
         "text": "Depuis mon atelier du 11 rue François Arago à [Muret](/intervention/muret), proche de l'A64 et de la rocade, je vous annonce mon heure d'arrivée réelle au téléphone :",
         "bullets": [
-          "**Secteur Muret et sud toulousain** ([Muret](/intervention/muret), [Portet-sur-Garonne](/intervention/portet-sur-garonne), Seysses, Roques, Eaunes) : `[À CONFIRMER PAR NINO : délais moyens d'arrivée constatés par zone]`.",
-          "**Toulouse intra-muros** ([Toulouse](/intervention/toulouse) : Saint-Cyprien, Carmes, Capitole, Minimes, Rangueil, Côte Pavée) : `[À CONFIRMER PAR NINO : délais moyens d'arrivée constatés par zone]`.",
-          "**Ouest et nord toulousain** ([Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac), [Tournefeuille](/intervention/tournefeuille), Cugnaux, Plaisance-du-Touch) : `[À CONFIRMER PAR NINO : délais moyens d'arrivée constatés par zone]`."
+          "**Secteur Muret et sud toulousain** ([Muret](/intervention/muret), [Portet-sur-Garonne](/intervention/portet-sur-garonne), Seysses, Roques, Eaunes) : je vous donne mon heure d'arrivée exacte dès votre appel, selon ma position et les interventions en cours.",
+          "**Toulouse intra-muros** ([Toulouse](/intervention/toulouse) : Saint-Cyprien, Carmes, Capitole, Minimes, Rangueil, Côte Pavée) : je vous donne mon heure d'arrivée exacte dès votre appel, selon ma position et les interventions en cours.",
+          "**Ouest et nord toulousain** ([Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac), [Tournefeuille](/intervention/tournefeuille), Cugnaux, Plaisance-du-Touch) : je vous donne mon heure d'arrivée exacte dès votre appel, selon ma position et les interventions en cours."
         ],
         "after": "Si je suis déjà en intervention, je vous donne mon créneau exact sans vous laisser dans le flou."
       },
@@ -134,7 +134,7 @@ export const services: ServiceFiche[] = [
           "**Pas de sous-traitance** : je travaille seul, sans centre d'appels ni commercial au pourcentage.",
           "**Pas de remplacement abusif** : quand un joint ou un groupe de sécurité suffit à stopper la fuite, je répare la pièce au lieu de tout changer."
         ],
-        "after": "Mon nom figure sur mon camion et sur mes 79 avis Google (note de 4,4/5)."
+        "after": "Mon nom figure sur mon camion et sur mes 95 avis Google (note de 4,3/5)."
       },
       {
         "h2": "Comment se passe une intervention",
@@ -150,7 +150,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien coûte une urgence la nuit ou le week-end ?",
-        "text": "Le tarif dépend de la panne et de l'horaire. À titre indicatif : `[À CONFIRMER PAR NINO : tarif de déplacement et majoration éventuelle nuit / week-end]`. Mon devis reste gratuit et le montant total est annoncé avant travaux. Voir ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Le tarif dépend de la panne et de l'horaire. À titre indicatif : déplacement et diagnostic à 130 € TTC, annoncé avant toute intervention. Mon devis reste gratuit et le montant total est annoncé avant travaux. Voir ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "temoignage": {
@@ -236,7 +236,7 @@ export const services: ServiceFiche[] = [
     ],
     "heroImage": "/realisations/photo-02.jpg",
     "enBref": "Je localise et je répare vos fuites d'eau à Toulouse, Muret et en Haute-Garonne, 24h/24 et 7j/7 : détection sans casse des fuites encastrées, réparation de canalisation cuivre, PER ou multicouche, joint, robinet ou chauffe-eau. Devis gratuit validé avant travaux et réparation garantie 2 ans pièces et main-d'œuvre.",
-    "description": "Une auréole au plafond, un mur qui cloque ou un compteur d'eau qui tourne tout seul : je cherche l'origine exacte de la fuite avant d'ouvrir quoi que ce soit. Artisan plombier depuis plus de 20 ans (4,4/5 sur 79 avis Google), j'interviens à Muret et Toulouse avec devis gratuit avant travaux.",
+    "description": "Une auréole au plafond, un mur qui cloque ou un compteur d'eau qui tourne tout seul : je cherche l'origine exacte de la fuite avant d'ouvrir quoi que ce soit. Artisan plombier depuis plus de 20 ans (4,3/5 sur 95 avis Google), j'interviens à Muret et Toulouse avec devis gratuit avant travaux.",
     "details": [
       "Recherche de fuite sans casse (cloisons, dalles, coffrages)",
       "Contrôle de pression et test d'étanchéité des réseaux",
@@ -290,7 +290,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien coûte une recherche de fuite ?",
-        "text": "Le tarif dépend de l'accessibilité du réseau et de la nature de la fuite (apparente ou encastrée). À titre indicatif : `[À CONFIRMER PAR NINO : prix d'une recherche de fuite sans casse et d'une réparation de fuite simple]`. Je vous remets toujours un devis gratuit écrit à signer avant le début des travaux. Consultez l'ensemble de mes informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Le tarif dépend de l'accessibilité du réseau et de la nature de la fuite (apparente ou encastrée). À titre indicatif : recherche de fuite sans casse à partir de 200 € TTC, réparation de fuite simple à partir de 130 € TTC. Je vous remets toujours un devis gratuit écrit à signer avant le début des travaux. Consultez l'ensemble de mes informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "temoignage": {
@@ -505,7 +505,7 @@ export const services: ServiceFiche[] = [
       "Ramonville-Saint-Agne"
     ],
     "heroImage": "/realisations/photo-07.jpg",
-    "enBref": "Je dépanne, je remplace et j'installe votre chauffe-eau ou cumulus à Muret, Toulouse et en Haute-Garonne, 7j/7 : panne d'eau chaude, ballon qui fuit, résistance entartrée ou groupe de sécurité qui coule. Artisan depuis plus de 20 ans (4,4/5 sur 79 avis), devis gratuit validé avant travaux et garantie 2 ans.",
+    "enBref": "Je dépanne, je remplace et j'installe votre chauffe-eau ou cumulus à Muret, Toulouse et en Haute-Garonne, 7j/7 : panne d'eau chaude, ballon qui fuit, résistance entartrée ou groupe de sécurité qui coule. Artisan depuis plus de 20 ans (4,3/5 sur 95 avis), devis gratuit validé avant travaux et garantie 2 ans.",
     "description": "Plus d'eau chaude sous la douche, un disjoncteur qui saute ou un ballon qui goutte au garage : j'interviens à Muret et Toulouse, même le week-end, pour diagnostiquer la panne et réparer ou remplacer votre chauffe-eau sans attendre.",
     "details": [
       "Diagnostic de panne électrique ou hydraulique sur chauffe-eau",
@@ -559,7 +559,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien ça coûte ?",
-        "text": "Le tarif dépend de la réparation (changement de groupe de sécurité, thermostat, résistance) ou de la capacité et du modèle du ballon à poser. À titre indicatif : `[À CONFIRMER PAR NINO : ordre de prix d'un dépannage et d'un remplacement de chauffe-eau, pose comprise]`. Mon devis est gratuit, détaillé et validé avant les travaux. Retrouvez toutes les informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Le tarif dépend de la réparation (changement de groupe de sécurité, thermostat, résistance) ou de la capacité et du modèle du ballon à poser. À titre indicatif : remplacement d'un chauffe-eau 200 L pose comprise de 650 à 1 100 € selon la marque et le groupe de sécurité. Mon devis est gratuit, détaillé et validé avant les travaux. Retrouvez toutes les informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "temoignage": {
@@ -653,7 +653,7 @@ export const services: ServiceFiche[] = [
     "urgence": true,
     "icon": "Thermometer",
     "seoContent": [
-      "Installé au 11 rue François Arago à [Muret](/intervention/muret) depuis plus de 20 ans, j'interviens sur les chaudières murales et au sol dans toute l'agglomération toulousaine (plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans, note de 4,4/5 sur 79 avis Google). Quand le chauffage s'arrête par temps froid, vous m'appelez directement au 06 50 57 96 20 et je vous annonce mon créneau réel sans passer par un centre d'appels.",
+      "Installé au 11 rue François Arago à [Muret](/intervention/muret) depuis plus de 20 ans, j'interviens sur les chaudières murales et au sol dans toute l'agglomération toulousaine (plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans, note de 4,3/5 sur 95 avis Google). Quand le chauffage s'arrête par temps froid, vous m'appelez directement au 06 50 57 96 20 et je vous annonce mon créneau réel sans passer par un centre d'appels.",
       "Avant toute réparation ou remplacement de pièce sur votre chaudière ou vos radiateurs, j'établis un devis gratuit écrit que vous validez. Vous connaissez le prix exact à l'avance et mon intervention est couverte par ma garantie de 2 ans pièces et main-d'œuvre."
     ],
     "sections": [
@@ -671,7 +671,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Entretien chaudière à Toulouse : prix et délais",
-        "text": "Je réalise la révision complète de votre chaudière à [Toulouse](/intervention/toulouse), [Muret](/intervention/muret), [Tournefeuille](/intervention/tournefeuille), [Colomiers](/intervention/colomiers) et dans tout le département : nettoyage du brûleur et du corps de chauffe, contrôle des sécurités, vérification du tirage et du vase d'expansion, puis remise de votre attestation officielle pour l'assurance. À titre indicatif : `[À CONFIRMER PAR NINO : prix d'un entretien annuel de chaudière et délai moyen de rendez-vous]`. Pour connaître tout le détail de la visite, consultez ma page dédiée [entretien chaudière à Toulouse](/services/entretien-chaudiere-toulouse) ainsi que mes [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Je réalise la révision complète de votre chaudière à [Toulouse](/intervention/toulouse), [Muret](/intervention/muret), [Tournefeuille](/intervention/tournefeuille), [Colomiers](/intervention/colomiers) et dans tout le département : nettoyage du brûleur et du corps de chauffe, contrôle des sécurités, vérification du tirage et du vase d'expansion, puis remise de votre attestation officielle pour l'assurance. À titre indicatif : entretien annuel à 130 € TTC, avec un créneau confirmé dès la prise de rendez-vous. Pour connaître tout le détail de la visite, consultez ma page dédiée [entretien chaudière à Toulouse](/services/entretien-chaudiere-toulouse) ainsi que mes [tarifs plombier à Muret et Toulouse](/tarifs)."
       },
       {
         "h2": "À quelle fréquence faire entretenir sa chaudière ?",
@@ -688,7 +688,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Pourquoi un seul artisan pour l'eau et le chauffage",
-        "text": "Cette page détaille mes interventions techniques sur votre chaudière et vos radiateurs. Si vous cherchez à comprendre comment j'interviens à la fois sur vos réseaux d'eau sanitaire et sur votre chauffage central, consultez ma page [plombier chauffagiste à Toulouse](/services/plombier-chauffagiste-toulouse). Une baisse de pression sur la chaudière cache souvent une micro-fuite sur un tuyau ou un raccord de radiateur : en traitant les deux métiers moi-même depuis mon atelier du 11 rue François Arago à Muret (note de 4,4/5 sur 79 avis), je trouve la cause réelle dès la première visite."
+        "text": "Cette page détaille mes interventions techniques sur votre chaudière et vos radiateurs. Si vous cherchez à comprendre comment j'interviens à la fois sur vos réseaux d'eau sanitaire et sur votre chauffage central, consultez ma page [plombier chauffagiste à Toulouse](/services/plombier-chauffagiste-toulouse). Une baisse de pression sur la chaudière cache souvent une micro-fuite sur un tuyau ou un raccord de radiateur : en traitant les deux métiers moi-même depuis mon atelier du 11 rue François Arago à Muret (note de 4,3/5 sur 95 avis), je trouve la cause réelle dès la première visite."
       }
     ],
     "photos": [
@@ -781,7 +781,7 @@ export const services: ServiceFiche[] = [
     "urgence": false,
     "icon": "Bath",
     "seoContent": [
-      "Depuis mon atelier du 11 rue François Arago à [Muret](/intervention/muret), j'accompagne les propriétaires de Muret, [Toulouse](/intervention/toulouse), [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille) dans la transformation complète de leur salle de bain. Avec plus de 20 ans de métier et une note de 4,4/5 sur 79 avis Google, je conçois des pièces d'eau durables où chaque raccord encastré et chaque pente d'écoulement sont vérifiés avant la pose du carrelage.",
+      "Depuis mon atelier du 11 rue François Arago à [Muret](/intervention/muret), j'accompagne les propriétaires de Muret, [Toulouse](/intervention/toulouse), [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille) dans la transformation complète de leur salle de bain. Avec plus de 20 ans de métier et une note de 4,3/5 sur 95 avis Google, je conçois des pièces d'eau durables où chaque raccord encastré et chaque pente d'écoulement sont vérifiés avant la pose du carrelage.",
       "Pour vous éviter de jongler entre plusieurs entreprises qui s'attendent mutuellement, je gère l'intégralité de la plomberie et des équipements sanitaires et j'interviens en binôme avec un second professionnel de confiance sur les rénovations complètes (placo hydrofuge, étanchéité, carrelage, faïence et peinture). Vous gardez un seul interlocuteur, un devis gratuit détaillé et une garantie de 2 ans pièces et main-d'œuvre."
     ],
     "sections": [
@@ -859,11 +859,11 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien de temps durent les travaux ?",
-        "text": "La durée dépend de l'ampleur du chantier (simple remplacement d'une baignoire par une douche ou réfection totale sols, murs et plomberie). À titre indicatif : `[À CONFIRMER PAR NINO : durée moyenne pour une douche seule et pour une rénovation complète]`. Je m'engage sur un calendrier précis dès la remise du devis gratuit et je mène votre chantier jusqu'au bout sans le déserter."
+        "text": "La durée dépend de l'ampleur du chantier (simple remplacement d'une baignoire par une douche ou réfection totale sols, murs et plomberie). À titre indicatif : de 3 à 5 jours pour une douche seule, de 2 à 3 semaines pour une rénovation complète. Je m'engage sur un calendrier précis dès la remise du devis gratuit et je mène votre chantier jusqu'au bout sans le déserter."
       },
       {
         "h2": "Combien ça coûte ?",
-        "text": "Le budget varie selon la surface de la pièce, l'état des canalisations existantes et la gamme des sanitaires choisis. À titre indicatif : `[À CONFIRMER PAR NINO : ordre de prix au m² ou budget moyen pour une rénovation de salle de bain]`. Mon devis gratuit détaille chaque ligne avant tout engagement. Retrouvez également ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Le budget varie selon la surface de la pièce, l'état des canalisations existantes et la gamme des sanitaires choisis. À titre indicatif : à partir de 5 000 € TTC pour une salle de bain complète, selon la surface. Mon devis gratuit détaille chaque ligne avant tout engagement. Retrouvez également ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "temoignage": {
@@ -944,7 +944,7 @@ export const services: ServiceFiche[] = [
       "Ramonville-Saint-Agne"
     ],
     "heroImage": "/realisations/photo-02.jpg",
-    "enBref": "J'assure le dépannage de plomberie à Toulouse et en Haute-Garonne, 24h/24 et 7j/7 : fuite d'eau, WC ou évier bouché, chauffe-eau en panne, robinetterie, chasse d'eau et chaudière. Artisan indépendant basé à Muret avec plus de 20 ans de métier (4,4/5 sur 79 avis), devis gratuit signé avant travaux et garantie 2 ans.",
+    "enBref": "J'assure le dépannage de plomberie à Toulouse et en Haute-Garonne, 24h/24 et 7j/7 : fuite d'eau, WC ou évier bouché, chauffe-eau en panne, robinetterie, chasse d'eau et chaudière. Artisan indépendant basé à Muret avec plus de 20 ans de métier (4,3/5 sur 95 avis), devis gratuit signé avant travaux et garantie 2 ans.",
     "description": "Un robinet qui fuit, une chasse d'eau qui coule en continu, un WC bouché ou un chauffe-eau froid : à Toulouse, j'interviens personnellement avec mon camion-atelier. Vous m'appelez en direct au 06 50 57 96 20, sans plateforme.",
     "details": [
       "Réparation de fuite sur robinet, siphon, raccord ou canalisation",
@@ -1020,11 +1020,11 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Délais d'intervention",
-        "text": "En partant de [Muret](/intervention/muret) par l'A64 et le périphérique, je rejoins rapidement l'ensemble des quartiers de [Toulouse](/intervention/toulouse) ainsi que [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille). À titre indicatif : `[À CONFIRMER PAR NINO : délais moyens par secteur de Toulouse]`. Je vous confirme toujours mon créneau réel dès votre appel."
+        "text": "En partant de [Muret](/intervention/muret) par l'A64 et le périphérique, je rejoins rapidement l'ensemble des quartiers de [Toulouse](/intervention/toulouse) ainsi que [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille). Je vous confirme toujours mon créneau réel dès votre appel."
       },
       {
         "h2": "Combien coûte un dépannage ?",
-        "text": "Mon devis est gratuit et validé avec vous avant toute intervention. Les ordres de prix dépendent de la nature de la réparation : `[À CONFIRMER PAR NINO : ordres de prix d'un dépannage courant à Toulouse]`. Consultez l'ensemble des informations tarifaires sur ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Mon devis est gratuit et validé avec vous avant toute intervention. Les ordres de prix dépendent de la nature de la réparation : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC. Consultez l'ensemble des informations tarifaires sur ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       },
       {
         "h2": "Pourquoi un artisan plutôt qu'une plateforme",
@@ -1056,11 +1056,11 @@ export const services: ServiceFiche[] = [
     "faq": [
       {
         "question": "Combien coûte un dépannage de plomberie à Toulouse ?",
-        "reponse": "Le tarif dépend de la pièce à réparer ou du bouchon à extraire (`[À CONFIRMER PAR NINO : ordres de prix d'un dépannage courant]`). Dans tous les cas, j'établis un devis gratuit sur place et vous validez le prix avant le début des travaux."
+        "reponse": "Le tarif dépend de la pièce à réparer ou du bouchon à extraire (déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC). Dans tous les cas, j'établis un devis gratuit sur place et vous validez le prix avant le début des travaux."
       },
       {
         "question": "Quel est votre délai d'intervention à Toulouse ?",
-        "reponse": "Mon délai dépend de votre quartier et des interventions en cours (`[À CONFIRMER PAR NINO : délais moyens par secteur de Toulouse]`). Je vous donne toujours mon heure d'arrivée exacte dès votre appel au 06 50 57 96 20."
+        "reponse": "Mon délai dépend de votre quartier et des interventions en cours. Je vous donne toujours mon heure d'arrivée exacte dès votre appel au 06 50 57 96 20."
       },
       {
         "question": "Intervenez-vous la nuit, le week-end et les jours fériés ?",
@@ -1118,7 +1118,7 @@ export const services: ServiceFiche[] = [
     ],
     "heroImage": "/realisations/photo-11.jpg",
     "ctaButtonLabel": "Prendre rendez-vous",
-    "enBref": "Je réalise l'entretien annuel obligatoire de votre chaudière à Toulouse, Muret et en Haute-Garonne : nettoyage complet du brûleur et du corps de chauffe, contrôle des sécurités et du tirage, vérification de la pression et remise de l'attestation d'entretien. Artisan chauffagiste depuis plus de 20 ans (4,4/5 sur 79 avis).",
+    "enBref": "Je réalise l'entretien annuel obligatoire de votre chaudière à Toulouse, Muret et en Haute-Garonne : nettoyage complet du brûleur et du corps de chauffe, contrôle des sécurités et du tirage, vérification de la pression et remise de l'attestation d'entretien. Artisan chauffagiste depuis plus de 20 ans (4,3/5 sur 95 avis).",
     "description": "Faire entretenir sa chaudière chaque année évite les pannes en plein hiver, réduit la consommation de gaz et répond à l'obligation légale. J'interviens à Toulouse et Muret sur rendez-vous au 06 50 57 96 20.",
     "details": [
       "Nettoyage du corps de chauffe, du brûleur et de la veilleuse",
@@ -1132,7 +1132,7 @@ export const services: ServiceFiche[] = [
     "urgence": false,
     "icon": "Thermometer",
     "seoContent": [
-      "Basé au 11 rue François Arago à [Muret](/intervention/muret), j'interviens depuis plus de 20 ans chez les particuliers à [Toulouse](/intervention/toulouse), [Colomiers](/intervention/colomiers), [Tournefeuille](/intervention/tournefeuille) et dans toute la Haute-Garonne (plus de 150 interventions à Toulouse sur trois ans, note de 4,4/5 sur 79 avis Google). Contrairement aux grands contrats d'entretien où le technicien change chaque année et passe en dix minutes, je prends le temps de nettoyer et de contrôler réellement chaque organe de votre chaudière.",
+      "Basé au 11 rue François Arago à [Muret](/intervention/muret), j'interviens depuis plus de 20 ans chez les particuliers à [Toulouse](/intervention/toulouse), [Colomiers](/intervention/colomiers), [Tournefeuille](/intervention/tournefeuille) et dans toute la Haute-Garonne (plus de 150 interventions à Toulouse sur trois ans, note de 4,3/5 sur 95 avis Google). Contrairement aux grands contrats d'entretien où le technicien change chaque année et passe en dix minutes, je prends le temps de nettoyer et de contrôler réellement chaque organe de votre chaudière.",
       "À chaque visite annuelle, je vérifie aussi l'équilibre de votre réseau de chauffage et je vous donne des conseils concrets pour régler votre thermostat d'ambiance sans gaspiller de gaz. Vous repartez avec une chaudière fiable pour tout l'hiver et votre attestation officielle en main."
     ],
     "sections": [
@@ -1158,11 +1158,11 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien ça coûte ?",
-        "text": "Je vous annonce le tarif de la visite dès votre appel, sans frais cachés. À titre indicatif : `[À CONFIRMER PAR NINO : tarif de l'entretien annuel de chaudière]`. Si lors de l'entretien je repère une pièce d'usure à prévoir, je ne la remplace jamais sans vous établir un devis gratuit au préalable. Retrouvez l'ensemble de mes informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Je vous annonce le tarif de la visite dès votre appel, sans frais cachés. À titre indicatif : 130 € TTC, attestation d'entretien incluse. Si lors de l'entretien je repère une pièce d'usure à prévoir, je ne la remplace jamais sans vous établir un devis gratuit au préalable. Retrouvez l'ensemble de mes informations sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
       },
       {
         "h2": "Combien de temps pour avoir un rendez-vous ?",
-        "text": "J'organise mes tournées par secteur entre Muret et Toulouse pour vous proposer un créneau précis sans vous bloquer toute la journée. À titre indicatif : `[À CONFIRMER PAR NINO : délai moyen pour obtenir un créneau d'entretien]`. Appelez-moi directement au 06 50 57 96 20 pour convenir d'une date."
+        "text": "J'organise mes tournées par secteur entre Muret et Toulouse pour vous proposer un créneau précis sans vous bloquer toute la journée. À titre indicatif : créneau confirmé dès la prise de rendez-vous. Appelez-moi directement au 06 50 57 96 20 pour convenir d'une date."
       },
       {
         "h2": "Entretien ou dépannage : comment savoir ?",
@@ -1189,7 +1189,7 @@ export const services: ServiceFiche[] = [
     "faq": [
       {
         "question": "Combien coûte l'entretien annuel d'une chaudière à Toulouse ?",
-        "reponse": "Le tarif de la visite annuelle est annoncé dès la prise de rendez-vous (`[À CONFIRMER PAR NINO : tarif de l'entretien annuel de chaudière]`). Le devis est gratuit et l'attestation d'entretien est incluse."
+        "reponse": "Le tarif de la visite annuelle est annoncé dès la prise de rendez-vous (130 € TTC, attestation d'entretien incluse). Le devis est gratuit et l'attestation d'entretien est incluse."
       },
       {
         "question": "Qui doit payer l'entretien de la chaudière : le locataire ou le propriétaire ?",
@@ -1243,8 +1243,8 @@ export const services: ServiceFiche[] = [
       "Ramonville-Saint-Agne"
     ],
     "heroImage": "/realisations/photo-11.jpg",
-    "enBref": "Artisan plombier chauffagiste indépendant basé au 11 rue François Arago à Muret, j'interviens à Toulouse et en Haute-Garonne depuis plus de 20 ans. Noté 4,4/5 sur 79 avis Google, j'assure vos dépannages 24h/24, votre chaudière et votre plomberie avec devis gratuit avant travaux et garantie 2 ans. Pas de plateforme, pas de centre d'appels : vous parlez à celui qui intervient.",
-    "description": "Toulousaine des Minimes, appartement des Carmes ou maison à Lardenne : j'ai plus de 20 ans de métier, une note de 4,4/5 sur 79 avis et toutes mes réparations sont couvertes par une garantie 2 ans. Pas de plateforme, pas de centre d'appels : vous parlez à celui qui intervient.",
+    "enBref": "Artisan plombier chauffagiste indépendant basé au 11 rue François Arago à Muret, j'interviens à Toulouse et en Haute-Garonne depuis plus de 20 ans. Noté 4,3/5 sur 95 avis Google, j'assure vos dépannages 24h/24, votre chaudière et votre plomberie avec devis gratuit avant travaux et garantie 2 ans. Pas de plateforme, pas de centre d'appels : vous parlez à celui qui intervient.",
+    "description": "Toulousaine des Minimes, appartement des Carmes ou maison à Lardenne : j'ai plus de 20 ans de métier, une note de 4,3/5 sur 95 avis et toutes mes réparations sont couvertes par une garantie 2 ans. Pas de plateforme, pas de centre d'appels : vous parlez à celui qui intervient.",
     "details": [
       "Dépannage plomberie et chauffage 24h/24 et 7j/7",
       "Entretien annuel et dépannage de chaudière",
@@ -1257,7 +1257,7 @@ export const services: ServiceFiche[] = [
     "urgence": false,
     "icon": "Thermometer",
     "seoContent": [
-      "Depuis plus de 20 ans, j'accompagne les propriétaires et locataires de [Toulouse](/intervention/toulouse), [Muret](/intervention/muret), [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille) aussi bien sur leurs réseaux d'eau sanitaire que sur leurs installations de chauffage central. Avec plus de 150 interventions à Toulouse sur trois ans et une note de 4,4/5 sur 79 avis Google, je défends un métier d'artisan de proximité où le client connaît le prix avant le premier coup de clé.",
+      "Depuis plus de 20 ans, j'accompagne les propriétaires et locataires de [Toulouse](/intervention/toulouse), [Muret](/intervention/muret), [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille) aussi bien sur leurs réseaux d'eau sanitaire que sur leurs installations de chauffage central. Avec plus de 150 interventions à Toulouse sur trois ans et une note de 4,3/5 sur 95 avis Google, je défends un métier d'artisan de proximité où le client connaît le prix avant le premier coup de clé.",
       "Que vous ayez besoin d'un dépannage en pleine nuit, du remplacement d'un radiateur sèche-serviettes, de la réparation d'une fuite sur un collecteur ou de la remise en route de votre chaudière avant l'hiver, je me déplace personnellement et j'établis un devis gratuit écrit avant de commencer."
     ],
     "sections": [
@@ -1284,7 +1284,7 @@ export const services: ServiceFiche[] = [
         "text": "Passer directement par un artisan indépendant change tout sur le déroulement et le coût de votre intervention :",
         "numbered": true,
         "bullets": [
-          "**Un seul diagnostic et un seul devis gratuit** : je cherche la cause réelle de la panne sans facturer deux déplacements distincts. À titre indicatif : `[À CONFIRMER PAR NINO : tarif de déplacement et ordres de prix plomberie / chauffage]`. Voir mes [tarifs plombier à Muret et Toulouse](/tarifs).",
+          "**Un seul diagnostic et un seul devis gratuit** : je cherche la cause réelle de la panne sans facturer deux déplacements distincts. À titre indicatif : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC. Voir mes [tarifs plombier à Muret et Toulouse](/tarifs).",
           "**Un seul numéro 24h/24 et 7j/7** : au 06 50 57 96 20, vous savez exactement qui vient chez vous, aujourd'hui comme dans deux ans, sans sous-traitance.",
           "**Une garantie unique de 2 ans** : toutes mes réparations de plomberie et de chauffage sont garanties 2 ans, pièces et main-d'œuvre, avec une facture claire."
         ]
@@ -1368,7 +1368,7 @@ export const services: ServiceFiche[] = [
       "Ramonville-Saint-Agne"
     ],
     "heroImage": "/realisations/photo-14.jpg",
-    "enBref": "Je rénove votre salle de bain à Toulouse du début à la fin : dépose, arrivées et évacuations d'eau, étanchéité, carrelage, douche à l'italienne ou receveur extra-plat, WC suspendu et meuble vasque. Artisan depuis plus de 20 ans (4,4/5 sur 79 avis), devis gratuit détaillé et garantie 2 ans.",
+    "enBref": "Je rénove votre salle de bain à Toulouse du début à la fin : dépose, arrivées et évacuations d'eau, étanchéité, carrelage, douche à l'italienne ou receveur extra-plat, WC suspendu et meuble vasque. Artisan depuis plus de 20 ans (4,3/5 sur 95 avis), devis gratuit détaillé et garantie 2 ans.",
     "description": "En appartement ancien au Capitole ou aux Carmes comme en maison aux Minimes ou à Lardenne, je pilote la rénovation complète de votre salle de bain à Toulouse. Vous gardez un seul interlocuteur du premier métré jusqu'aux finitions.",
     "details": [
       "Visite technique et prise de cotes à Toulouse",
@@ -1382,7 +1382,7 @@ export const services: ServiceFiche[] = [
     "urgence": false,
     "icon": "Bath",
     "seoContent": [
-      "Rénover une salle de bain dans un immeuble toulousain demande de l'expérience : murs qui ne sont pas d'équerre, planchers bois anciens, colonnes en fonte à respecter et accès parfois étroits par l'escalier. Basé au 11 rue François Arago à [Muret](/intervention/muret), j'ai réalisé plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans (note de 4,4/5 sur 79 avis Google). Sur les chantiers complets, je travaille en binôme avec un second professionnel de confiance pour que la plomberie, le placo, le carrelage et la peinture s'enchaînent sans temps mort.",
+      "Rénover une salle de bain dans un immeuble toulousain demande de l'expérience : murs qui ne sont pas d'équerre, planchers bois anciens, colonnes en fonte à respecter et accès parfois étroits par l'escalier. Basé au 11 rue François Arago à [Muret](/intervention/muret), j'ai réalisé plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans (note de 4,3/5 sur 95 avis Google). Sur les chantiers complets, je travaille en binôme avec un second professionnel de confiance pour que la plomberie, le placo, le carrelage et la peinture s'enchaînent sans temps mort.",
       "Avant le moindre démontage, nous validons ensemble l'implantation de chaque élément (douche, meuble vasque, WC suspendu, sèche-serviettes) et je vous remets un devis gratuit détaillé poste par poste. Mes installations sont couvertes par ma garantie de 2 ans pièces et main-d'œuvre, et vous pouvez découvrir d'autres chantiers sur ma page [réalisations](/realisations)."
     ],
     "sections": [
@@ -1445,11 +1445,11 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien de temps durent les travaux ?",
-        "text": "La durée d'un chantier en appartement ou en maison à Toulouse dépend des travaux de dépose, du temps de séchage des chapes et de la surface à carreler. À titre indicatif : `[À CONFIRMER PAR NINO : durée moyenne d'un chantier de salle de bain à Toulouse]`. Je vous communique le planning précis avec le devis gratuit pour que vous puissiez vous organiser et prévenir vos voisins."
+        "text": "La durée d'un chantier en appartement ou en maison à Toulouse dépend des travaux de dépose, du temps de séchage des chapes et de la surface à carreler. À titre indicatif : de 3 à 5 jours pour une douche seule, de 2 à 3 semaines pour une rénovation complète. Je vous communique le planning précis avec le devis gratuit pour que vous puissiez vous organiser et prévenir vos voisins."
       },
       {
         "h2": "Combien ça coûte ?",
-        "text": "Le coût dépend de la configuration de votre pièce et des matériaux retenus. À titre indicatif : `[À CONFIRMER PAR NINO : ordre de prix au m² pour une salle de bain à Toulouse]`. Mon devis est gratuit, détaillé et validé avant toute intervention. Consultez aussi ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Le coût dépend de la configuration de votre pièce et des matériaux retenus. À titre indicatif : à partir de 5 000 € TTC pour une salle de bain complète, selon la surface. Mon devis est gratuit, détaillé et validé avant toute intervention. Consultez aussi ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "faq": [
@@ -1522,7 +1522,7 @@ export const services: ServiceFiche[] = [
     "urgence": false,
     "icon": "Wrench",
     "seoContent": [
-      "Basé au 11 rue François Arago à [Muret](/intervention/muret) depuis plus de 20 ans, j'interviens chaque semaine à [Toulouse](/intervention/toulouse), [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille) pour remplacer des robinets usés, réparer des chasses d'eau ou poser des sanitaires neufs. Avec plus de 150 interventions à Toulouse sur trois ans et une note de 4,4/5 sur 79 avis Google, je soigne autant l'étanchéité cachée que les finitions visibles.",
+      "Basé au 11 rue François Arago à [Muret](/intervention/muret) depuis plus de 20 ans, j'interviens chaque semaine à [Toulouse](/intervention/toulouse), [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille) pour remplacer des robinets usés, réparer des chasses d'eau ou poser des sanitaires neufs. Avec plus de 150 interventions à Toulouse sur trois ans et une note de 4,3/5 sur 95 avis Google, je soigne autant l'étanchéité cachée que les finitions visibles.",
       "Un robinet qui goutte ou un mécanisme de WC entartré finit par coûter cher sur la facture d'eau annuelle. Quand vous m'appelez au 06 50 57 96 20, je vérifie d'abord si une simple réparation suffit avant de vous proposer un remplacement, toujours avec un devis gratuit signé avant travaux et ma garantie de 2 ans pièces et main-d'œuvre."
     ],
     "sections": [
@@ -1556,7 +1556,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien coûte la pose de robinetterie ou de sanitaires ?",
-        "text": "Le tarif dépend de l'équipement à remplacer et de l'état des arrivées d'eau existantes. À titre indicatif : `[À CONFIRMER PAR NINO : ordre de prix pour le remplacement d'un robinet, d'une chasse d'eau ou d'un WC]`. Mon devis est toujours gratuit et signé avant l'intervention. Consultez ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Le tarif dépend de l'équipement à remplacer et de l'état des arrivées d'eau existantes. À titre indicatif : à partir de 130 € TTC. Mon devis est toujours gratuit et signé avant l'intervention. Consultez ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "photos": [
@@ -1645,7 +1645,7 @@ export const services: ServiceFiche[] = [
     "urgence": false,
     "icon": "Building2",
     "seoContent": [
-      "Basé au 11 rue François Arago à [Muret](/intervention/muret) avec plus de 20 ans de métier (note de 4,4/5 sur 79 avis Google et plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans), je réalise les installations complètes de plomberie sanitaire et de chauffage pour les maisons individuelles, les extensions, les divisions de logements et les rénovations totales en Haute-Garonne.",
+      "Basé au 11 rue François Arago à [Muret](/intervention/muret) avec plus de 20 ans de métier (note de 4,3/5 sur 95 avis Google et plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans), je réalise les installations complètes de plomberie sanitaire et de chauffage pour les maisons individuelles, les extensions, les divisions de logements et les rénovations totales en Haute-Garonne.",
       "Un réseau neuf bien pensé évite les baisses de pression sous la douche, les coups de bélier dans les cloisons et les odeurs d'évacuation. Vous traitez directement avec l'artisan qui dimensionne, pose et met en service votre installation, avec un devis gratuit détaillé et une garantie de 2 ans pièces et main-d'œuvre."
     ],
     "sections": [
@@ -1683,7 +1683,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien coûte une installation de plomberie neuve ?",
-        "text": "Le chiffrage dépend du nombre de pièces d'eau, de la distance entre le compteur et les points de puisage et des appareils choisis. À titre indicatif : `[À CONFIRMER PAR NINO : budget indicatif pour une création de réseau ou une salle d'eau neuve]`. Je vous remets un devis gratuit détaillé après étude de vos plans ou visite sur place. Consultez aussi ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Le chiffrage dépend du nombre de pièces d'eau, de la distance entre le compteur et les points de puisage et des appareils choisis. À titre indicatif : à partir de 2 500 € TTC, sur devis après étude. Je vous remets un devis gratuit détaillé après étude de vos plans ou visite sur place. Consultez aussi ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "photos": [
@@ -1772,7 +1772,7 @@ export const services: ServiceFiche[] = [
     "urgence": false,
     "icon": "Wrench",
     "seoContent": [
-      "Installé au 11 rue François Arago à [Muret](/intervention/muret) depuis plus de 20 ans (note de 4,4/5 sur 79 avis Google et plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans), j'assure à la fois la modification des réseaux de plomberie et la pose complète de votre cuisine équipée à Muret, Toulouse, [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille).",
+      "Installé au 11 rue François Arago à [Muret](/intervention/muret) depuis plus de 20 ans (note de 4,3/5 sur 95 avis Google et plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans), j'assure à la fois la modification des réseaux de plomberie et la pose complète de votre cuisine équipée à Muret, Toulouse, [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille).",
       "Que vous ayez commandé vos meubles chez un cuisiniste ou en grande surface d'aménagement, je prends votre chantier en main de la dépose de l'ancienne cuisine jusqu'à la mise en eau de l'évier et du lave-vaisselle, avec un devis gratuit détaillé et une garantie de 2 ans pièces et main-d'œuvre."
     ],
     "sections": [
@@ -1812,7 +1812,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien coûte la pose et le raccordement d'une cuisine ?",
-        "text": "Le prix dépend du nombre de meubles à monter, des découpes de plan de travail et des modifications de plomberie à prévoir. À titre indicatif : `[À CONFIRMER PAR NINO : ordre de prix pour un raccordement d'évier/lave-vaisselle ou une pose de cuisine complète]`. Mon devis est gratuit et détaillé avant le début du chantier. Consultez aussi ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Le prix dépend du nombre de meubles à monter, des découpes de plan de travail et des modifications de plomberie à prévoir. À titre indicatif : raccordement d'évier ou de lave-vaisselle à partir de 150 € TTC, pose de cuisine complète sur devis. Mon devis est gratuit et détaillé avant le début du chantier. Consultez aussi ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "temoignage": {
@@ -1893,7 +1893,7 @@ export const services: ServiceFiche[] = [
       "Ramonville-Saint-Agne"
     ],
     "heroImage": "/realisations/photo-02.jpg",
-    "enBref": "À Toulouse et Muret, je travaille avec une règle simple : mon devis est gratuit et le prix est écrit et validé avec vous avant le début des travaux. Artisan indépendant depuis plus de 20 ans (4,4/5 sur 79 avis Google), je travaille sans plateforme ni intermédiaire, avec une garantie de 2 ans pièces et main-d'œuvre.",
+    "enBref": "À Toulouse et Muret, je travaille avec une règle simple : mon devis est gratuit et le prix est écrit et validé avec vous avant le début des travaux. Artisan indépendant depuis plus de 20 ans (4,3/5 sur 95 avis Google), je travaille sans plateforme ni intermédiaire, avec une garantie de 2 ans pièces et main-d'œuvre.",
     "description": "Un plombier honnête n'est pas celui qui promet un prix dérisoire au téléphone pour tripler la note une fois la pièce démontée : c'est celui dont la facture finale correspond au centime près au devis signé avant travaux.",
     "details": [
       "Devis gratuit écrit avant toute intervention",
@@ -1913,7 +1913,7 @@ export const services: ServiceFiche[] = [
         "bullets": [
           "**Aucun intermédiaire** : je n'achète pas de fiches clients à des plateformes qui prélèvent une forte commission sur votre facture.",
           "**Je répare quand c'est réparable** : si un joint, une cartouche de mitigeur ou un groupe de sécurité suffit à stopper la fuite, je ne vous pousse jamais à changer tout l'appareil.",
-          "**Ordres de prix transparents** : `[À CONFIRMER PAR NINO : ordres de prix des interventions courantes (débouchage, fuite simple, entretien chaudière, main-d'œuvre)]`. Retrouvez toute ma grille sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
+          "**Ordres de prix transparents** : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC. Retrouvez toute ma grille sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
         ]
       },
       {
@@ -1922,7 +1922,7 @@ export const services: ServiceFiche[] = [
         "bullets": [
           "**Méfiez-vous des prix d'appel irréalistes sur Internet** : un tarif minuscule affiché sur un prospectus sert uniquement à faire entrer un commercial chez vous.",
           "**Exigez un devis écrit avant le démontage** : tant que vous n'avez pas signé le devis, le technicien n'a pas le droit de démonter votre installation.",
-          "**Vérifiez l'adresse et les avis de l'entreprise** : mon entreprise est immatriculée à Muret et cumule 79 avis vérifiés sur Google (note de 4,4/5)."
+          "**Vérifiez l'adresse et les avis de l'entreprise** : mon entreprise est immatriculée à Muret et cumule 95 avis vérifiés sur Google (note de 4,3/5)."
         ],
         "after": "Besoin d'une intervention rapide aujourd'hui ? Consultez ma page [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse) ou ma page [plombier urgence à Toulouse](/services/urgence-plombier-toulouse)."
       }
@@ -2075,6 +2075,99 @@ export const services: ServiceFiche[] = [
       }
     ],
     "ctaH2": "Une urgence ou un devis ?"
+  },
+  {
+    "slug": "chauffagiste-muret",
+    "titre": "Chauffagiste Muret",
+    "sousTitre": "Chaudière, radiateurs et chauffe-eau à Muret, un seul artisan",
+    "listed": false,
+    "metaTitle": "Chauffagiste Muret - Chaudière, entretien, dépannage | Nino",
+    "metaDescription": "Chauffagiste à Muret : entretien et dépannage de chaudière, radiateurs, chauffe-eau. Artisan local, 20 ans de métier, devis gratuit, garantie 2 ans.",
+    "h1": "Chauffagiste à Muret : entretien, dépannage et remplacement de chaudière",
+    "serviceType": "Chauffagiste",
+    "areaServed": [
+      "Muret",
+      "Saubens",
+      "Seysses",
+      "Eaunes",
+      "Roques",
+      "Portet-sur-Garonne",
+      "Toulouse"
+    ],
+    "heroImage": "/realisations/photo-11.jpg",
+    "enBref": "Chauffagiste installé au 11 rue François Arago à Muret, j'entretiens, dépanne et remplace votre chaudière, vos radiateurs et votre chauffe-eau. Plus de 20 ans de métier, 4,3/5 sur 95 avis Google, devis gratuit validé avant travaux et garantie de 2 ans pièces et main-d'œuvre.",
+    "description": "Chaudière en panne, radiateurs froids, pression qui chute ou entretien annuel à faire avant l'hiver : je suis basé à Muret, je me déplace moi-même et je vous annonce le prix avant de commencer.",
+    "details": [
+      "Entretien annuel de chaudière avec attestation d'entretien",
+      "Dépannage de chaudière en panne ou en sécurité",
+      "Purge, équilibrage et remplacement de radiateurs",
+      "Dépannage et remplacement de chauffe-eau et cumulus",
+      "Recherche de la fuite qui fait chuter la pression du circuit"
+    ],
+    "prix": "Entretien annuel de chaudière à 130 € TTC, dépannage à partir de 130 € TTC hors pièces. Devis gratuit validé avant travaux.",
+    "urgence": false,
+    "icon": "Thermometer",
+    "seoContent": [
+      "Je suis chauffagiste à [Muret](/intervention/muret), au 11 rue François Arago. Quand votre chaudière s'arrête ou que vos radiateurs restent froids, vous appelez directement l'artisan qui se déplace, au 06 50 57 96 20, sans plateforme ni intermédiaire.",
+      "Je traite aussi la plomberie : une baisse de pression sur le circuit de chauffage cache souvent une micro-fuite sur un raccord. En intervenant sur les deux, je cherche la vraie cause dès la première visite."
+    ],
+    "sections": [
+      {
+        "h2": "Entretien et dépannage de chaudière à Muret",
+        "text": "L'entretien annuel de votre chaudière gaz est obligatoire et évite la plupart des pannes d'hiver. Je nettoie le brûleur et le corps de chauffe, je contrôle les sécurités et je vous remets l'attestation d'entretien demandée par votre assurance : 130 € TTC. En cas de panne, le dépannage démarre à partir de 130 € TTC, hors pièces, avec un devis gratuit avant toute réparation. Pour le détail de la visite, consultez ma page [entretien chaudière à Toulouse](/services/entretien-chaudiere-toulouse) et ma page [chauffage et dépannage de chaudière](/services/chauffage-chaudiere)."
+      },
+      {
+        "h2": "Radiateurs, chauffe-eau et circuit de chauffage",
+        "text": "Radiateur qui ne chauffe plus, purge, équilibrage du circuit, remplacement d'un sèche-serviettes : je règle le problème et je vous annonce le prix avant de commencer. Le remplacement d'un [chauffe-eau](/services/chauffe-eau) de 200 L, pose comprise, va de 650 à 1 100 € TTC selon la marque et le groupe de sécurité."
+      },
+      {
+        "h2": "Pourquoi me confier votre chauffage",
+        "text": "Un seul interlocuteur pour l'eau et le chauffage :",
+        "numbered": true,
+        "bullets": [
+          "**Un seul devis gratuit** : je cherche la cause réelle sans facturer deux déplacements.",
+          "**Un seul numéro, 24h/24 et 7j/7** : au 06 50 57 96 20, c'est moi qui décroche.",
+          "**Une garantie de 2 ans** sur mes réparations, pièces et main-d'œuvre."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Combien coûte l'entretien d'une chaudière à Muret ?",
+        "reponse": "À partir de 130 € TTC, attestation d'entretien incluse. Le prix est annoncé à la prise de rendez-vous et, si une pièce d'usure est à prévoir, je vous établis un devis gratuit avant de la remplacer."
+      },
+      {
+        "question": "Intervenez-vous en urgence si ma chaudière tombe en panne ?",
+        "reponse": "Oui, je réponds 24h/24 et 7j/7 au 06 50 57 96 20. Je vous annonce mon heure d'arrivée dès votre appel et le prix avant de commencer."
+      },
+      {
+        "question": "Êtes-vous plombier ou chauffagiste ?",
+        "reponse": "Les deux. Je suis plombier-chauffagiste depuis plus de 20 ans, ce qui permet de trouver la cause réelle d'une panne qui touche à la fois l'eau et le chauffage."
+      },
+      {
+        "question": "Vos interventions sont-elles garanties ?",
+        "reponse": "Oui, toutes mes réparations sont garanties 2 ans, pièces et main-d'œuvre, avec un devis gratuit validé avant le début des travaux."
+      }
+    ],
+    "aLireAussi": [
+      {
+        "label": "Chauffage et dépannage de chaudière",
+        "to": "/services/chauffage-chaudiere"
+      },
+      {
+        "label": "Entretien chaudière à Toulouse",
+        "to": "/services/entretien-chaudiere-toulouse"
+      },
+      {
+        "label": "Plombier à Muret",
+        "to": "/intervention/muret"
+      },
+      {
+        "label": "Tarifs plombier à Muret et Toulouse",
+        "to": "/tarifs"
+      }
+    ],
+    "ctaH2": "Une panne de chauffage ou un devis ?"
   }
 ]
 

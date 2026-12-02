@@ -9,9 +9,11 @@ const PANNES = ["Fuite d'eau", "Débouchage", "Chauffe-eau", "Chaudière / chauf
 export function QuickContactForm({
   ville,
   title = "Une fuite, un WC bouché, plus d'eau chaude ?",
+  source = "accueil_court",
 }: {
   ville?: string
   title?: string
+  source?: string
 }) {
   const [data, setData] = useState({ nom: "", tel: "", sujet: PANNES[0] })
   const [loading, setLoading] = useState(false)
@@ -29,10 +31,10 @@ export function QuickContactForm({
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...data, email: "", ville, message: "Demande rapide depuis le formulaire court de l'accueil." }),
+        body: JSON.stringify({ ...data, email: "", ville, message: `Demande rapide depuis le formulaire court (${source}).` }),
       })
       if (!res.ok) throw new Error(String(res.status))
-      pushEvent("devis_form_submit", { form: "accueil_court", sujet: data.sujet })
+      pushEvent("devis_form_submit", { form: source, sujet: data.sujet })
       setSent(true)
     } catch {
       setError(`L'envoi a échoué. Appelez-moi directement au ${BUSINESS.phone}.`)

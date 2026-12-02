@@ -1,5 +1,5 @@
 // Contenu : conseils de plomberie et chauffage rédigés à la 1re personne par Nino.
-// Aucun chiffre ni prix non confirmé : uniquement les faits vérifiés (4,4/5, 79 avis, 20 ans de métier,
+// Aucun chiffre ni prix non confirmé : uniquement les faits vérifiés (4,3/5, 95 avis, 20 ans de métier,
 // 2 ans de garantie, 24h/24, 7j/7, plus de 150 interventions à Toulouse sur trois ans, 11 rue François Arago, 06 50 57 96 20).
 
 export interface BlogArticleImage {
@@ -333,7 +333,7 @@ Si vous cherchez un **prix débouchage canalisation** sur Internet dans l'urgenc
 - **L'invention de travaux lourds** : sous la pression d'un WC qui déborde, certains tentent de vendre le remplacement d'une colonne qui avait juste besoin d'un coup de furet.
 - **L'absence de suivi** : si le bouchon revient le surlendemain, personne ne décroche plus.
 
-Chez moi, quand vous composez le 06 50 57 96 20, c'est moi qui décroche et qui me déplace avec mon camion. Vous parlez directement à un artisan local noté 4,4/5 sur 79 avis Google.
+Chez moi, quand vous composez le 06 50 57 96 20, c'est moi qui décroche et qui me déplace avec mon camion. Vous parlez directement à un artisan local noté 4,3/5 sur 95 avis Google.
 
 ## Comment éviter de payer deux fois
 
@@ -442,7 +442,7 @@ Un **chauffe-eau qui fuit** ne s'arrange jamais tout seul. Sous l'effet de la pr
 - **Vous n'avez plus d'eau chaude** : je teste sur place le thermostat, la sécurité thermique et la résistance.
 - **Le groupe de sécurité coule en continu** : ce filet permanent gaspille des mètres cubes d'eau. Une intervention rapide à [Toulouse](/intervention/toulouse) ou à [Muret](/intervention/muret) règle le problème proprement.
 
-Basé au 11 rue François Arago à Muret, je me déplace moi-même avec mon camion. Mes clients apprécient ce contact direct, noté 4,4/5 sur 79 avis.
+Basé au 11 rue François Arago à Muret, je me déplace moi-même avec mon camion. Mes clients apprécient ce contact direct, noté 4,3/5 sur 95 avis.
 
 **À lire aussi sur le blog :**
 - [Combien coûte un débouchage de canalisation à Toulouse ?](/blog/prix-debouchage-canalisation-toulouse)
@@ -534,11 +534,11 @@ Respecter cette **fréquence entretien chaudière** annuelle prolonge nettement 
 
 ## Combien ça coûte à Toulouse
 
-Le prix d'un **entretien chaudière toulouse** doit être annoncé à l'avance, sans surprise. Voici mon repère tarifaire : [À CONFIRMER PAR NINO : tarif d'un entretien annuel de chaudière gaz à Toulouse et Muret]. Vous pouvez aussi consulter ma page [tarifs](/tarifs) pour plus de détails.
+Le prix d'un **entretien chaudière toulouse** doit être annoncé à l'avance, sans surprise. Voici mon repère tarifaire : 130 € TTC, attestation d'entretien incluse. Vous pouvez aussi consulter ma page [tarifs](/tarifs) pour plus de détails.
 
 - **Ce qui est compris dans ma visite** : mon déplacement à Toulouse, Muret ou dans l'agglomération, le nettoyage complet de la chaudière, les contrôles de sécurité et de pression, les réglages et la remise de l'attestation officielle.
 - **Si une pièce d'usure est fatiguée** : si je repère un joint sec ou un purgeur qui suinte, je vous montre la pièce et je valide toujours un devis gratuit avec vous avant de la remplacer.
-- **Un artisan indépendant de confiance** : installé au 11 rue François Arago à Muret, j'interviens moi-même chez vous, avec une note de 4,4/5 sur 79 avis et une garantie de 2 ans sur mes réparations.
+- **Un artisan indépendant de confiance** : installé au 11 rue François Arago à Muret, j'interviens moi-même chez vous, avec une note de 4,3/5 sur 95 avis et une garantie de 2 ans sur mes réparations.
 
 Un entretien annuel régulier coûte toujours moins cher qu'un dépannage en pleine nuit d'hiver.
 
@@ -639,7 +639,7 @@ Une fois l'urgence stoppée, il faut réparer durablement pour rouvrir l'eau san
 - **Un tuyau en cuivre, PER ou plomb a cédé** : je remplace la portion endommagée, je refais un raccord étanche et je remets le réseau en pression.
 - **Un dégât des eaux touche votre logement** : prenez des photos, prévenez le voisin du dessous et gardez ma facture détaillée pour votre assurance.
 
-Installé au 11 rue François Arago à [Muret](/intervention/muret), j'interviens moi-même à [Toulouse](/intervention/toulouse) et en Haute-Garonne. Mes réparations sont garanties 2 ans, avec une note de 4,4/5 sur 79 avis.
+Installé au 11 rue François Arago à [Muret](/intervention/muret), j'interviens moi-même à [Toulouse](/intervention/toulouse) et en Haute-Garonne. Mes réparations sont garanties 2 ans, avec une note de 4,3/5 sur 95 avis.
 
 **À lire aussi sur le blog :**
 - [Combien coûte un débouchage de canalisation à Toulouse ?](/blog/prix-debouchage-canalisation-toulouse)
@@ -746,7 +746,7 @@ Attention à ne jamais confondre une odeur d'égout avec une odeur de gaz : en c
 
 ## Une urgence ou un devis ?
 
-Une odeur d'égout persiste chez vous malgré le nettoyage des siphons, ou vos évacuations gargouillent et refoulent ? Appelez-moi directement au **06 50 57 96 20**. Artisan plombier indépendant installé au 11 rue François Arago à Muret, noté 4,4/5 sur 79 avis, je décroche personnellement 24h/24 et 7j/7 pour intervenir à Toulouse, Muret et en Haute-Garonne. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact) : le prix est annoncé avant travaux et couvert par ma garantie de 2 ans.`,
+Une odeur d'égout persiste chez vous malgré le nettoyage des siphons, ou vos évacuations gargouillent et refoulent ? Appelez-moi directement au **06 50 57 96 20**. Artisan plombier indépendant installé au 11 rue François Arago à Muret, noté 4,3/5 sur 95 avis, je décroche personnellement 24h/24 et 7j/7 pour intervenir à Toulouse, Muret et en Haute-Garonne. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact) : le prix est annoncé avant travaux et couvert par ma garantie de 2 ans.`,
     faq: [
       {
         q: "Pourquoi ma douche à l'italienne sent-elle les égouts alors qu'elle est propre ?",
@@ -825,7 +825,7 @@ Quand l'eau mouille le sol autour des toilettes, il faut agir vite, surtout en �
 
 ## Quand m'appeler pour réparer vos WC à Toulouse et Muret
 
-Si le nettoyage du joint au vinaigre blanc ne suffit pas, mon intervention de [dépannage robinetterie et sanitaires](/services/robinetterie-sanitaires) règle la panne en un seul passage. Voici mon repère tarifaire : [À CONFIRMER PAR NINO : tarif remplacement mécanisme de chasse d'eau ou pipe WC à Toulouse et Muret]. Retrouvez aussi mes engagements sur la page [tarifs](/tarifs).
+Si le nettoyage du joint au vinaigre blanc ne suffit pas, mon intervention de [dépannage robinetterie et sanitaires](/services/robinetterie-sanitaires) règle la panne en un seul passage. Voici mon repère tarifaire : à partir de 130 € TTC, pièce et pose comprises. Retrouvez aussi mes engagements sur la page [tarifs](/tarifs).
 
 - **Le robinet d'arrêt du WC est grippé par le calcaire** : s'il refuse de tourner, ne forcez pas avec une pince. Je remplace ce robinet et le mécanisme complet avec les pièces de mon camion.
 - **La cuvette bouge ou fuit par la pipe d'évacuation** : je dépose la cuvette, je remplace la pipe et son joint à lèvre, et je refixe solidement le WC au sol.
@@ -838,7 +838,7 @@ Si le nettoyage du joint au vinaigre blanc ne suffit pas, mon intervention de [d
 
 ## Une urgence ou un devis ?
 
-Votre chasse d'eau coule sans s'arrêter, le robinet d'arrêt est bloqué par le tartre ou de l'eau s'infiltre au pied de la cuvette ? Fermez l'arrivée d'eau et appelez-moi directement au **06 50 57 96 20**. Installé au 11 rue François Arago à [Muret](/intervention/muret), j'interviens personnellement 24h/24 et 7j/7 à [Toulouse](/intervention/toulouse) et en Haute-Garonne, avec une note de 4,4/5 sur 79 avis. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact) : chaque réparation est chiffrée avant travaux et garantie 2 ans.`,
+Votre chasse d'eau coule sans s'arrêter, le robinet d'arrêt est bloqué par le tartre ou de l'eau s'infiltre au pied de la cuvette ? Fermez l'arrivée d'eau et appelez-moi directement au **06 50 57 96 20**. Installé au 11 rue François Arago à [Muret](/intervention/muret), j'interviens personnellement 24h/24 et 7j/7 à [Toulouse](/intervention/toulouse) et en Haute-Garonne, avec une note de 4,3/5 sur 95 avis. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact) : chaque réparation est chiffrée avant travaux et garantie 2 ans.`,
     faq: [
       {
         q: "Comment arrêter l'eau d'une chasse d'eau qui coule la nuit en attendant le plombier ?",
@@ -910,7 +910,7 @@ Si une odeur de gaz accompagne une panne de chaudière, ne touchez à aucun inte
 
 ## Ce qui peut attendre le lendemain matin sans danger
 
-En tant qu'artisan indépendant noté 4,4/5 sur 79 avis Google, je vous dis toujours la vérité au téléphone. Si votre panne peut être neutralisée en dix secondes pour la nuit, je vous guide gratuitement par téléphone et nous fixons un rendez-vous normal en journée.
+En tant qu'artisan indépendant noté 4,3/5 sur 95 avis Google, je vous dis toujours la vérité au téléphone. Si votre panne peut être neutralisée en dix secondes pour la nuit, je vous guide gratuitement par téléphone et nous fixons un rendez-vous normal en journée.
 
 - **Une chasse d'eau qui coule dans la cuvette** : fermez le petit robinet latéral du réservoir pour la nuit. Le compteur s'arrête et j'interviens au calme le lendemain.
 - **Un robinet qui goutte** : placez une éponge au fond de l'évier pour étouffer le bruit. Changer un joint ou une cartouche attendra le jour.
@@ -921,7 +921,7 @@ Posez-vous cette seule question : une fois la vanne fermée, la situation sera-t
 
 ## Tarifs clairs et communes d'intervention autour de Toulouse
 
-Dans le stress d'une urgence, méfiez-vous des plateformes nationales qui annoncent un prix d'appel dérisoire avant de surfacturer chaque pièce sur place. Voici mon repère tarifaire : [À CONFIRMER PAR NINO : tarif déplacement et dépannage plomberie en journée et en astreinte soir/week-end à Toulouse et Muret]. Consultez aussi ma page [tarifs](/tarifs). Mon devis est gratuit et validé avec vous avant travaux, avec une facture détaillée pour votre assurance en cas de [dégât des eaux en appartement](/blog/degat-des-eaux-appartement-toulouse).
+Dans le stress d'une urgence, méfiez-vous des plateformes nationales qui annoncent un prix d'appel dérisoire avant de surfacturer chaque pièce sur place. Voici mon repère tarifaire : déplacement et diagnostic à 130 € TTC, annoncé avant toute intervention, y compris le soir et le week-end. Consultez aussi ma page [tarifs](/tarifs). Mon devis est gratuit et validé avec vous avant travaux, avec une facture détaillée pour votre assurance en cas de [dégât des eaux en appartement](/blog/degat-des-eaux-appartement-toulouse).
 
 Installé au **11 rue François Arago à Muret**, je me déplace moi-même avec mon camion équipé 24h/24 et 7j/7 dans tous les quartiers de [Toulouse](/intervention/toulouse) (Capitole, Saint-Cyprien, Carmes, Minimes, Compans, Côte Pavée, Rangueil), à [Muret](/intervention/muret), [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac), [Tournefeuille](/intervention/tournefeuille) et sur toutes nos [zones d'intervention](/zones).
 
@@ -1018,7 +1018,7 @@ Lorsque tous les appareils sanitaires sont hors de cause mais que le compteur co
 - **Isoler les vannes et les nourrices** : en fermant la vanne intérieure de la maison tout en laissant ouverte celle du compteur au portail, puis en isolant chaque ligne sur les nourrices de distribution, je cible le tuyau précis sans casser vos cloisons au hasard.
 - **Dégrèvement de facture d'eau (loi Warsmann)** : en cas de fuite sur une canalisation d'eau potable après compteur (hors appareils ménagers, chasse d'eau ou chauffe-eau), vous pouvez demander un plafonnement de votre facture d'eau en transmettant mon attestation de réparation à votre service des eaux.
 
-Voici mon repère tarifaire : [À CONFIRMER PAR NINO : tarif recherche de fuite et réparation de raccord ou canalisation à Toulouse et Muret]. Consultez aussi ma page [tarifs](/tarifs).
+Voici mon repère tarifaire : recherche de fuite à partir de 200 € TTC, réparation de raccord à partir de 130 € TTC. Consultez aussi ma page [tarifs](/tarifs).
 
 **À lire aussi sur le blog :**
 - [Fuite d'eau : comment couper l'arrivée, et quoi faire ensuite](/blog/fuite-eau-couper-arrivee-eau)
@@ -1027,7 +1027,7 @@ Voici mon repère tarifaire : [À CONFIRMER PAR NINO : tarif recherche de fuite 
 
 ## Une urgence ou un devis ?
 
-Votre compteur d'eau tourne tout seul, une tache d'humidité s'élargit sur votre mur ou vous avez reçu une alerte de surconsommation ? Commencez par [couper l'arrivée d'eau](/blog/fuite-eau-couper-arrivee-eau) si l'eau coule fort, puis appelez-moi directement au **06 50 57 96 20**. Artisan plombier indépendant basé au 11 rue François Arago à [Muret](/intervention/muret) (noté 4,4/5 sur 79 avis), j'interviens 24h/24 et 7j/7 à [Toulouse](/intervention/toulouse) et en Haute-Garonne. Vous pouvez aussi [demander un devis gratuit en ligne](/contact) : je répare votre fuite proprement avec garantie 2 ans.`,
+Votre compteur d'eau tourne tout seul, une tache d'humidité s'élargit sur votre mur ou vous avez reçu une alerte de surconsommation ? Commencez par [couper l'arrivée d'eau](/blog/fuite-eau-couper-arrivee-eau) si l'eau coule fort, puis appelez-moi directement au **06 50 57 96 20**. Artisan plombier indépendant basé au 11 rue François Arago à [Muret](/intervention/muret) (noté 4,3/5 sur 95 avis), j'interviens 24h/24 et 7j/7 à [Toulouse](/intervention/toulouse) et en Haute-Garonne. Vous pouvez aussi [demander un devis gratuit en ligne](/contact) : je répare votre fuite proprement avec garantie 2 ans.`,
     faq: [
       {
         q: "Comment savoir si une fuite d'eau vient de l'arrivée d'eau ou de l'évacuation ?",
@@ -1117,7 +1117,7 @@ Une fois la fuite coupée et réparée, vous disposez de **cinq jours ouvrés** 
 
 ## Une urgence ou un devis ?
 
-Vous subissez un dégât des eaux dans votre appartement à [Toulouse](/intervention/toulouse), [Muret](/intervention/muret), Blagnac ou Colomiers, ou votre voisin vous signale une infiltration à son plafond ? Appelez-moi directement au **06 50 57 96 20**. Installé au 11 rue François Arago à Muret, noté 4,4/5 sur 79 avis, j'interviens personnellement 24h/24 et 7j/7. Je localise l'origine exacte de l'eau, je répare la fuite et je vous fournis une facture détaillée pour votre assurance. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact) : mes réparations sont garanties 2 ans.`,
+Vous subissez un dégât des eaux dans votre appartement à [Toulouse](/intervention/toulouse), [Muret](/intervention/muret), Blagnac ou Colomiers, ou votre voisin vous signale une infiltration à son plafond ? Appelez-moi directement au **06 50 57 96 20**. Installé au 11 rue François Arago à Muret, noté 4,3/5 sur 95 avis, j'interviens personnellement 24h/24 et 7j/7. Je localise l'origine exacte de l'eau, je répare la fuite et je vous fournis une facture détaillée pour votre assurance. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact) : mes réparations sont garanties 2 ans.`,
     faq: [
       {
         q: "L'assurance habitation rembourse-t-elle la réparation du tuyau qui a fui ?",
@@ -1195,7 +1195,7 @@ Beaucoup de propriétaires repoussent la remise à neuf de leur plomberie par pe
 
 ## Faire vérifier votre installation avant vos travaux
 
-Le moment idéal pour assainir la plomberie d'une échoppe ou d'une maison ancienne, c'est juste après l'achat immobilier ou à l'occasion d'une [rénovation de salle de bain](/services/renovation-salle-de-bain) et d'une [pose de cuisine](/services/pose-cuisine). Voici mon repère pour préparer votre projet : [À CONFIRMER PAR NINO : ordre de grandeur pour la remise à neuf d'un réseau de plomberie d'échoppe ou d'appartement ancien à Toulouse]. Consultez aussi ma page [tarifs](/tarifs). En traitant les canalisations avant le passage du plaquiste et du peintre, vous valorisez durablement votre bien à Toulouse ou Muret.
+Le moment idéal pour assainir la plomberie d'une échoppe ou d'une maison ancienne, c'est juste après l'achat immobilier ou à l'occasion d'une [rénovation de salle de bain](/services/renovation-salle-de-bain) et d'une [pose de cuisine](/services/pose-cuisine). Voici mon repère pour préparer votre projet : à partir de 3 000 € TTC pour un appartement, sur devis après visite. Consultez aussi ma page [tarifs](/tarifs). En traitant les canalisations avant le passage du plaquiste et du peintre, vous valorisez durablement votre bien à Toulouse ou Muret.
 
 **À lire aussi sur le blog :**
 - [Rénovation de salle de bain : délais et budget, ce qu'il faut prévoir](/blog/renovation-salle-de-bain-delais-budget)
@@ -1204,7 +1204,7 @@ Le moment idéal pour assainir la plomberie d'une échoppe ou d'une maison ancie
 
 ## Une urgence ou un devis ?
 
-Vous venez d'acheter une échoppe toulousaine ou une maison ancienne autour de [Toulouse](/intervention/toulouse) et de [Muret](/intervention/muret), et vous souhaitez faire vérifier ou remplacer vos anciennes canalisations ? Appelez-moi directement au **06 50 57 96 20**. Artisan plombier indépendant installé au 11 rue François Arago à Muret, noté 4,4/5 sur 79 avis, je me déplace gratuitement chez vous pour inspecter votre réseau et vous remettre un devis détaillé. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact) : tous mes travaux sont couverts par ma garantie de 2 ans.`,
+Vous venez d'acheter une échoppe toulousaine ou une maison ancienne autour de [Toulouse](/intervention/toulouse) et de [Muret](/intervention/muret), et vous souhaitez faire vérifier ou remplacer vos anciennes canalisations ? Appelez-moi directement au **06 50 57 96 20**. Artisan plombier indépendant installé au 11 rue François Arago à Muret, noté 4,3/5 sur 95 avis, je me déplace gratuitement chez vous pour inspecter votre réseau et vous remettre un devis détaillé. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact) : tous mes travaux sont couverts par ma garantie de 2 ans.`,
     faq: [
       {
         q: "Comment reconnaître un tuyau en plomb dans une maison ancienne à Toulouse ?",
@@ -1292,7 +1292,7 @@ Avec mon matériel de [débouchage de canalisation à Toulouse et Muret](/servic
 
 ## Une urgence ou un devis ?
 
-Votre canalisation reste bouchée malgré le nettoyage du siphon, ou l'eau commence à refouler dans votre douche ou votre cuisine à [Toulouse](/intervention/toulouse) ou à [Muret](/intervention/muret) ? Fermez vos robinets, n'utilisez aucun produit chimique et appelez-moi directement au **06 50 57 96 20**. Artisan plombier indépendant basé au 11 rue François Arago à Muret, noté 4,4/5 sur 79 avis, je décroche personnellement 24h/24 et 7j/7 avec un devis gratuit annoncé avant travaux et 2 ans de garantie. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact).`,
+Votre canalisation reste bouchée malgré le nettoyage du siphon, ou l'eau commence à refouler dans votre douche ou votre cuisine à [Toulouse](/intervention/toulouse) ou à [Muret](/intervention/muret) ? Fermez vos robinets, n'utilisez aucun produit chimique et appelez-moi directement au **06 50 57 96 20**. Artisan plombier indépendant basé au 11 rue François Arago à Muret, noté 4,3/5 sur 95 avis, je décroche personnellement 24h/24 et 7j/7 avec un devis gratuit annoncé avant travaux et 2 ans de garantie. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact).`,
     faq: [
       {
         q: "Pourquoi ma ventouse ne débouche-t-elle pas mon lavabo ou mon évier ?",
@@ -1370,7 +1370,7 @@ Dans les appartements du centre de Toulouse (Capitole, Saint-Cyprien, Compans), 
 
 Avant les premiers froids, vérifiez sur votre tableau électrique que le contacteur heures creuses de votre chauffe-eau est bien positionné sur **Auto**. S'il saute sur 0, s'il ne revient plus automatiquement après une marche forcée ou si des gouttes perlent sous le capot électrique du ballon, n'attendez pas la panne totale en plein mois de janvier.
 
-Voici mon repère tarifaire : [À CONFIRMER PAR NINO : tarif remplacement groupe de sécurité, détartrage ou remplacement de chauffe-eau à Toulouse et Muret]. Retrouvez aussi mes informations sur la page [chauffe-eau et cumulus à Toulouse](/services/chauffe-eau) et sur la page [tarifs](/tarifs).
+Voici mon repère tarifaire : groupe de sécurité à partir de 150 € TTC, chauffe-eau 200 L posé de 650 à 1 100 € TTC. Retrouvez aussi mes informations sur la page [chauffe-eau et cumulus à Toulouse](/services/chauffe-eau) et sur la page [tarifs](/tarifs).
 
 **À lire aussi sur le blog :**
 - [Chauffe-eau qui fuit : les gestes à faire, et quand appeler](/blog/chauffe-eau-qui-fuit-que-faire)
@@ -1379,7 +1379,7 @@ Voici mon repère tarifaire : [À CONFIRMER PAR NINO : tarif remplacement groupe
 
 ## Une urgence ou un devis ?
 
-Votre chauffe-eau met plus de temps à chauffer, son groupe de sécurité coule sans arrêt ou vous êtes en panne d'eau chaude à [Toulouse](/intervention/toulouse) ou à [Muret](/intervention/muret) ? Appelez-moi directement au **06 50 57 96 20**. Artisan plombier-chauffagiste indépendant installé au 11 rue François Arago à Muret, noté 4,4/5 sur 79 avis, je vous réponds personnellement 24h/24 et 7j/7. Je me déplace avec mon camion pour vérifier, réparer ou remplacer votre ballon d'eau chaude, avec devis gratuit avant travaux et 2 ans de garantie. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact).`,
+Votre chauffe-eau met plus de temps à chauffer, son groupe de sécurité coule sans arrêt ou vous êtes en panne d'eau chaude à [Toulouse](/intervention/toulouse) ou à [Muret](/intervention/muret) ? Appelez-moi directement au **06 50 57 96 20**. Artisan plombier-chauffagiste indépendant installé au 11 rue François Arago à Muret, noté 4,3/5 sur 95 avis, je vous réponds personnellement 24h/24 et 7j/7. Je me déplace avec mon camion pour vérifier, réparer ou remplacer votre ballon d'eau chaude, avec devis gratuit avant travaux et 2 ans de garantie. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact).`,
     faq: [
       {
         q: "À quelle température faut-il régler un chauffe-eau électrique en hiver ?",
@@ -1462,7 +1462,7 @@ Lorsque la purge ne suffit pas, que le bas des radiateurs reste emboué ou que l
 
 ## Une urgence ou un devis ?
 
-Vos radiateurs restent froids malgré la purge, un purgeur fuit ou votre chaudière affiche un code erreur à [Toulouse](/intervention/toulouse) ou à [Muret](/intervention/muret) ? Appelez-moi directement au **06 50 57 96 20**. Artisan plombier-chauffagiste indépendant installé au 11 rue François Arago à Muret, noté 4,4/5 sur 79 avis, je vous réponds personnellement 24h/24 et 7j/7. J'interviens avec mon camion pour équilibrer votre circuit, remplacer un robinet thermostatique ou dépanner votre chaudière. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact) : mes interventions sont garanties 2 ans.`,
+Vos radiateurs restent froids malgré la purge, un purgeur fuit ou votre chaudière affiche un code erreur à [Toulouse](/intervention/toulouse) ou à [Muret](/intervention/muret) ? Appelez-moi directement au **06 50 57 96 20**. Artisan plombier-chauffagiste indépendant installé au 11 rue François Arago à Muret, noté 4,3/5 sur 95 avis, je vous réponds personnellement 24h/24 et 7j/7. J'interviens avec mon camion pour équilibrer votre circuit, remplacer un robinet thermostatique ou dépanner votre chaudière. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact) : mes interventions sont garanties 2 ans.`,
     faq: [
       {
         q: "Pourquoi mon radiateur est-il chaud en haut et froid en bas ?",
@@ -1545,7 +1545,7 @@ Si après l'eau chaude savonneuse et la ventouse le niveau d'eau ne baisse toujo
 
 ## Une urgence ou un devis ?
 
-Vos WC restent complètement bouchés, l'eau menace de déborder ou un bloc désodorisant est parti dans le siphon à [Toulouse](/intervention/toulouse) ou à [Muret](/intervention/muret) ? N'ajoutez aucun produit chimique et appelez-moi directement au **06 50 57 96 20**. Artisan plombier indépendant installé au 11 rue François Arago à Muret, noté 4,4/5 sur 79 avis, je décroche personnellement 24h/24 et 7j/7. Je me déplace rapidement avec mon camion pour déboucher vos toilettes avec un devis gratuit validé avant travaux et 2 ans de garantie. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact).`,
+Vos WC restent complètement bouchés, l'eau menace de déborder ou un bloc désodorisant est parti dans le siphon à [Toulouse](/intervention/toulouse) ou à [Muret](/intervention/muret) ? N'ajoutez aucun produit chimique et appelez-moi directement au **06 50 57 96 20**. Artisan plombier indépendant installé au 11 rue François Arago à Muret, noté 4,3/5 sur 95 avis, je décroche personnellement 24h/24 et 7j/7. Je me déplace rapidement avec mon camion pour déboucher vos toilettes avec un devis gratuit validé avant travaux et 2 ans de garantie. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact).`,
     faq: [
       {
         q: "Que faire si le bloc WC désodorisant en plastique est tombé dans la cuvette ?",
@@ -1594,7 +1594,7 @@ En plus de 20 ans de métier et plus de 150 interventions à Toulouse sur trois 
 
 ## Le budget à prévoir : ce qui fait varier le chiffrage
 
-Il n'existe pas deux salles de bain identiques à Toulouse, et c'est pourquoi je me déplace toujours pour vérifier la pièce, ouvrir la trappe de visite et contrôler les évacuations avant de chiffrer. Pour vous donner un repère honnête : [À CONFIRMER PAR NINO : fourchette de budget pour un remplacement de baignoire par une douche et pour une rénovation complète de salle de bain à Toulouse et Muret]. Vous pouvez aussi consulter ma page [rénovation de salle de bain à Toulouse](/services/renovation-salle-de-bain) et ma page [tarifs](/tarifs).
+Il n'existe pas deux salles de bain identiques à Toulouse, et c'est pourquoi je me déplace toujours pour vérifier la pièce, ouvrir la trappe de visite et contrôler les évacuations avant de chiffrer. Pour vous donner un repère honnête : remplacement d'une baignoire par une douche à partir de 1 800 € TTC, rénovation complète à partir de 5 000 € TTC. Vous pouvez aussi consulter ma page [rénovation de salle de bain à Toulouse](/services/renovation-salle-de-bain) et ma page [tarifs](/tarifs).
 
 Quatre critères techniques concrets expliquent l'écart de budget d'un projet à l'autre :
 
@@ -1632,7 +1632,7 @@ Pour que votre chantier avance sans temps mort entre les corps d'état, je réal
 
 ## Une urgence ou un devis ?
 
-Vous avez un projet de **rénovation de salle de bain** ou de remplacement de baignoire par une douche à [Toulouse](/intervention/toulouse), [Muret](/intervention/muret), Colomiers, Blagnac ou Tournefeuille ? Appelez-moi directement au **06 50 57 96 20**. Artisan plombier indépendant installé au 11 rue François Arago à Muret, noté 4,4/5 sur 79 avis, je me déplace gratuitement chez vous pour étudier votre projet et vous remettre un devis détaillé avant tout engagement. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact) : toutes mes réalisations sont couvertes par ma garantie de 2 ans.`,
+Vous avez un projet de **rénovation de salle de bain** ou de remplacement de baignoire par une douche à [Toulouse](/intervention/toulouse), [Muret](/intervention/muret), Colomiers, Blagnac ou Tournefeuille ? Appelez-moi directement au **06 50 57 96 20**. Artisan plombier indépendant installé au 11 rue François Arago à Muret, noté 4,3/5 sur 95 avis, je me déplace gratuitement chez vous pour étudier votre projet et vous remettre un devis détaillé avant tout engagement. Vous pouvez aussi [demander votre devis gratuit en ligne](/contact) : toutes mes réalisations sont couvertes par ma garantie de 2 ans.`,
     faq: [
       {
         q: "Peut-on installer une douche à l'italienne dans un appartement à Toulouse ?",
@@ -1946,7 +1946,7 @@ Autre point : quand un bouchon revient toujours au même endroit, la cause est p
 
 L'objection principale sur un débouchage, c'est de payer et que ça rebouche aussitôt. La réponse tient en une règle : garantie 2 ans pièces et main-d'œuvre. Si la panne revient dans ce délai, je reviens sans refacturer.
 
-Nino Plomberie est noté 4,4/5 sur 79 avis Google, avec plus de 20 ans d'activité à Muret. Ces avis sont consultables en ligne, vous pouvez les lire avant d'appeler. Le devis gratuit signé avant le premier coup de clé vous donne le montant exact, sans surprise à la fin.
+Nino Plomberie est noté 4,3/5 sur 95 avis Google, avec plus de 20 ans d'activité à Muret. Ces avis sont consultables en ligne, vous pouvez les lire avant d'appeler. Le devis gratuit signé avant le premier coup de clé vous donne le montant exact, sans surprise à la fin.
 
 Une limite à connaître : un débouchage ne répare pas une canalisation cassée ou écrasée. Si le diagnostic révèle un problème structurel, je vous le signale et vous oriente vers la solution adaptée, y compris une recherche de fuite d'eau si l'obstruction cache une infiltration.
 
