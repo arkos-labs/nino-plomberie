@@ -150,7 +150,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien coûte une urgence la nuit ou le week-end ?",
-        "text": "Le tarif dépend de la panne et de l'horaire. À titre indicatif : `[À CONFIRMER PAR NINO : tarif de déplacement et majoration éventuelle nuit / week-end]`. Mon devis reste gratuit et le montant total est annoncé avant travaux. Voir ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Le tarif dépend de la panne et de l'horaire. À titre indicatif : déplacement et diagnostic à 130 € TTC, annoncé avant toute intervention. Mon devis reste gratuit et le montant total est annoncé avant travaux. Voir ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "temoignage": {
@@ -1024,7 +1024,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Combien coûte un dépannage ?",
-        "text": "Mon devis est gratuit et validé avec vous avant toute intervention. Les ordres de prix dépendent de la nature de la réparation : `[À CONFIRMER PAR NINO : ordres de prix d'un dépannage courant à Toulouse]`. Consultez l'ensemble des informations tarifaires sur ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Mon devis est gratuit et validé avec vous avant toute intervention. Les ordres de prix dépendent de la nature de la réparation : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC. Consultez l'ensemble des informations tarifaires sur ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
       },
       {
         "h2": "Pourquoi un artisan plutôt qu'une plateforme",
@@ -1056,7 +1056,7 @@ export const services: ServiceFiche[] = [
     "faq": [
       {
         "question": "Combien coûte un dépannage de plomberie à Toulouse ?",
-        "reponse": "Le tarif dépend de la pièce à réparer ou du bouchon à extraire (`[À CONFIRMER PAR NINO : ordres de prix d'un dépannage courant]`). Dans tous les cas, j'établis un devis gratuit sur place et vous validez le prix avant le début des travaux."
+        "reponse": "Le tarif dépend de la pièce à réparer ou du bouchon à extraire (déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC). Dans tous les cas, j'établis un devis gratuit sur place et vous validez le prix avant le début des travaux."
       },
       {
         "question": "Quel est votre délai d'intervention à Toulouse ?",
@@ -1284,7 +1284,7 @@ export const services: ServiceFiche[] = [
         "text": "Passer directement par un artisan indépendant change tout sur le déroulement et le coût de votre intervention :",
         "numbered": true,
         "bullets": [
-          "**Un seul diagnostic et un seul devis gratuit** : je cherche la cause réelle de la panne sans facturer deux déplacements distincts. À titre indicatif : `[À CONFIRMER PAR NINO : tarif de déplacement et ordres de prix plomberie / chauffage]`. Voir mes [tarifs plombier à Muret et Toulouse](/tarifs).",
+          "**Un seul diagnostic et un seul devis gratuit** : je cherche la cause réelle de la panne sans facturer deux déplacements distincts. À titre indicatif : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC. Voir mes [tarifs plombier à Muret et Toulouse](/tarifs).",
           "**Un seul numéro 24h/24 et 7j/7** : au 06 50 57 96 20, vous savez exactement qui vient chez vous, aujourd'hui comme dans deux ans, sans sous-traitance.",
           "**Une garantie unique de 2 ans** : toutes mes réparations de plomberie et de chauffage sont garanties 2 ans, pièces et main-d'œuvre, avec une facture claire."
         ]
@@ -1913,7 +1913,7 @@ export const services: ServiceFiche[] = [
         "bullets": [
           "**Aucun intermédiaire** : je n'achète pas de fiches clients à des plateformes qui prélèvent une forte commission sur votre facture.",
           "**Je répare quand c'est réparable** : si un joint, une cartouche de mitigeur ou un groupe de sécurité suffit à stopper la fuite, je ne vous pousse jamais à changer tout l'appareil.",
-          "**Ordres de prix transparents** : `[À CONFIRMER PAR NINO : ordres de prix des interventions courantes (débouchage, fuite simple, entretien chaudière, main-d'œuvre)]`. Retrouvez toute ma grille sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
+          "**Ordres de prix transparents** : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC. Retrouvez toute ma grille sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
         ]
       },
       {
