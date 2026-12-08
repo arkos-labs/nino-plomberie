@@ -27,6 +27,62 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "achat-immobilier-toulouse-verifier-plomberie",
+    title: "Achat immobilier à Toulouse : ce qu'il faut vérifier en plomberie avant de signer",
+    metaTitle: "Achat immobilier Toulouse : vérifier la plomberie",
+    excerpt:
+      "Avant de signer à Toulouse, quelques vérifications de plomberie et de chauffage évitent les mauvaises surprises : canalisations, chauffe-eau, chaudière, pression et humidité.",
+    publishedAt: "2026-12-08",
+    category: "Conseils",
+    readTime: 4,
+    service: { slug: "fuite-d-eau", label: "Fuite d'eau" },
+    content: `Acheter un appartement dans un immeuble du centre de Toulouse, une échoppe en brique ou une maison de la métropole, c'est souvent se concentrer sur la surface, le quartier et la luminosité. La plomberie et le chauffage passent au second plan, alors que ce sont des postes où les travaux surprises coûtent cher et arrivent vite après l'emménagement. Quelques vérifications simples pendant les visites permettent de repérer les signaux d'alerte et de négocier en connaissance de cause.
+
+## Ce que vous pouvez contrôler dès la première visite
+
+Pas besoin d'outils pour lire beaucoup d'informations sur une installation. Prenez dix minutes, pièce d'eau par pièce d'eau.
+
+- **Ouvrez tous les robinets**, eau chaude et eau froide, en même temps dans deux pièces différentes. Une baisse nette de débit peut signaler des canalisations entartrées ou en mauvais état.
+- **Tirez les chasses d'eau** et écoutez : un remplissage qui dure ou un filet d'eau permanent dans la cuvette indique un mécanisme usé.
+- **Regardez sous les éviers et les lavabos** : traces d'humidité, rouille sur les raccords, meuble gonflé ou joints noircis.
+- **Observez les murs et plafonds** autour des salles de bain et cuisines : auréoles, peinture qui cloque, odeur de moisi.
+- **Repérez les canalisations visibles** : dans les maisons anciennes, on trouve parfois un mélange de plomb, de fonte, de cuivre et de plastique, signe de réparations successives.
+
+Demandez aussi où se trouve le robinet d'arrêt général. Si personne ne sait le dire, notez-le pour la contre-visite.
+
+## Les équipements à examiner de près
+
+Le chauffe-eau et la chaudière sont les deux appareils dont le remplacement pèse le plus dans un budget d'achat.
+
+- **Chauffe-eau** : relevez l'âge indiqué sur la plaque signalétique, l'état du groupe de sécurité (traces de calcaire, goutte-à-goutte) et toute trace de rouille ou d'écoulement sous le ballon.
+- **Chaudière** : demandez le carnet d'entretien et la facture du dernier entretien annuel. Un appareil jamais entretenu est un point à faire valoir dans la discussion.
+- **Radiateurs** : vérifiez qu'ils chauffent de façon homogène, sans zones froides ni traces de fuite aux raccords.
+- **Installation de gaz** : une odeur suspecte ou des flexibles anciens doivent être signalés avant l'achat.
+
+Si le vendeur ne peut fournir ni facture ni historique, considérez l'appareil comme une inconnue et prévoyez son contrôle, voire son remplacement.
+
+## Les pièges propres aux logements toulousains
+
+À Toulouse, les situations varient beaucoup d'un bien à l'autre. Dans une échoppe ou une maison de ville en brique, les réseaux d'origine ont parfois été modifiés par morceaux au fil des décennies : tracé difficile à lire, canalisations encastrées, évacuations anciennes. En copropriété, il faut distinguer ce qui relève des parties communes, comme les colonnes d'eau et les évacuations collectives, de ce qui est à votre charge dans le lot. Consultez les procès-verbaux d'assemblée générale : ils mentionnent souvent des fuites passées, des travaux votés ou des sinistres de dégât des eaux.
+
+Pensez aussi aux saisons. Un logement visité en été ne dit rien de son comportement l'hiver : une pièce en bout de réseau ou un garage non chauffé peut exposer des canalisations au gel. Demandez au vendeur si des problèmes se sont déjà produits lors des périodes froides.
+
+## Quand faire intervenir un plombier avant l'achat
+
+Une visite ne remplace pas un contrôle. Faites appel à un professionnel dans ces cas :
+
+1. Vous avez repéré des traces d'humidité ou de fuite que le vendeur n'explique pas.
+2. Le chauffe-eau ou la chaudière est ancien, sans facture ni entretien documenté.
+3. Le bien est une maison ancienne dont les canalisations n'ont jamais été rénovées.
+4. Vous prévoyez des travaux de salle de bain ou de cuisine et voulez savoir si le réseau existant les supporte.
+
+Un avis technique avant la signature vaut mieux qu'une découverte après l'achat. Il vous donne des éléments concrets pour négocier ou pour prévoir les travaux à mener dès l'entrée dans les lieux.
+
+Après l'achat, un premier contrôle de l'installation permet aussi de repartir sur de bonnes bases : étanchéité, état des raccords, fonctionnement du chauffe-eau et de la chaudière.
+
+Nino Plomberie, installé à Muret (11 Rue François Arago, 31600), intervient à Toulouse et en Haute-Garonne avec plus de 20 ans d'expérience. Pour un diagnostic avant achat, une fuite ou des travaux à prévoir, le devis est gratuit et les interventions sont garanties 2 ans. En cas d'urgence, appelez le 06 50 57 96 20, 24h/24 et 7j/7.`,
+  },
+  {
     slug: "groupe-de-securite-chauffe-eau-goutte-toulouse",
     title: "Groupe de sécurité du chauffe-eau qui goutte à Toulouse : normal ou défaillant ?",
     metaTitle: "Groupe de sécurité qui goutte Toulouse : que faire",
