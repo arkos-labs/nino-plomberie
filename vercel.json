@@ -7106,11 +7106,5 @@
         }
       ]
     }
-  ],
-  "crons": [
-    {
-      "path": "/api/recap",
-      "schedule": "0 19 * * *"
-    }
   ]
 }

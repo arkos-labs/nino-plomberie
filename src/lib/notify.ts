@@ -12,10 +12,47 @@ export function formatLines(title: string, rows: Array<[string, string | undefin
   return `${title}\n\n${body}`
 }
 
+/** Identifiants des conversations autorisées (TELEGRAM_CHAT_ID, séparés par des virgules) */
+export const authorizedChats = () =>
+  (process.env["TELEGRAM_CHAT_ID"] ?? "")
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean)
+
+/** Appelle une méthode de l'API Telegram Bot. Renvoie null si le bot n'est pas configuré ou en cas d'échec réseau. */
+export async function tgCall(method: string, body: Record<string, unknown>): Promise<{ ok: boolean; status: number } | null> {
+  const token = process.env["TELEGRAM_BOT_TOKEN"]
+  if (!token) return null
+  const base = process.env["TELEGRAM_API_BASE"] ?? "https://api.telegram.org"
+  try {
+    const res = await fetch(`${base}/bot${token}/${method}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    })
+    return { ok: res.ok, status: res.status }
+  } catch (err) {
+    console.error(`[notify] Échec de l'appel Telegram ${method}`, err)
+    return null
+  }
+}
+
+/** Empreinte stable dérivée du token du bot : sert de secret pour le webhook Telegram (aucune variable à ajouter). */
+export async function webhookSecret(): Promise<string | null> {
+  const token = process.env["TELEGRAM_BOT_TOKEN"]
+  if (!token) return null
+  const data = new TextEncoder().encode(`nino-webhook:${token}`)
+  const hash = await crypto.subtle.digest("SHA-256", data)
+  return Array.from(new Uint8Array(hash))
+    .map((b) => b.toString(16).padStart(2, "0"))
+    .join("")
+}
+
 /** Envoie un message Telegram (HTML). Ne lève jamais d'erreur : une notification ne doit pas casser un formulaire. */
 export async function notifyTelegram(html: string): Promise<boolean> {
   const token = process.env["TELEGRAM_BOT_TOKEN"]
-  const chats = (process.env["TELEGRAM_CHAT_ID"] ?? "").split(",").map((s) => s.trim()).filter(Boolean)
+  const base = process.env["TELEGRAM_API_BASE"] ?? "https://api.telegram.org"
+  const chats = authorizedChats()
   if (!token || chats.length === 0) {
     console.log("[notify] Telegram non configuré — message :", html.replace(/<[^>]+>/g, ""))
     return false
@@ -23,7 +60,7 @@ export async function notifyTelegram(html: string): Promise<boolean> {
   try {
     const results = await Promise.all(
       chats.map((chat_id) =>
-        fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+        fetch(`${base}/bot${token}/sendMessage`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ chat_id, text: html, parse_mode: "HTML", disable_web_page_preview: true }),

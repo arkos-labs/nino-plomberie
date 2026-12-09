@@ -2,8 +2,6 @@
 // Variables d'environnement : KV_REST_API_URL + KV_REST_API_TOKEN (ou UPSTASH_REDIS_REST_URL + UPSTASH_REDIS_REST_TOKEN)
 // Aucune donnée personnelle : pas d'IP, pas de cookie, identifiant de visiteur aléatoire compté en HyperLogLog.
 
-import { formatLines } from "./notify"
-
 type Cmd = Array<string | number>
 
 const TTL_SECONDS = 60 * 60 * 24 * 40
@@ -126,51 +124,81 @@ export async function readDay(day: string): Promise<DayStats | null> {
   }
 }
 
+/** Lit plusieurs jours d'un coup : totaux additionnés, visiteurs uniques dédoublonnés entre les jours */
+export async function readRange(days: string[]): Promise<DayStats | null> {
+  const [perDay, union] = await Promise.all([
+    Promise.all(days.map(readDay)),
+    days.length > 1 ? pipeline([["PFCOUNT", ...days.map((d) => k(d, "uv"))]]) : Promise.resolve([]),
+  ])
+  if (perDay.some((d) => d === null)) return null
+  const sum = (key: "pages" | "secs" | "timed" | "src" | "dev" | "act") => {
+    const out: Record<string, number> = {}
+    for (const d of perDay) for (const [name, n] of Object.entries(d![key])) out[name] = (out[name] ?? 0) + n
+    return out
+  }
+  return {
+    uniques: days.length > 1 ? toNum(union[0]) : perDay[0]!.uniques,
+    visits: perDay.reduce((a, d) => a + d!.visits, 0),
+    views: perDay.reduce((a, d) => a + d!.views, 0),
+    pages: sum("pages"),
+    secs: sum("secs"),
+    timed: sum("timed"),
+    src: sum("src"),
+    dev: sum("dev"),
+    act: sum("act"),
+  }
+}
+
+export type Period = "today" | "yday" | "7d"
+
+export const PERIOD_LABEL: Record<Period, string> = { today: "Aujourd'hui", yday: "Hier", "7d": "7 derniers jours" }
+
+export const periodDays = (p: Period) => (p === "today" ? [parisDay()] : p === "yday" ? [parisDay(-1)] : Array.from({ length: 7 }, (_, i) => parisDay(-i)))
+
 const duration = (s: number) => (s < 60 ? `${Math.round(s)} s` : `${Math.floor(s / 60)} min ${String(Math.round(s % 60)).padStart(2, "0")}`)
+const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
 
-/** Construit le message Telegram du récapitulatif de la journée */
-export function buildRecap(day: string, today: DayStats, yesterday: DayStats | null) {
-  const totalSecs = Object.values(today.secs).reduce((a, b) => a + b, 0)
-  const totalTimed = Object.values(today.timed).reduce((a, b) => a + b, 0)
-  const avg = totalTimed > 0 ? duration(totalSecs / totalTimed) : "—"
+/** Tableau de bord Telegram (HTML) pour une période, avec l'heure de mise à jour pour voir que « Actualiser » a joué */
+export function buildDashboard(period: Period, s: DayStats) {
+  const totalSecs = Object.values(s.secs).reduce((a, b) => a + b, 0)
+  const totalTimed = Object.values(s.timed).reduce((a, b) => a + b, 0)
 
-  const top = Object.entries(today.pages)
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 8)
+  const pages = Object.entries(s.pages).sort((a, b) => b[1] - a[1])
+  const top = pages
+    .slice(0, 10)
     .map(([path, n], i) => {
-      const t = today.timed[path] ? ` · ${duration((today.secs[path] ?? 0) / today.timed[path]!)} en moyenne` : ""
-      return `${i + 1}. ${path} : ${n} vue${n > 1 ? "s" : ""}${t}`
+      const t = s.timed[path] ? ` · ⏱ ${duration((s.secs[path] ?? 0) / s.timed[path]!)}` : ""
+      return `${i + 1}. ${esc(path)} : <b>${n}</b> vue${n > 1 ? "s" : ""}${t}`
     })
     .join("\n")
 
-  const sources = Object.entries(today.src)
+  const sources = Object.entries(s.src)
     .sort((a, b) => b[1] - a[1])
     .slice(0, 5)
-    .map(([s, n]) => `${s} (${n})`)
+    .map(([name, n]) => `${esc(name)} (${n})`)
     .join(", ")
 
-  const devTotal = (today.dev["mobile"] ?? 0) + (today.dev["desktop"] ?? 0)
-  const device = devTotal > 0 ? `📱 ${Math.round(((today.dev["mobile"] ?? 0) / devTotal) * 100)} % téléphone · 💻 ${Math.round(((today.dev["desktop"] ?? 0) / devTotal) * 100)} % ordinateur` : undefined
+  const devTotal = (s.dev["mobile"] ?? 0) + (s.dev["desktop"] ?? 0)
+  const device = devTotal > 0 ? `📱 ${Math.round(((s.dev["mobile"] ?? 0) / devTotal) * 100)} % · 💻 ${Math.round(((s.dev["desktop"] ?? 0) / devTotal) * 100)} %` : ""
 
   const actions = [
-    today.act["phone_click"] ? `📞 ${today.act["phone_click"]} clic(s) sur le numéro` : "",
-    today.act["urgence_call"] ? `🚨 ${today.act["urgence_call"]} appel(s) urgence` : "",
-    today.act["rdv_confirmed"] ? `📅 ${today.act["rdv_confirmed"]} rendez-vous` : "",
-  ]
-    .filter(Boolean)
-    .join("\n")
+    s.act["phone_click"] ? `📞 ${s.act["phone_click"]} clic(s) sur le numéro` : "",
+    s.act["urgence_call"] ? `🚨 ${s.act["urgence_call"]} appel(s) urgence` : "",
+    s.act["rdv_confirmed"] ? `📅 ${s.act["rdv_confirmed"]} rendez-vous` : "",
+  ].filter(Boolean)
 
-  const label = new Date(`${day}T12:00:00`).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })
-  return (
-    formatLines(`📊 <b>RÉCAP DU ${label.toUpperCase()}</b>`, [
-      ["Visiteurs uniques", yesterday ? `${today.uniques} (hier : ${yesterday.uniques})` : String(today.uniques)],
-      ["Visites", String(today.visits)],
-      ["Pages vues", String(today.views)],
-      ["Temps moyen par page", avg],
-      ["Appareils", device],
-      ["Provenance", sources],
-    ]) +
-    (top ? `\n\n<b>Pages les plus vues</b>\n${top.replace(/&/g, "&amp;").replace(/</g, "&lt;")}` : "") +
-    (actions ? `\n\n<b>Actions</b>\n${actions}` : "")
-  )
+  const now = new Date().toLocaleTimeString("fr-FR", { timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit", second: "2-digit" })
+  const lines = [
+    `📊 <b>TABLEAU DE BORD — ${PERIOD_LABEL[period].toUpperCase()}</b>`,
+    "",
+    `👥 Visiteurs : <b>${s.uniques}</b>`,
+    `🔁 Visites : <b>${s.visits}</b>   📄 Pages vues : <b>${s.views}</b>`,
+    `⏱ Temps moyen par page : <b>${totalTimed > 0 ? duration(totalSecs / totalTimed) : "—"}</b>`,
+  ]
+  if (device) lines.push(`Appareils : ${device}`)
+  if (sources) lines.push(`Provenance : ${sources}`)
+  lines.push("", top ? `<b>Pages visitées</b>\n${top}` : "Aucune visite enregistrée pour le moment.")
+  if (actions.length) lines.push("", `<b>Actions</b>\n${actions.join("\n")}`)
+  lines.push("", `🕒 Mis à jour à ${now}`)
+  return lines.join("\n")
 }

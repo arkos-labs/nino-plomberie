@@ -26,7 +26,8 @@ import { Route as ApiContactRouteImport } from './routes/api/contact'
 import { Route as ApiContactUrgenceRouteImport } from './routes/api/contact-urgence'
 import { Route as ApiDiagnosticRouteImport } from './routes/api/diagnostic'
 import { Route as ApiHitRouteImport } from './routes/api/hit'
-import { Route as ApiRecapRouteImport } from './routes/api/recap'
+import { Route as ApiTelegramRouteImport } from './routes/api/telegram'
+import { Route as ApiTelegramSetupRouteImport } from './routes/api/telegram-setup'
 import { Route as ApiTrackRouteImport } from './routes/api/track'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
@@ -126,9 +127,14 @@ const ApiHitRoute = ApiHitRouteImport.update({
   path: '/api/hit',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiRecapRoute = ApiRecapRouteImport.update({
-  id: '/api/recap',
-  path: '/api/recap',
+const ApiTelegramRoute = ApiTelegramRouteImport.update({
+  id: '/api/telegram',
+  path: '/api/telegram',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiTelegramSetupRoute = ApiTelegramSetupRouteImport.update({
+  id: '/api/telegram-setup',
+  path: '/api/telegram-setup',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiTrackRoute = ApiTrackRouteImport.update({
@@ -210,7 +216,8 @@ export interface FileRoutesByFullPath {
   '/api/contact-urgence': typeof ApiContactUrgenceRoute
   '/api/diagnostic': typeof ApiDiagnosticRoute
   '/api/hit': typeof ApiHitRoute
-  '/api/recap': typeof ApiRecapRoute
+  '/api/telegram': typeof ApiTelegramRoute
+  '/api/telegram-setup': typeof ApiTelegramSetupRoute
   '/api/track': typeof ApiTrackRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/intervention/$ville': typeof InterventionVilleRoute
@@ -241,7 +248,8 @@ export interface FileRoutesByTo {
   '/api/contact-urgence': typeof ApiContactUrgenceRoute
   '/api/diagnostic': typeof ApiDiagnosticRoute
   '/api/hit': typeof ApiHitRoute
-  '/api/recap': typeof ApiRecapRoute
+  '/api/telegram': typeof ApiTelegramRoute
+  '/api/telegram-setup': typeof ApiTelegramSetupRoute
   '/api/track': typeof ApiTrackRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/intervention/$ville': typeof InterventionVilleRoute
@@ -274,7 +282,8 @@ export interface FileRoutesById {
   '/api/contact-urgence': typeof ApiContactUrgenceRoute
   '/api/diagnostic': typeof ApiDiagnosticRoute
   '/api/hit': typeof ApiHitRoute
-  '/api/recap': typeof ApiRecapRoute
+  '/api/telegram': typeof ApiTelegramRoute
+  '/api/telegram-setup': typeof ApiTelegramSetupRoute
   '/api/track': typeof ApiTrackRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/intervention/$ville': typeof InterventionVilleRoute
@@ -308,7 +317,8 @@ export interface FileRouteTypes {
     | '/api/contact-urgence'
     | '/api/diagnostic'
     | '/api/hit'
-    | '/api/recap'
+    | '/api/telegram'
+    | '/api/telegram-setup'
     | '/api/track'
     | '/blog/$slug'
     | '/intervention/$ville'
@@ -339,7 +349,8 @@ export interface FileRouteTypes {
     | '/api/contact-urgence'
     | '/api/diagnostic'
     | '/api/hit'
-    | '/api/recap'
+    | '/api/telegram'
+    | '/api/telegram-setup'
     | '/api/track'
     | '/blog/$slug'
     | '/intervention/$ville'
@@ -371,7 +382,8 @@ export interface FileRouteTypes {
     | '/api/contact-urgence'
     | '/api/diagnostic'
     | '/api/hit'
-    | '/api/recap'
+    | '/api/telegram'
+    | '/api/telegram-setup'
     | '/api/track'
     | '/blog/$slug'
     | '/intervention/$ville'
@@ -404,7 +416,8 @@ export interface RootRouteChildren {
   ApiContactUrgenceRoute: typeof ApiContactUrgenceRoute
   ApiDiagnosticRoute: typeof ApiDiagnosticRoute
   ApiHitRoute: typeof ApiHitRoute
-  ApiRecapRoute: typeof ApiRecapRoute
+  ApiTelegramRoute: typeof ApiTelegramRoute
+  ApiTelegramSetupRoute: typeof ApiTelegramSetupRoute
   ApiTrackRoute: typeof ApiTrackRoute
   BlogSlugRoute: typeof BlogSlugRoute
   InterventionVilleRoute: typeof InterventionVilleRoute
@@ -537,11 +550,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiHitRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/recap': {
-      id: '/api/recap'
-      path: '/api/recap'
-      fullPath: '/api/recap'
-      preLoaderRoute: typeof ApiRecapRouteImport
+    '/api/telegram': {
+      id: '/api/telegram'
+      path: '/api/telegram'
+      fullPath: '/api/telegram'
+      preLoaderRoute: typeof ApiTelegramRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/telegram-setup': {
+      id: '/api/telegram-setup'
+      path: '/api/telegram-setup'
+      fullPath: '/api/telegram-setup'
+      preLoaderRoute: typeof ApiTelegramSetupRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/track': {
@@ -665,7 +685,8 @@ const rootRouteChildren: RootRouteChildren = {
   ApiContactUrgenceRoute: ApiContactUrgenceRoute,
   ApiDiagnosticRoute: ApiDiagnosticRoute,
   ApiHitRoute: ApiHitRoute,
-  ApiRecapRoute: ApiRecapRoute,
+  ApiTelegramRoute: ApiTelegramRoute,
+  ApiTelegramSetupRoute: ApiTelegramSetupRoute,
   ApiTrackRoute: ApiTrackRoute,
   BlogSlugRoute: BlogSlugRoute,
   InterventionVilleRoute: InterventionVilleRoute,
