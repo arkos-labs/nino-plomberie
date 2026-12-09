@@ -2,6 +2,7 @@
 import { createFileRoute } from "@tanstack/react-router"
 import { z } from "zod"
 import { notifyTelegram, formatLines } from "../../lib/notify"
+import { recordAction } from "../../lib/stats"
 import { SITE_URL } from "../../lib/site"
 
 const TrackSchema = z.object({
@@ -93,6 +94,8 @@ export const Route = createFileRoute("/api/track")({
 
         const ua = request.headers.get("user-agent") ?? ""
         if (/bot|crawl|spider|headless|lighthouse/i.test(ua)) return new Response(null, { status: 204 })
+
+        await recordAction(d.event) // compteur des actions pour le récap quotidien
 
         const common: Array<[string, string | undefined]> = [
           ["Page", d.page ? `${SITE_URL}${d.page}` : undefined],

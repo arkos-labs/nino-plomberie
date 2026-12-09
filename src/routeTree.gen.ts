@@ -25,6 +25,8 @@ import { Route as TarifsRouteImport } from './routes/tarifs'
 import { Route as ApiContactRouteImport } from './routes/api/contact'
 import { Route as ApiContactUrgenceRouteImport } from './routes/api/contact-urgence'
 import { Route as ApiDiagnosticRouteImport } from './routes/api/diagnostic'
+import { Route as ApiHitRouteImport } from './routes/api/hit'
+import { Route as ApiRecapRouteImport } from './routes/api/recap'
 import { Route as ApiTrackRouteImport } from './routes/api/track'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
@@ -119,6 +121,16 @@ const ApiDiagnosticRoute = ApiDiagnosticRouteImport.update({
   path: '/api/diagnostic',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiHitRoute = ApiHitRouteImport.update({
+  id: '/api/hit',
+  path: '/api/hit',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiRecapRoute = ApiRecapRouteImport.update({
+  id: '/api/recap',
+  path: '/api/recap',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiTrackRoute = ApiTrackRouteImport.update({
   id: '/api/track',
   path: '/api/track',
@@ -197,6 +209,8 @@ export interface FileRoutesByFullPath {
   '/api/contact': typeof ApiContactRoute
   '/api/contact-urgence': typeof ApiContactUrgenceRoute
   '/api/diagnostic': typeof ApiDiagnosticRoute
+  '/api/hit': typeof ApiHitRoute
+  '/api/recap': typeof ApiRecapRoute
   '/api/track': typeof ApiTrackRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/intervention/$ville': typeof InterventionVilleRoute
@@ -226,6 +240,8 @@ export interface FileRoutesByTo {
   '/api/contact': typeof ApiContactRoute
   '/api/contact-urgence': typeof ApiContactUrgenceRoute
   '/api/diagnostic': typeof ApiDiagnosticRoute
+  '/api/hit': typeof ApiHitRoute
+  '/api/recap': typeof ApiRecapRoute
   '/api/track': typeof ApiTrackRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/intervention/$ville': typeof InterventionVilleRoute
@@ -257,6 +273,8 @@ export interface FileRoutesById {
   '/api/contact': typeof ApiContactRoute
   '/api/contact-urgence': typeof ApiContactUrgenceRoute
   '/api/diagnostic': typeof ApiDiagnosticRoute
+  '/api/hit': typeof ApiHitRoute
+  '/api/recap': typeof ApiRecapRoute
   '/api/track': typeof ApiTrackRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/intervention/$ville': typeof InterventionVilleRoute
@@ -289,6 +307,8 @@ export interface FileRouteTypes {
     | '/api/contact'
     | '/api/contact-urgence'
     | '/api/diagnostic'
+    | '/api/hit'
+    | '/api/recap'
     | '/api/track'
     | '/blog/$slug'
     | '/intervention/$ville'
@@ -318,6 +338,8 @@ export interface FileRouteTypes {
     | '/api/contact'
     | '/api/contact-urgence'
     | '/api/diagnostic'
+    | '/api/hit'
+    | '/api/recap'
     | '/api/track'
     | '/blog/$slug'
     | '/intervention/$ville'
@@ -348,6 +370,8 @@ export interface FileRouteTypes {
     | '/api/contact'
     | '/api/contact-urgence'
     | '/api/diagnostic'
+    | '/api/hit'
+    | '/api/recap'
     | '/api/track'
     | '/blog/$slug'
     | '/intervention/$ville'
@@ -379,6 +403,8 @@ export interface RootRouteChildren {
   ApiContactRoute: typeof ApiContactRoute
   ApiContactUrgenceRoute: typeof ApiContactUrgenceRoute
   ApiDiagnosticRoute: typeof ApiDiagnosticRoute
+  ApiHitRoute: typeof ApiHitRoute
+  ApiRecapRoute: typeof ApiRecapRoute
   ApiTrackRoute: typeof ApiTrackRoute
   BlogSlugRoute: typeof BlogSlugRoute
   InterventionVilleRoute: typeof InterventionVilleRoute
@@ -504,6 +530,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiDiagnosticRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/hit': {
+      id: '/api/hit'
+      path: '/api/hit'
+      fullPath: '/api/hit'
+      preLoaderRoute: typeof ApiHitRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/recap': {
+      id: '/api/recap'
+      path: '/api/recap'
+      fullPath: '/api/recap'
+      preLoaderRoute: typeof ApiRecapRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/track': {
       id: '/api/track'
       path: '/api/track'
@@ -624,6 +664,8 @@ const rootRouteChildren: RootRouteChildren = {
   ApiContactRoute: ApiContactRoute,
   ApiContactUrgenceRoute: ApiContactUrgenceRoute,
   ApiDiagnosticRoute: ApiDiagnosticRoute,
+  ApiHitRoute: ApiHitRoute,
+  ApiRecapRoute: ApiRecapRoute,
   ApiTrackRoute: ApiTrackRoute,
   BlogSlugRoute: BlogSlugRoute,
   InterventionVilleRoute: InterventionVilleRoute,

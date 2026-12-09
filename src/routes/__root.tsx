@@ -5,6 +5,7 @@ import { SpeedInsights } from "@vercel/speed-insights/react"
 import { Header } from "../components/Header"
 import { Footer } from "../components/Footer"
 import { ClickTracker } from "../components/ClickTracker"
+import { PageTracker } from "../components/PageTracker"
 
 import appCss from "../styles.css?url"
 import { SITE_URL, BUSINESS, BUSINESS_ID, ldScript } from "../lib/site"
@@ -152,6 +153,7 @@ function RootDocument() {
         </main>
         <Footer />
         <ClickTracker />
+        <PageTracker />
         <Analytics />
         <SpeedInsights />
         <Scripts />
