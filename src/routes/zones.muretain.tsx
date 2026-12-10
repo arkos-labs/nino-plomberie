@@ -67,7 +67,7 @@ function MuretainPage() {
       <PageHero
         kicker="Haute-Garonne (31) · Muretain"
         title={<>Plombier dans le Muretain : <em>les communes où j'interviens</em></>}
-        lead="Quand une canalisation lâche à Eaunes, à Seysses ou au Fauga, faire venir un dépanneur depuis le nord de Toulouse fait perdre une heure sur la rocade. Voici comment j'interviens comme plombier dans le Muretain depuis mon atelier du 11 rue François Arago à Muret. Avec plus de 20 ans de métier et 4,3/5 sur 95 avis Google, je me déplace 24h/24 et 7j/7 avec un devis gratuit signé avant travaux et 2 ans de garantie."
+        lead="Quand une canalisation lâche à Eaunes, à Seysses ou au Fauga, faire venir un dépanneur depuis le nord de Toulouse fait perdre une heure sur la rocade. Voici comment j'interviens comme plombier dans le Muretain depuis mon atelier du 11 rue François Arago à Muret. Avec plus de 20 ans de métier et 4,3/5 sur 97 avis Google, je me déplace 24h/24 et 7j/7 avec un devis gratuit signé avant travaux et 2 ans de garantie."
         actions={
           <>
             <a href={`tel:${BUSINESS.phoneIntl}`} className="btn-cta">

@@ -1,219 +1,108 @@
-# Templates Email & SMS — Campagne Avis Clients
+# Plan avis clients — conforme aux règles Google
 
-## 📧 EMAIL — Post-intervention (24h après)
+> Remplace l'ancien gabarit (supprimé le 2026-12-10) qui proposait **10 € de réduction contre un avis 4-5★** et
+> demandait de « ne pas laisser d'avis négatif sans nous contacter ». Ces deux pratiques sont interdites par la
+> politique d'avis de Google (avis incités, filtrage des avis) et exposent la fiche à la suppression d'avis, voire à
+> une suspension.
 
-### Subject: "Merci d'avoir fait confiance à Nino Plomberie! ⭐"
+## Objectif
 
----
+Passer de **97 avis (4,3)** vers le volume et la note des concurrents toulousains (238, 162 et 625 avis, 4,9 à 5,0),
+**uniquement avec de vrais avis de vrais clients**. C'est un objectif à mesurer, pas un résultat garanti :
+aucune promesse de nombre d'avis ni de note.
 
-```
-Bonjour [NOM_CLIENT],
+## Règles du jeu (non négociables)
 
-C'est avec plaisir que Nino Plomberie a travaillé chez vous.
-Nous espérons que vous êtes satisfait de notre intervention.
+1. On demande un avis à **TOUS** les clients après une intervention terminée, pas seulement aux satisfaits.
+2. Aucune contrepartie : ni réduction, ni cadeau, ni tirage au sort, ni « avis contre service ».
+3. On n'écrit jamais l'avis à la place du client, on ne lui dicte pas de note.
+4. On n'oriente pas les clients mécontents ailleurs pour qu'ils ne publient pas sur Google. S'il y a un problème, on
+   propose de le résoudre ET on laisse le lien d'avis disponible pour tous.
+5. Un seul avis par personne ; pas d'avis de la famille, des salariés ou de partenaires.
+6. Pas de poste dédié « avis » sur un ordinateur du cabinet : Google détecte les avis déposés depuis une même connexion.
 
-🙏 Votre avis nous aide à nous améliorer et aide les autres clients à nous trouver.
+## Lien d'avis
 
-⭐ LAISSER UN AVIS SUR GOOGLE
-https://maps.google.com/?cid=9239381501337303445
+Lien court « Écrire un avis » à récupérer **dans le tableau de bord Google** (fiche > « Demander des avis » >
+« Partager le formulaire d'avis »). À défaut, la page de la fiche : <https://maps.google.com/?cid=9239381501337303445>.
+Ne pas utiliser de raccourcisseur qui masque le domaine.
 
-L'avis prend 2 minutes et fait une vraie différence.
+## Le conseil clé : demander de citer le service et la ville
 
-Merci!
-Nino Plomberie
-☎ 06 50 57 96 20
-https://www.ninoplomberie.fr/
+Un avis qui mentionne « débouchage à Toulouse » ou « entretien de chaudière à Muret » aide les futurs clients à
+reconnaître leur situation. On le **suggère**, on ne l'impose pas, on n'écrit pas la phrase à leur place.
 
----
-
-📌 Si vous avez un problème:
-Ne pas laisser d'avis négatif sans nous contacter.
-Appelez-nous: 06 50 57 96 20
-Email: contact.ninoplomberie@gmail.com
-
-Nous résolvons les problèmes rapidement. ✅
-```
-
----
-
-## 💬 SMS — 48h après intervention
-
-### Template court (160 caractères)
+## SMS (≈ 300 caractères, à envoyer à la fin de l'intervention ou le lendemain)
 
 ```
-Nino Plomberie 🔧 Nous vous remercions!
-⭐ Partagez votre expérience:
-[LIEN_COURT]
-
-Merci! 🙏
+Bonjour [Prénom], c'est Nino (Nino Plomberie). Merci de m'avoir fait confiance. Si vous avez 2 minutes, votre avis sur Google aide d'autres habitants à choisir : [LIEN]. Dites simplement ce que j'ai fait et où (ex. « débouchage à Toulouse », « entretien de chaudière à Muret »). Merci !
 ```
 
-**Lien court recommandé:** 
-- Utiliser Bit.ly ou Google Shorten
-- URL courte: https://bit.ly/nino-avis (exemple)
+## E-mail (objet + corps)
 
-### Template moyen (160-200 caractères)
+**Objet :** Votre avis sur mon intervention à [commune]
 
 ```
-Nino Plomberie — Merci pour votre confiance! ⭐
-Votre avis client nous aide vraiment.
-Laisser un avis: [LIEN]
-☎06 50 57 96 20
+Bonjour [Prénom],
+
+Merci de m'avoir confié [le débouchage / l'entretien de votre chaudière / le remplacement de votre chauffe-eau] à [commune].
+
+Si vous avez deux minutes, votre avis sur Google aide les personnes qui cherchent un plombier à voir comment je travaille :
+[LIEN]
+
+Quelques mots sur ce qui a été fait et dans quelle ville suffisent (par exemple « débouchage à Toulouse » ou « entretien de chaudière à Muret »). Le plus utile est que votre avis reflète honnêtement votre expérience.
+
+Si quelque chose ne vous a pas convenu, répondez directement à ce message ou appelez-moi au 06 50 57 96 20 : je tiens à le régler. Vous pouvez aussi le dire dans votre avis.
+
+Nino — Nino Plomberie, 11 rue François Arago, 31600 Muret
 ```
 
----
-
-## 🎯 QR Code pour camionnette
-
-**Créer QR code vers:** https://maps.google.com/?cid=9239381501337303445
-
-**Imprimer et coller sur camionnette:**
-- À côté du numéro de téléphone
-- Format: 10cm × 10cm
-- "Scannez pour laisser un avis!"
-
----
-
-## 📋 Process post-intervention
-
-### Jour 0 (Jour intervention)
-- [ ] Imprimer facture avec QR code
-- [ ] Donner facture + flyer au client
-- [ ] Remercier verbalement
-
-### Jour 1 (24h après)
-- [ ] Envoyer EMAIL (template ci-dessus)
-- [ ] Ajouter lien Google Business
-
-### Jour 2-3 (48-72h après)
-- [ ] Envoyer SMS
-- [ ] Ajouter lien court
-
-### Jour 7 (rappel)
-- [ ] Email rappel (optionnel)
-
----
-
-## 🎁 BONUS: Offre pour avis
-
-*(Optionnel - augmente taux de réponse)*
-
-### Email variant avec offre:
+## Texte pour QR code (facture, carte de visite, véhicule)
 
 ```
-Bonjour [NOM_CLIENT],
-
-Nino Plomberie vous remercie pour votre intervention.
-
-⭐ LAISSER UN AVIS + RECEVOIR 10€ DE RÉDUCTION
-Conditions:
-1. Laisser un avis 4⭐ ou 5⭐ sur Google
-2. Nous envoyer screenshot à contact.ninoplomberie@gmail.com
-3. Réduction appliquée à votre prochaine intervention
-
-Lien Google:
-https://maps.google.com/?cid=9239381501337303445
-
-Merci!
+Votre avis compte. Scannez, puis dites en quelques mots ce que j'ai fait et où
+(ex. « débouchage à Toulouse »).
 ```
 
----
+QR vers le lien d'avis du tableau de bord Google. Tester le scan avant impression ; un QR par support n'est pas
+nécessaire (un seul lien).
 
-## 📊 Objectif
+## Réponses modèles (publiques, sans inventer de faits)
 
-**Taux de conversion cible:** 15-20% des clients laissent un avis
+À adapter à chaque avis : citer le service ou la ville **seulement** si le client les a mentionnés.
 
-**Intervention:** 8-10 par mois
-**Avis attendus:** 1-2 par mois
-**Sur 6 mois:** +6-12 avis (78 → 84-90)
-
-**Avec bonus offre:** 25-30% conversion
-**Avis attendus:** 2-3 par mois
-**Sur 6 mois:** +12-18 avis (78 → 90-96)
-
----
-
-## 🔧 Implémentation technique
-
-### Option 1: Manual (Simple)
-- Imprimer templates
-- Envoyer emails manuellement
-- Tracker dans spreadsheet
-
-### Option 2: Automation (Medium)
-- Email template dans Gmail
-- SMS via Twilio (€0.05 par SMS)
-- Google Form pour tracker
-- Lien short via Bit.ly
-
-### Option 3: Full Automation (Advanced)
-- Email via Mailchimp (gratuit <500 contacts)
-- SMS via SendInBlue
-- Zapier pour auto-trigger
-- Google Sheets sync
-
-**Recommandation:** Option 1 (manual) d'abord, puis upgrade à Option 2.
-
----
-
-## 📧 Mailchimp Setup (Gratuit)
-
+**Avis positif**
 ```
-1. S'inscrire: mailchimp.com
-2. Créer liste: "Clients Nino"
-3. Créer campagne email
-4. Utiliser template ci-dessus
-5. Envoyer 24h post-intervention
+Merci [Prénom] pour votre confiance et pour votre message. Content que [le débouchage / l'entretien / le dépannage] à [commune] se soit bien passé. Si un souci revient, vous avez mon numéro. Nino
 ```
 
-**Coût:** Gratuit jusqu'à 500 contacts
-
----
-
-## 💬 Twilio SMS Setup (€0.05/SMS)
-
+**Avis positif court, sans texte**
 ```
-1. S'inscrire: twilio.com
-2. Acheter numéro Français
-3. Créer API credentials
-4. Envoyer SMS 48h post-intervention
+Merci [Prénom] pour votre note et votre confiance. À bientôt si besoin. Nino
 ```
 
-**Coût:** ~€0.05 par SMS = €0.10 par client (2 SMS)
-
----
-
-## 📍 Google Maps Link
-
-**Direct URL:**
+**Avis négatif ou critique**
 ```
-https://maps.google.com/?cid=9239381501337303445
+Bonjour [Prénom], merci d'avoir pris le temps de l'écrire, et désolé que cette intervention ne vous ait pas satisfait. Je souhaite comprendre ce qui s'est passé et trouver une solution. Pouvez-vous m'appeler au 06 50 57 96 20 ou m'écrire à contact.ninoplomberie@gmail.com avec la date de l'intervention ? Nino
 ```
 
-**Avis page (alternative):**
-```
-https://www.google.com/maps/place/Nino+Plomberie/@43.4589326,1.3418356,15z/data=!4m6!3m5!1s0x12aec88e2...
-```
+À éviter dans les réponses : accuser le client, donner des détails personnels (adresse, tarif exact, nature
+précise de la panne), contester sans avoir vérifié le dossier, promettre un geste commercial pour faire retirer
+l'avis, ou affirmer une garantie ou un délai non vérifié.
 
----
+**Avis suspect (faux avis, concurrent, hors-sujet)** : ne pas répondre à chaud. Le signaler depuis le tableau de bord
+(« Signaler comme inapproprié ») et attendre la décision de Google.
 
-## 🎯 Expected Results (6 mois)
+## Process opérationnel (5 min par intervention)
 
-| Métrique | Mois 1 | Mois 3 | Mois 6 |
-|----------|--------|--------|--------|
-| Avis total | 80 | 90 | 100+ |
-| Avis/mois | 1-2 | 2-3 | 3-4 |
-| Rating | 4.4 | 4.5 | 4.5+ |
-| Impact trafic | +5% | +10% | +15% |
+1. À la fin de l'intervention : remercier, remettre facture + carte avec le QR code.
+2. Le jour même ou le lendemain : envoyer le SMS (ou l'e-mail si pas de mobile).
+3. Une relance unique, 7 jours plus tard, seulement si aucun avis n'a été vu et sans insister.
+4. Tenir un tableau simple (date, ville, service, demande envoyée oui/non, avis publié oui/non) pour mesurer le taux
+   de conversion réel. Les chiffres cibles sont à définir après 4 semaines de mesure, pas avant.
+5. Répondre à **tous** les avis (positifs comme négatifs) sous 48 h ouvrées.
 
----
+## Suivi (à lire dans le tableau de bord Google)
 
-**Actions prioritaires:**
-1. [ ] Imprimer templates email/SMS
-2. [ ] Créer Mailchimp account
-3. [ ] Tester premier email
-4. [ ] Imprimer QR codes pour camionnette
-5. [ ] Former Nino au process
-
-**Temps setup:** 1-2 heures
-**Temps maintenance:** 5 min par intervention
+Nombre d'avis, note moyenne, nombre d'avis publiés par mois, taux de réponse. À comparer à 2, 6 et 12 semaines
+(cf. plan de mesure dans `marketing/rapport-seo-local-2026-12-10.md`).
