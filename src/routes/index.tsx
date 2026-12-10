@@ -188,7 +188,7 @@ function HomePage() {
                 margin: 0,
               }}
             >
-              Installé au 11 rue François Arago à Muret depuis plus de <strong style={{ color: "#fff" }}>20 ans</strong>, noté <strong style={{ color: "#fff" }}>4,3/5 sur 95 avis</strong> Google, j'annonce le prix dans un devis gratuit avant de commencer. Si la panne revient dans les <strong style={{ color: "#fff" }}>2 ans de garantie</strong>, je reviens sans vous refacturer.
+              Installé au 11 rue François Arago à Muret depuis plus de <strong style={{ color: "#fff" }}>20 ans</strong>, noté <strong style={{ color: "#fff" }}>4,3/5 sur 97 avis</strong> Google, j'annonce le prix dans un devis gratuit avant de commencer. Si la panne revient dans les <strong style={{ color: "#fff" }}>2 ans de garantie</strong>, je reviens sans vous refacturer.
             </p>
           </div>
 
@@ -210,7 +210,7 @@ function HomePage() {
             target="_blank"
             rel="noopener noreferrer"
             className="g-badge animate-fade-up animate-fade-up-d3"
-            aria-label="Note Google : 4,3 sur 5, 95 avis. Voir les avis"
+            aria-label="Note Google : 4,3 sur 5, 97 avis. Voir les avis"
           >
             <span className="g-word" aria-hidden="true">
               <span style={{ color: "#4285F4" }}>G</span>
@@ -229,7 +229,7 @@ function HomePage() {
                   <span className="g-stars-fill" style={{ width: `${(4.3 / 5) * 100}%` }}>★★★★★</span>
                 </span>
               </span>
-              <span className="g-note">95 avis clients · <span className="g-link">Voir les avis <ArrowUpRight size={13} /></span></span>
+              <span className="g-note">97 avis clients · <span className="g-link">Voir les avis <ArrowUpRight size={13} /></span></span>
             </span>
           </a>
           <style>{`
@@ -275,7 +275,7 @@ function HomePage() {
             <div className="kf-line" aria-hidden="true" />
             {[
               { val: "24/7",  label: "Disponible",    sub: "Ouvert 24h/24",          c: "#F97316" },
-              { val: "95",    label: "Avis Google",   sub: "Note 4,3/5",             c: "#F6B17A" },
+              { val: "97",    label: "Avis Google",   sub: "Note 4,3/5",             c: "#F6B17A" },
               { val: "20 ans", label: "À Muret (31)", sub: "11 rue François Arago",  c: "#B9CCE3" },
               { val: "2 ans", label: "Garantie",      sub: "Pièces & main-d'œuvre",  c: "#7FAEE6" },
             ].map(({ val, label, sub, c }, i) => {
@@ -458,7 +458,7 @@ function HomePage() {
                   <Star key={i} size={16} fill="#f59e0b" color="#f59e0b" />
                 ))}
               </div>
-              <strong>4,3/5</strong> · 95 avis Google ·{" "}
+              <strong>4,3/5</strong> · 97 avis Google ·{" "}
               <Link to="/avis-clients" style={{ color: "var(--brand-600)", fontWeight: 700 }}>
                 Lire les avis clients Nino Plomberie
               </Link>

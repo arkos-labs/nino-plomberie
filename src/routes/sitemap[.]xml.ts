@@ -5,12 +5,14 @@ import { services } from "../data/services"
 import { blogArticles } from "../data/blog-articles"
 import { SITE_URL } from "../lib/site"
 
-// Dates de dernière modification réelles (à mettre à jour quand le contenu change), pas la date du build
+// Dates de dernière modification réelles (à mettre à jour quand le contenu change), pas la date du build.
+// ATTENTION : public/sitemap.xml (statique) est servi avant cette route. Après toute modification ici, le régénérer :
+//   npm run build && node .output/server/index.mjs & curl localhost:3000/sitemap.xml > public/sitemap.xml
 const LASTMOD = {
-  home: "2026-11-03",
-  pages: "2026-11-03",
-  services: "2026-11-03",
-  communes: "2026-11-03",
+  home: "2026-12-10",
+  pages: "2026-12-10",
+  services: "2026-12-10",
+  communes: "2026-12-10",
   blog: "2026-11-03",
 }
 

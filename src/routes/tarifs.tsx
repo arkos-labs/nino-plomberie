@@ -86,7 +86,7 @@ function TarifsPage() {
       <PageHero
         kicker="Transparence tarifaire · Muret & Toulouse"
         title={<>Tarifs plombier à Muret et Toulouse : <em>ce que vous payez</em></>}
-        lead="Quand une fuite démarre ou qu'un WC déborde, la première crainte n'est pas la panne : c'est la facture. Voici comment je calcule chaque tarif plombier à Muret et à Toulouse, avec mes ordres de prix indicatifs. Installé à Muret depuis plus de 20 ans (noté 4,3/5 sur 95 avis Google), je fais signer un devis gratuit avant le premier coup de clé et je garantis mes réparations 2 ans."
+        lead="Quand une fuite démarre ou qu'un WC déborde, la première crainte n'est pas la panne : c'est la facture. Voici comment je calcule chaque tarif plombier à Muret et à Toulouse, avec mes ordres de prix indicatifs. Installé à Muret depuis plus de 20 ans (noté 4,3/5 sur 97 avis Google), je fais signer un devis gratuit avant le premier coup de clé et je garantis mes réparations 2 ans."
         actions={<>
           <a href="tel:0650579620" className="btn-cta">
             <Phone size={18} />

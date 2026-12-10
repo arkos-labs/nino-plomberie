@@ -6,7 +6,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
     "title": "Plombier Saubens - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Saubens : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Saubens : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une canalisation qui cède sous l'évier, un chauffe-eau à l'arrêt au réveil ou des toilettes bouchées en plein week-end ? Si vous habitez à Saubens (31600), je me déplace chez vous sans passer par une plateforme nationale. Installé juste à côté, au 11 rue François Arago à Muret, j'exerce mon métier d'artisan plombier depuis plus de 20 ans. Joignable 24h/24 et 7j/7 au 06 50 57 96 20 et noté 4,3/5 sur 95 avis Google, je remets un devis gratuit avant travaux et j'applique une garantie de 2 ans pièces et main-d'œuvre.",
+    "intro": "Une canalisation qui cède sous l'évier, un chauffe-eau à l'arrêt au réveil ou des toilettes bouchées en plein week-end ? Si vous habitez à Saubens (31600), je me déplace chez vous sans passer par une plateforme nationale. Installé juste à côté, au 11 rue François Arago à Muret, j'exerce mon métier d'artisan plombier depuis plus de 20 ans. Joignable 24h/24 et 7j/7 au 06 50 57 96 20 et noté 4,3/5 sur 97 avis Google, je remets un devis gratuit avant travaux et j'applique une garantie de 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Saubens en combien de temps ?",
@@ -69,7 +69,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
     "title": "Plombier Villate - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Villate : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Villate : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Un robinet d'arrêt qui casse en voulant couper l'eau, un ballon d'eau chaude qui disjoncte ou une douche bouchée ? Dans une commune résidentielle comme Villate (31860), mieux vaut appeler un artisan voisin qu'une plateforme anonyme. Installé au 11 rue François Arago à Muret depuis plus de 20 ans et noté 4,3/5 sur 95 avis Google, je vous réponds en direct au 06 50 57 96 20, 24h/24 et 7j/7, avec un devis gratuit signé avant travaux et une garantie de 2 ans.",
+    "intro": "Un robinet d'arrêt qui casse en voulant couper l'eau, un ballon d'eau chaude qui disjoncte ou une douche bouchée ? Dans une commune résidentielle comme Villate (31860), mieux vaut appeler un artisan voisin qu'une plateforme anonyme. Installé au 11 rue François Arago à Muret depuis plus de 20 ans et noté 4,3/5 sur 97 avis Google, je vous réponds en direct au 06 50 57 96 20, 24h/24 et 7j/7, avec un devis gratuit signé avant travaux et une garantie de 2 ans.",
     "sections": [
       {
         "h2": "Un plombier à Villate en combien de temps ?",
@@ -132,7 +132,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
     "title": "Plombier Pins-Justaret - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Pins-Justaret : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Pins-Justaret : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Votre chaudière gaz se met en sécurité un matin d'hiver, votre chauffe-eau ne produit plus d'eau chaude ou une fuite apparaît sous le lavabo à Pins-Justaret (31860) ? Installé à Muret au 11 rue François Arago depuis plus de 20 ans, j'interviens 24h/24 et 7j/7 dans toute votre commune. Artisan indépendant noté 4,3/5 sur 95 avis Google, je vous réponds en direct au 06 50 57 96 20 sans standard téléphonique. Je remets systématiquement un devis gratuit avant travaux et j'assure une garantie de 2 ans pièces et main-d'œuvre.",
+    "intro": "Votre chaudière gaz se met en sécurité un matin d'hiver, votre chauffe-eau ne produit plus d'eau chaude ou une fuite apparaît sous le lavabo à Pins-Justaret (31860) ? Installé à Muret au 11 rue François Arago depuis plus de 20 ans, j'interviens 24h/24 et 7j/7 dans toute votre commune. Artisan indépendant noté 4,3/5 sur 97 avis Google, je vous réponds en direct au 06 50 57 96 20 sans standard téléphonique. Je remets systématiquement un devis gratuit avant travaux et j'assure une garantie de 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Pins-Justaret en combien de temps ?",
@@ -195,7 +195,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
     "title": "Plombier Roquettes - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Roquettes : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Roquettes : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une fuite d'eau qui se déclare à 23 h sous votre cuisine, des toilettes qui refoulent un dimanche midi ou un cumulus en panne sèche à Roquettes (31120) ? Les urgences de plomberie n'attendent pas le lundi matin. Installé tout près au 11 rue François Arago à Muret depuis plus de 20 ans, je décroche personnellement au 06 50 57 96 20, 24h/24 et 7j/7. Noté 4,3/5 sur 95 avis Google, je me déplace avec un devis gratuit validé avant travaux et une garantie 2 ans pièces et main-d'œuvre.",
+    "intro": "Une fuite d'eau qui se déclare à 23 h sous votre cuisine, des toilettes qui refoulent un dimanche midi ou un cumulus en panne sèche à Roquettes (31120) ? Les urgences de plomberie n'attendent pas le lundi matin. Installé tout près au 11 rue François Arago à Muret depuis plus de 20 ans, je décroche personnellement au 06 50 57 96 20, 24h/24 et 7j/7. Noté 4,3/5 sur 97 avis Google, je me déplace avec un devis gratuit validé avant travaux et une garantie 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Roquettes en combien de temps ?",
@@ -258,7 +258,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
     "title": "Plombier Saint-Hilaire - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Saint-Hilaire : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Saint-Hilaire : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une fuite d'eau dans votre maison à Saint-Hilaire (31410), un chauffe-eau à l'arrêt ou une canalisation bouchée qui déborde ? Installé juste à côté, au 11 rue François Arago à Muret depuis plus de 20 ans, je me déplace 24h/24 et 7j/7 dans votre commune. Dans un village voisin de Muret, la réputation compte : je suis noté 4,3/5 sur 95 avis Google, je décroche moi-même au 06 50 57 96 20, j'établis un devis gratuit avant travaux et j'applique une garantie de 2 ans pièces et main-d'œuvre.",
+    "intro": "Une fuite d'eau dans votre maison à Saint-Hilaire (31410), un chauffe-eau à l'arrêt ou une canalisation bouchée qui déborde ? Installé juste à côté, au 11 rue François Arago à Muret depuis plus de 20 ans, je me déplace 24h/24 et 7j/7 dans votre commune. Dans un village voisin de Muret, la réputation compte : je suis noté 4,3/5 sur 97 avis Google, je décroche moi-même au 06 50 57 96 20, j'établis un devis gratuit avant travaux et j'applique une garantie de 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Saint-Hilaire en combien de temps ?",
@@ -302,7 +302,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
           },
           {
             "q": "Où puis-je vérifier vos avis clients avant de vous appeler à Saint-Hilaire ?",
-            "a": "Ma fiche Google affiche une note de 4,3/5 sur 95 avis vérifiés de clients du Muretain et de la région toulousaine, également consultables sur la page avis du site."
+            "a": "Ma fiche Google affiche une note de 4,3/5 sur 97 avis vérifiés de clients du Muretain et de la région toulousaine, également consultables sur la page avis du site."
           }
         ]
       },
@@ -321,7 +321,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
     "title": "Plombier Labarthe-sur-Lèze - Dépannage 24h/24 | Nino",
     "description": "Plombier à Labarthe-sur-Lèze : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Labarthe-sur-Lèze : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une fuite sur une canalisation en cuivre, un WC bouché ou un ballon d'eau chaude qui lâche à Labarthe-sur-Lèze (31860) ? Installé dans la commune voisine de Muret au 11 rue François Arago depuis plus de 20 ans, j'interviens 24h/24 et 7j/7 chez vous sans intermédiaire. Noté 4,3/5 sur 95 avis Google, je vous réponds personnellement au 06 50 57 96 20, je remets un devis gratuit écrit avant toute réparation et je garantis mes travaux pendant 2 ans pièces et main-d'œuvre.",
+    "intro": "Une fuite sur une canalisation en cuivre, un WC bouché ou un ballon d'eau chaude qui lâche à Labarthe-sur-Lèze (31860) ? Installé dans la commune voisine de Muret au 11 rue François Arago depuis plus de 20 ans, j'interviens 24h/24 et 7j/7 chez vous sans intermédiaire. Noté 4,3/5 sur 97 avis Google, je vous réponds personnellement au 06 50 57 96 20, je remets un devis gratuit écrit avant toute réparation et je garantis mes travaux pendant 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Labarthe-sur-Lèze en combien de temps ?",
@@ -384,7 +384,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
     "title": "Plombier Labastidette - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Labastidette : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Labastidette : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une fuite sur votre arrivée d'eau, un chauffe-eau qui refuse de chauffer ou un évier complètement bouché à Labastidette (31600) ? Installé dans la commune limitrophe de Muret, au 11 rue François Arago, j'exerce mon métier d'artisan plombier depuis plus de 20 ans. Noté 4,3/5 sur 95 avis Google, je vous réponds personnellement au 06 50 57 96 20, 24h/24 et 7j/7. Pas de plateforme téléphonique : je viens diagnostiquer la panne sur place, je vous remets un devis gratuit avant travaux et j'applique une garantie de 2 ans pièces et main-d'œuvre.",
+    "intro": "Une fuite sur votre arrivée d'eau, un chauffe-eau qui refuse de chauffer ou un évier complètement bouché à Labastidette (31600) ? Installé dans la commune limitrophe de Muret, au 11 rue François Arago, j'exerce mon métier d'artisan plombier depuis plus de 20 ans. Noté 4,3/5 sur 97 avis Google, je vous réponds personnellement au 06 50 57 96 20, 24h/24 et 7j/7. Pas de plateforme téléphonique : je viens diagnostiquer la panne sur place, je vous remets un devis gratuit avant travaux et j'applique une garantie de 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Labastidette en combien de temps ?",
@@ -447,7 +447,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
     "title": "Plombier Lamasquère - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Lamasquère : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Lamasquère : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une fuite d'eau sous un évier, une chaudière en panne ou un chauffe-eau qui ne donne plus d'eau chaude à Lamasquère (31600) ? Installé tout près au 11 rue François Arago à Muret depuis plus de 20 ans, j'interviens 24h/24 et 7j/7 dans votre commune. Noté 4,3/5 sur 95 avis Google, je privilégie toujours un diagnostic précis avant de remplacer la moindre pièce. Appelez-moi directement au 06 50 57 96 20 : le devis est gratuit avant travaux et mes réparations bénéficient d'une garantie de 2 ans pièces et main-d'œuvre.",
+    "intro": "Une fuite d'eau sous un évier, une chaudière en panne ou un chauffe-eau qui ne donne plus d'eau chaude à Lamasquère (31600) ? Installé tout près au 11 rue François Arago à Muret depuis plus de 20 ans, j'interviens 24h/24 et 7j/7 dans votre commune. Noté 4,3/5 sur 97 avis Google, je privilégie toujours un diagnostic précis avant de remplacer la moindre pièce. Appelez-moi directement au 06 50 57 96 20 : le devis est gratuit avant travaux et mes réparations bénéficient d'une garantie de 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Lamasquère en combien de temps ?",
@@ -510,7 +510,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
     "title": "Plombier Le Fauga - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Le Fauga : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Le Fauga : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une canalisation qui fuit un dimanche après-midi, un chauffe-eau à l'arrêt ou des toilettes bouchées au Fauga (Le Fauga, 31410) ? Vous n'avez pas à attendre le lundi matin les pieds dans l'eau. Installé dans la commune voisine de Muret au 11 rue François Arago depuis plus de 20 ans, j'interviens 24h/24 et 7j/7. Noté 4,3/5 sur 95 avis Google, je décroche personnellement au 06 50 57 96 20, j'établis un devis gratuit avant travaux et j'assure une garantie de 2 ans pièces et main-d'œuvre sur chaque réparation.",
+    "intro": "Une canalisation qui fuit un dimanche après-midi, un chauffe-eau à l'arrêt ou des toilettes bouchées au Fauga (Le Fauga, 31410) ? Vous n'avez pas à attendre le lundi matin les pieds dans l'eau. Installé dans la commune voisine de Muret au 11 rue François Arago depuis plus de 20 ans, j'interviens 24h/24 et 7j/7. Noté 4,3/5 sur 97 avis Google, je décroche personnellement au 06 50 57 96 20, j'établis un devis gratuit avant travaux et j'assure une garantie de 2 ans pièces et main-d'œuvre sur chaque réparation.",
     "sections": [
       {
         "h2": "Un plombier à Le Fauga en combien de temps ?",
@@ -573,7 +573,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
     "title": "Plombier Lavernose-Lacasse - Dépannage 24h/24 | Nino",
     "description": "Plombier à Lavernose-Lacasse : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Lavernose-Lacasse : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Vous habitez à Lavernose-Lacasse (31410) et vous cherchez un artisan plombier réactif pour une fuite d'eau, un WC bouché ou un chauffe-eau en panne ? Mon entreprise est installée tout près, au 11 rue François Arago à Muret, depuis plus de 20 ans. Noté 4,3/5 sur 95 avis Google, je me déplace 24h/24 et 7j/7 à Lavernose-Lacasse sans passer par un centre d'appels. Appelez-moi au 06 50 57 96 20 : le devis est gratuit avant travaux et toutes mes réparations sont garanties 2 ans pièces et main-d'œuvre.",
+    "intro": "Vous habitez à Lavernose-Lacasse (31410) et vous cherchez un artisan plombier réactif pour une fuite d'eau, un WC bouché ou un chauffe-eau en panne ? Mon entreprise est installée tout près, au 11 rue François Arago à Muret, depuis plus de 20 ans. Noté 4,3/5 sur 97 avis Google, je me déplace 24h/24 et 7j/7 à Lavernose-Lacasse sans passer par un centre d'appels. Appelez-moi au 06 50 57 96 20 : le devis est gratuit avant travaux et toutes mes réparations sont garanties 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Lavernose-Lacasse en combien de temps ?",
@@ -636,7 +636,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
     "title": "Plombier Saint-Clar-de-Rivière - Dépannage 24h/24 | Nino",
     "description": "Plombier à Saint-Clar-de-Rivière : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Saint-Clar-de-Rivière : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une fuite d'eau dans votre maison à Saint-Clar-de-Rivière (31600), un ballon d'eau chaude qui ne chauffe plus ou une canalisation bouchée ? Dans une commune rurale et résidentielle de l'ouest muretain, trouver un plombier qui se déplace vite fait toute la différence. Installé au 11 rue François Arago à Muret depuis plus de 20 ans et noté 4,3/5 sur 95 avis Google, je vous réponds en direct au 06 50 57 96 20, 24h/24 et 7j/7, avec un devis gratuit avant travaux et une garantie de 2 ans pièces et main-d'œuvre.",
+    "intro": "Une fuite d'eau dans votre maison à Saint-Clar-de-Rivière (31600), un ballon d'eau chaude qui ne chauffe plus ou une canalisation bouchée ? Dans une commune rurale et résidentielle de l'ouest muretain, trouver un plombier qui se déplace vite fait toute la différence. Installé au 11 rue François Arago à Muret depuis plus de 20 ans et noté 4,3/5 sur 97 avis Google, je vous réponds en direct au 06 50 57 96 20, 24h/24 et 7j/7, avec un devis gratuit avant travaux et une garantie de 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Saint-Clar-de-Rivière en combien de temps ?",
@@ -699,7 +699,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
     "title": "Plombier Lherm 31600 - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Lherm : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Lherm : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une fuite d'eau qui inonde la buanderie, un WC bouché ou un chauffe-eau en panne sèche à Lherm (31600) ? Installé dans la commune voisine de Muret au 11 rue François Arago depuis plus de 20 ans, j'interviens 24h/24 et 7j/7 à Lherm, du simple dépannage d'urgence au projet de rénovation. Noté 4,3/5 sur 95 avis Google, je vous réponds personnellement au 06 50 57 96 20, j'établis un devis gratuit signé avant travaux et j'applique une garantie de 2 ans pièces et main-d'œuvre.",
+    "intro": "Une fuite d'eau qui inonde la buanderie, un WC bouché ou un chauffe-eau en panne sèche à Lherm (31600) ? Installé dans la commune voisine de Muret au 11 rue François Arago depuis plus de 20 ans, j'interviens 24h/24 et 7j/7 à Lherm, du simple dépannage d'urgence au projet de rénovation. Noté 4,3/5 sur 97 avis Google, je vous réponds personnellement au 06 50 57 96 20, j'établis un devis gratuit signé avant travaux et j'applique une garantie de 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Lherm en combien de temps ?",
@@ -762,7 +762,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
     "title": "Plombier Beaumont-sur-Lèze - Dépannage 24h/24 | Nino",
     "description": "Plombier à Beaumont-sur-Lèze : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Beaumont-sur-Lèze : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une fuite d'eau un samedi soir, un ballon d'eau chaude à l'arrêt ou des toilettes bouchées à Beaumont-sur-Lèze (31870) ? Dans la vallée de la Lèze, il est parfois difficile de trouver un artisan qui décroche en dehors des heures de bureau. Installé tout près au 11 rue François Arago à Muret depuis plus de 20 ans et noté 4,3/5 sur 95 avis Google, je vous réponds personnellement au 06 50 57 96 20, 24h/24 et 7j/7, avec un devis gratuit signé avant travaux et une garantie de 2 ans pièces et main-d'œuvre.",
+    "intro": "Une fuite d'eau un samedi soir, un ballon d'eau chaude à l'arrêt ou des toilettes bouchées à Beaumont-sur-Lèze (31870) ? Dans la vallée de la Lèze, il est parfois difficile de trouver un artisan qui décroche en dehors des heures de bureau. Installé tout près au 11 rue François Arago à Muret depuis plus de 20 ans et noté 4,3/5 sur 97 avis Google, je vous réponds personnellement au 06 50 57 96 20, 24h/24 et 7j/7, avec un devis gratuit signé avant travaux et une garantie de 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Beaumont-sur-Lèze en combien de temps ?",
@@ -825,7 +825,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
     "title": "Plombier Bérat 31370 - Dépannage 24h/24, artisan | Nino",
     "description": "Plombier à Bérat : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Bérat : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Une fuite d'eau dans votre maison à Bérat (31370), un chauffe-eau électrique qui ne chauffe plus ou une canalisation bouchée ? Quand on habite entre le Muretain et le Savès, trouver un plombier réactif sans passer par une plateforme nationale est essentiel. Installé au 11 rue François Arago à Muret depuis plus de 20 ans et noté 4,3/5 sur 95 avis Google, j'interviens 24h/24 et 7j/7 à Bérat. Appelez-moi au 06 50 57 96 20 : devis gratuit validé avant travaux et garantie 2 ans pièces et main-d'œuvre.",
+    "intro": "Une fuite d'eau dans votre maison à Bérat (31370), un chauffe-eau électrique qui ne chauffe plus ou une canalisation bouchée ? Quand on habite entre le Muretain et le Savès, trouver un plombier réactif sans passer par une plateforme nationale est essentiel. Installé au 11 rue François Arago à Muret depuis plus de 20 ans et noté 4,3/5 sur 97 avis Google, j'interviens 24h/24 et 7j/7 à Bérat. Appelez-moi au 06 50 57 96 20 : devis gratuit validé avant travaux et garantie 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Bérat en combien de temps ?",
@@ -888,7 +888,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
     "title": "Plombier Bois-de-la-Pierre - Dépannage 24h/24 | Nino",
     "description": "Plombier à Bois-de-la-Pierre : dépannage 24h/24 7j/7, fuite, débouchage, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
     "h1": "Plombier à Bois-de-la-Pierre : dépannage 24h/24 par un artisan de Muret",
-    "intro": "Vous habitez à Bois-de-la-Pierre (31390) et vous faites face à une fuite d'eau, un ballon d'eau chaude en panne ou une canalisation bouchée ? Dans un village calme à la lisière du Volvestre et du Muretain, on veut pouvoir compter sur un artisan sérieux dont les avis sont vérifiables. Installé au 11 rue François Arago à Muret depuis plus de 20 ans et noté 4,3/5 sur 95 avis Google, je me déplace 24h/24 et 7j/7 chez vous. Appelez le 06 50 57 96 20 : devis gratuit avant travaux et garantie 2 ans pièces et main-d'œuvre.",
+    "intro": "Vous habitez à Bois-de-la-Pierre (31390) et vous faites face à une fuite d'eau, un ballon d'eau chaude en panne ou une canalisation bouchée ? Dans un village calme à la lisière du Volvestre et du Muretain, on veut pouvoir compter sur un artisan sérieux dont les avis sont vérifiables. Installé au 11 rue François Arago à Muret depuis plus de 20 ans et noté 4,3/5 sur 97 avis Google, je me déplace 24h/24 et 7j/7 chez vous. Appelez le 06 50 57 96 20 : devis gratuit avant travaux et garantie 2 ans pièces et main-d'œuvre.",
     "sections": [
       {
         "h2": "Un plombier à Bois-de-la-Pierre en combien de temps ?",
@@ -928,7 +928,7 @@ export const zoneBatch1: Record<string, ZoneContent> = {
           },
           {
             "q": "Comment vérifier le sérieux de votre entreprise avant de vous appeler à Bois-de-la-Pierre ?",
-            "a": "Mon entreprise Nino Plomberie est installée à Muret depuis plus de 20 ans et affiche une note publique de 4,3/5 sur 95 avis Google. De plus, aucun travail ne commence sans un devis gratuit signé."
+            "a": "Mon entreprise Nino Plomberie est installée à Muret depuis plus de 20 ans et affiche une note publique de 4,3/5 sur 97 avis Google. De plus, aucun travail ne commence sans un devis gratuit signé."
           },
           {
             "q": "Intervenez-vous sur les évacuations bouchées en maison avec assainissement individuel à Bois-de-la-Pierre ?",

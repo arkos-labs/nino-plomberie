@@ -123,7 +123,7 @@ function ServicesIndex() {
       <PageHero
         kicker="Plombier Muret · Toulouse · Haute-Garonne"
         title={<>Services de plomberie et de chauffage à Muret et Toulouse</>}
-        lead="Une fuite sous l'évier, un chauffe-eau à l'arrêt ou une salle de bain à rénover : voici quel service choisir et comment je travaille. Artisan installé à Muret depuis plus de 20 ans (4,3/5 sur 95 avis Google), j'interviens sur tous vos besoins de services plomberie à Toulouse et dans le 31, avec devis gratuit signé avant travaux et garantie 2 ans."
+        lead="Une fuite sous l'évier, un chauffe-eau à l'arrêt ou une salle de bain à rénover : voici quel service choisir et comment je travaille. Artisan installé à Muret depuis plus de 20 ans (4,3/5 sur 97 avis Google), j'interviens sur tous vos besoins de services plomberie à Toulouse et dans le 31, avec devis gratuit signé avant travaux et garantie 2 ans."
         actions={<>
           <a href="tel:0650579620" className="btn-cta">
             <Phone size={18} />
