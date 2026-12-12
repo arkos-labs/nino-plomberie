@@ -5,6 +5,7 @@
 // du pied de page rouvre le bandeau (événement "nino:cookies").
 import { useEffect, useState } from 'react'
 import { Link } from '@tanstack/react-router'
+import { track } from '../lib/track'
 
 // ID public du projet Clarity (visible dans le code de toute page qui le charge)
 const CLARITY_ID =
@@ -98,6 +99,17 @@ export function CookieBanner() {
 
   const decide = (choice: Choice) => {
     saveChoice(choice)
+    // Compté dans le tableau de bord Telegram (sauf pour Nino : ?notrack)
+    let me = false
+    try {
+      me = localStorage.getItem('nino-notrack') === '1'
+    } catch {
+      /* stockage indisponible */
+    }
+    if (!me)
+      track({
+        event: choice === 'granted' ? 'cookies_accept' : 'cookies_refuse',
+      })
     if (choice === 'granted') loadClarity()
     else revokeClarity()
     setOpen(false)

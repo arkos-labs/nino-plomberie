@@ -6,7 +6,7 @@ import { recordAction } from "../../lib/stats"
 import { SITE_URL } from "../../lib/site"
 
 const TrackSchema = z.object({
-  event: z.enum(["phone_click", "urgence_call", "rdv_confirmed"]),
+  event: z.enum(["phone_click", "urgence_call", "rdv_confirmed", "cookies_accept", "cookies_refuse"]),
   label: z.string().max(100).optional(),
   page: z.string().max(200).optional(),
   referrer: z.string().max(100).optional(),
@@ -96,6 +96,8 @@ export const Route = createFileRoute("/api/track")({
         if (/bot|crawl|spider|headless|lighthouse/i.test(ua)) return new Response(null, { status: 204 })
 
         await recordAction(d.event) // compteur des actions pour le récap quotidien
+        // Choix de cookies : seulement comptés pour le tableau de bord, pas de message à chaque clic
+        if (d.event === "cookies_accept" || d.event === "cookies_refuse") return new Response(null, { status: 204 })
 
         const common: Array<[string, string | undefined]> = [
           ["Page", d.page ? `${SITE_URL}${d.page}` : undefined],
