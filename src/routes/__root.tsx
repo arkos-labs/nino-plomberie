@@ -6,6 +6,7 @@ import { Header } from "../components/Header"
 import { Footer } from "../components/Footer"
 import { ClickTracker } from "../components/ClickTracker"
 import { PageTracker } from "../components/PageTracker"
+import { CookieBanner } from "../components/CookieBanner"
 
 import appCss from "../styles.css?url"
 import { SITE_URL, BUSINESS, BUSINESS_ID, ldScript } from "../lib/site"
@@ -33,9 +34,6 @@ export const Route = createRootRoute({
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
     ],
     scripts: [
-      {
-        children: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NZPHTQHS');`,
-      },
       ldScript({
         "@context": "https://schema.org",
         "@type": "WebSite",
@@ -139,14 +137,6 @@ function RootDocument() {
         <HeadContent />
       </head>
       <body>
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-NZPHTQHS"
-            height="0"
-            width="0"
-            style={{ display: "none", visibility: "hidden" }}
-          />
-        </noscript>
         <Header />
         <main>
           <Outlet />
@@ -154,6 +144,7 @@ function RootDocument() {
         <Footer />
         <ClickTracker />
         <PageTracker />
+        <CookieBanner />
         <Analytics />
         <SpeedInsights />
         <Scripts />

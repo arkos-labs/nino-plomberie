@@ -1,5 +1,6 @@
 // src/components/Footer.tsx — Équilibré & Professionnel
 import { Link } from "@tanstack/react-router"
+import { openCookieSettings } from "./CookieBanner"
 
 export function Footer() {
   return (
@@ -211,6 +212,15 @@ export function Footer() {
                 {link.label}
               </Link>
             ))}
+            <button
+              type="button"
+              onClick={openCookieSettings}
+              style={{ background: "none", border: 0, padding: 0, font: "inherit", color: "rgba(255,255,255,0.4)", cursor: "pointer", transition: "color 0.15s" }}
+              onMouseEnter={(e) => (e.currentTarget.style.color = "rgba(255,255,255,0.85)")}
+              onMouseLeave={(e) => (e.currentTarget.style.color = "rgba(255,255,255,0.4)")}
+            >
+              Gérer les cookies
+            </button>
           </div>
         </div>
 
