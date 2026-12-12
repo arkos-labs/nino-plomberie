@@ -1,6 +1,6 @@
 // src/lib/track.ts — suivi des actions importantes côté navigateur (envoi vers /api/track + dataLayer GTM/GA4)
 
-export type TrackEvent = "phone_click" | "urgence_call" | "rdv_confirmed"
+export type TrackEvent = "phone_click" | "urgence_call" | "rdv_confirmed" | "cookies_accept" | "cookies_refuse"
 
 type TrackPayload = {
   event: TrackEvent

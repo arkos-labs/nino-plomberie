@@ -187,6 +187,10 @@ export function buildDashboard(period: Period, s: DayStats) {
     s.act["rdv_confirmed"] ? `📅 ${s.act["rdv_confirmed"]} rendez-vous` : "",
   ].filter(Boolean)
 
+  const acc = s.act["cookies_accept"] ?? 0
+  const ref = s.act["cookies_refuse"] ?? 0
+  const cookies = acc + ref > 0 ? `✅ <b>${acc}</b> accepté${acc > 1 ? "s" : ""} · ❌ <b>${ref}</b> refusé${ref > 1 ? "s" : ""} (${Math.round((acc / (acc + ref)) * 100)} % d'acceptation)` : ""
+
   const now = new Date().toLocaleTimeString("fr-FR", { timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit", second: "2-digit" })
   const lines = [
     `📊 <b>TABLEAU DE BORD — ${PERIOD_LABEL[period].toUpperCase()}</b>`,
@@ -199,6 +203,7 @@ export function buildDashboard(period: Period, s: DayStats) {
   if (sources) lines.push(`Provenance : ${sources}`)
   lines.push("", top ? `<b>Pages visitées</b>\n${top}` : "Aucune visite enregistrée pour le moment.")
   if (actions.length) lines.push("", `<b>Actions</b>\n${actions.join("\n")}`)
+  if (cookies) lines.push("", `<b>🍪 Bandeau cookies</b>\n${cookies}`)
   lines.push("", `🕒 Mis à jour à ${now}`)
   return lines.join("\n")
 }
