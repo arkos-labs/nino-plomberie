@@ -84,7 +84,7 @@ function PolitiqueConfidentialitePage() {
             titre: "8. Cookies",
             contenu: [
               "Cookies techniques nécessaires au fonctionnement du site (session, sécurité) : déposés sans consentement, car indispensables.",
-              "Mesure d'audience Microsoft Clarity (Microsoft Corporation) : analyse de la navigation (pages vues, clics, défilement, enregistrements de sessions avec masquage des champs saisis) afin d'améliorer le site. Ces cookies ne sont déposés qu'après votre accord via le bandeau, pour une durée maximale de 13 mois. Votre choix est conservé 6 mois.",
+              "Mesure d'audience Google Analytics (Google Ireland Ltd) et Microsoft Clarity (Microsoft Corporation) : analyse de la navigation (pages vues, clics, défilement, enregistrements de sessions avec masquage des champs saisis) afin d'améliorer le site. Ces cookies ne sont déposés qu'après votre accord via le bandeau, pour une durée maximale de 13 mois. Votre choix est conservé 6 mois.",
               "Aucun cookie publicitaire n'est utilisé.",
               "Vous pouvez modifier votre choix à tout moment grâce au lien « Gérer les cookies » en bas de chaque page.",
             ],

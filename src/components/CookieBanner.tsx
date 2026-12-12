@@ -1,6 +1,6 @@
-// src/components/CookieBanner.tsx — bandeau de consentement (CNIL) pour Microsoft Clarity.
-// Clarity (cartes de chaleur, enregistrements de sessions) dépose des cookies : il n'est chargé
-// qu'après un clic sur « Accepter ». Refuser doit être aussi simple qu'accepter (règle CNIL).
+// src/components/CookieBanner.tsx — bandeau de consentement (CNIL) pour la mesure d'audience :
+// Microsoft Clarity (cartes de chaleur, enregistrements de sessions) et Google Analytics 4.
+// Les deux déposent des cookies : ils ne sont chargés qu'après un clic sur « Tout accepter ». Refuser doit être aussi simple qu'accepter (règle CNIL).
 // Le choix est gardé 6 mois sur l'appareil, puis redemandé. Le lien « Gérer les cookies »
 // du pied de page rouvre le bandeau (événement "nino:cookies").
 import { useEffect, useState } from 'react'
@@ -10,6 +10,9 @@ import { track } from '../lib/track'
 // ID public du projet Clarity (visible dans le code de toute page qui le charge)
 const CLARITY_ID =
   (import.meta.env.VITE_CLARITY_ID as string | undefined) || 'zruyusffy6'
+// Balise Google (conteneur GTM-PN72PD5D) qui porte Google Analytics 4 (G-HHPJPXZ4R1)
+const GOOGLE_TAG_ID =
+  (import.meta.env.VITE_GOOGLE_TAG_ID as string | undefined) || 'GTM-PN72PD5D'
 const STORAGE_KEY = 'nino-consent'
 const MAX_AGE_MS = 1000 * 60 * 60 * 24 * 182 // ~6 mois (durée max recommandée par la CNIL)
 
@@ -18,6 +21,8 @@ type Choice = 'granted' | 'denied'
 declare global {
   interface Window {
     clarity?: ((...args: unknown[]) => void) & { q?: unknown[] }
+    dataLayer?: unknown[]
+    gtag?: (...args: unknown[]) => void
   }
 }
 
@@ -25,7 +30,7 @@ function readChoice(): Choice | null {
   try {
     const raw = localStorage.getItem(STORAGE_KEY)
     if (!raw) return null
-    const { choice, at } = JSON.parse(raw) as { choice: Choice; at: number }
+    const { choice, at } = JSON.parse(raw) as { choice?: string; at: number }
     if (Date.now() - at > MAX_AGE_MS) return null
     return choice === 'granted' || choice === 'denied' ? choice : null
   } catch {
@@ -81,13 +86,66 @@ function revokeClarity() {
   window.clarity?.('consent', false)
 }
 
+// Mode consentement Google : mesure d'audience oui, publicité et données personnelles non
+const GOOGLE_GRANTED = {
+  analytics_storage: 'granted',
+  ad_storage: 'denied',
+  ad_user_data: 'denied',
+  ad_personalization: 'denied',
+}
+
+function loadGoogleTag() {
+  if (!GOOGLE_TAG_ID || typeof window === 'undefined') return
+  window.dataLayer = window.dataLayer || []
+  if (!window.gtag) {
+    // gtag doit pousser l'objet « arguments » tel quel (exigence de la balise Google)
+    window.gtag = function () {
+      window.dataLayer!.push(arguments)
+    }
+  }
+  if (document.querySelector('script[data-google-tag]')) {
+    window.gtag('consent', 'update', GOOGLE_GRANTED)
+    return
+  }
+  window.gtag('consent', 'default', GOOGLE_GRANTED)
+  window.gtag('js', new Date())
+  const s = document.createElement('script')
+  s.async = true
+  s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GOOGLE_TAG_ID
+  s.dataset.googleTag = '1'
+  document.head.appendChild(s)
+}
+
+function revokeGoogleTag() {
+  window.gtag?.('consent', 'update', { analytics_storage: 'denied' })
+  // Efface les cookies Google Analytics déjà déposés (_ga, _ga_XXXX)
+  const host = window.location.hostname.replace(/^www\./, '')
+  for (const c of document.cookie.split('; ')) {
+    const name = c.split('=')[0]
+    if (!name || !name.startsWith('_ga')) continue
+    for (const domain of ['', '; domain=' + host, '; domain=.' + host])
+      document.cookie =
+        name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + domain
+  }
+}
+
+function loadAnalytics() {
+  loadClarity()
+  loadGoogleTag()
+}
+
+function revokeAnalytics() {
+  revokeClarity()
+  revokeGoogleTag()
+}
+
 export function CookieBanner() {
   const [open, setOpen] = useState(false)
 
   useEffect(() => {
     if (!CLARITY_ID) return // rien à demander tant que Clarity n'est pas configuré
     const choice = readChoice()
-    if (choice === 'granted') loadClarity()
+    if (choice === 'granted') loadAnalytics()
     else if (choice === null) setOpen(true)
 
     const reopen = () => setOpen(true)
@@ -110,8 +168,8 @@ export function CookieBanner() {
       track({
         event: choice === 'granted' ? 'cookies_accept' : 'cookies_refuse',
       })
-    if (choice === 'granted') loadClarity()
-    else revokeClarity()
+    if (choice === 'granted') loadAnalytics()
+    else revokeAnalytics()
     setOpen(false)
   }
 
@@ -187,8 +245,8 @@ export function CookieBanner() {
           </Card>
           <Card titre="Mesure d'audience">
             Pages les plus visitées, clics, défilement, parcours sur le site
-            (Microsoft Clarity). Ils servent à améliorer le site et ne sont
-            déposés qu'avec votre accord.
+            (Google Analytics, Microsoft Clarity). Ils servent à améliorer le
+            site et ne sont déposés qu'avec votre accord.
           </Card>
         </div>
 
