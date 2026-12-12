@@ -1,6 +1,7 @@
 // src/components/Footer.tsx — Équilibré & Professionnel
 import { Link } from "@tanstack/react-router"
 import { openCookieSettings } from "./CookieBanner"
+import { Logo } from "./Logo"
 
 export function Footer() {
   return (
@@ -23,16 +24,10 @@ export function Footer() {
           {/* Colonne 1 : Marque & Contact */}
           <div className="footer-col-brand">
             <Link to="/" style={{ display: "inline-block", textDecoration: "none", marginBottom: "14px" }}>
-              <img
-                src="/logo.png"
-                alt="Nino Plomberie — Artisan plombier à Muret et Toulouse"
-                style={{
-                  height: "48px",
-                  width: "auto",
-                  objectFit: "contain",
-                  display: "block",
-                  filter: "brightness(0) invert(1)",
-                }}
+              <Logo
+                dark
+                title="Nino Plomberie — Artisan plombier à Muret et Toulouse"
+                className="footer-logo"
               />
             </Link>
 
@@ -227,6 +222,7 @@ export function Footer() {
       </div>
 
       <style>{`
+        .footer-logo { display: block; height: 54px; width: auto; max-width: 100%; }
         @media (max-width: 960px) {
           .footer-container { padding: 32px 20px 0 !important; }
           .footer-grid {

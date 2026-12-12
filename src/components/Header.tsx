@@ -3,6 +3,7 @@ import { Link, useRouterState } from "@tanstack/react-router"
 import { Phone, Menu, X, ArrowUpRight } from "lucide-react"
 import { useState, useEffect } from "react"
 import { BUSINESS } from "../lib/site"
+import { Logo } from "./Logo"
 
 const navLinks = [
   { to: "/", label: "Accueil" },
@@ -34,7 +35,7 @@ export function Header() {
         <div className="hdr-inner">
           {/* ── Logo ── */}
           <Link to="/" className="hdr-logo">
-            <img src="/logo.png" alt="Nino Plomberie" />
+            <Logo />
           </Link>
 
           {/* ── Nav Desktop ── */}
@@ -119,8 +120,8 @@ export function Header() {
         .hdr-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 88px; padding: 0 32px; transition: height 0.3s ease; }
         .hdr.is-scrolled .hdr-inner { height: 68px; }
         .hdr-logo { display: flex; align-items: center; }
-        .hdr-logo img { height: 80px; width: auto; object-fit: contain; transition: height 0.3s ease; }
-        .hdr.is-scrolled .hdr-logo img { height: 60px; }
+        .hdr-logo svg { display: block; height: 60px; width: auto; transition: height 0.3s ease; }
+        .hdr.is-scrolled .hdr-logo svg { height: 50px; }
 
         .hdr-nav { display: flex; align-items: center; gap: 6px; }
         .hdr-link {
@@ -150,7 +151,13 @@ export function Header() {
         }
         @media (max-width: 768px) {
           .hdr-inner { padding: 0 16px; height: 76px; }
-          .hdr-logo img { height: 64px; }
+          .hdr-logo svg { height: 48px; }
+        }
+        @media (max-width: 420px) {
+          .hdr-inner { gap: 8px; }
+          .hdr-actions { gap: 8px; }
+          .hdr-actions .hdr-btn { padding: 8px 12px; }
+          .hdr-logo svg { height: 38px; }
         }
       `}</style>
     </>
