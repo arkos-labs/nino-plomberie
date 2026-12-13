@@ -37,6 +37,7 @@ export const Route = createRootRoute({
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
     ],
     scripts: [
+      { src: "https://news.google.com/swg/js/v1/publisher.js", async: true },
       ldScript({
         "@context": "https://schema.org",
         "@type": "WebSite",

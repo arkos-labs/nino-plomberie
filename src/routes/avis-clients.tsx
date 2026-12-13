@@ -95,6 +95,9 @@ function AvisPage() {
               la fiche Google Maps Nino Plomberie <ExternalLink size={13} aria-hidden="true" />
             </a>.
           </p>
+          <div style={{ textAlign: "center", marginTop: "28px" }}>
+            <div google-favorites-btn="" data-label="source" data-lang="fr" />
+          </div>
         </div>
       </section>
 

@@ -539,6 +539,9 @@ function HomePage() {
               </div>
             ))}
           </div>
+          <div style={{ textAlign: "center", marginTop: "28px" }}>
+            <div google-favorites-btn="" data-label="source" data-lang="fr" />
+          </div>
         </div>
       </section>
 
