@@ -27,6 +27,61 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "raccordements-plomberie-cuisine-toulouse",
+    title: "Changer sa cuisine à Toulouse : les raccordements de plomberie à prévoir",
+    metaTitle: "Raccordement plomberie cuisine Toulouse : à prévoir",
+    excerpt:
+      "Évier, lave-vaisselle, lave-linge, évacuations : les raccordements de plomberie à anticiper avant de changer votre cuisine à Toulouse, en appartement ou en maison ancienne.",
+    publishedAt: "2026-12-15",
+    category: "Entretien",
+    readTime: 4,
+    service: { slug: "pose-cuisine", label: "Pose de cuisine" },
+    content: `Changer de cuisine, c'est souvent choisir des façades, un plan de travail et des électroménagers. La plomberie, elle, passe au second plan alors qu'elle conditionne tout le reste : un évier mal raccordé ou une évacuation mal pensée peut gâcher une cuisine neuve. À Toulouse, entre les appartements en copropriété et les échoppes ou maisons de ville en brique aux réseaux parfois anciens, quelques vérifications avant les travaux évitent les mauvaises surprises.
+
+## Les arrivées et évacuations à repérer avant de commander
+
+Avant de finaliser le plan de votre cuisine, repérez ce qui existe déjà :
+
+- **L'arrivée d'eau froide et d'eau chaude** de l'évier, et la position des robinets d'arrêt.
+- **L'évacuation de l'évier**, sa hauteur et son diamètre.
+- **Les attentes du lave-vaisselle et du lave-linge** : alimentation en eau et vidange.
+- **L'emplacement du robinet d'arrêt général**, à connaître avant toute intervention.
+
+Plus vous déplacez l'évier par rapport à ces points, plus les travaux de plomberie augmentent. Une évacuation doit garder une pente régulière : si le nouvel évier est loin de la colonne, la contrainte est réelle, surtout en appartement où l'on ne peut pas toujours percer ou casser librement.
+
+## Les raccordements à prévoir, étape par étape
+
+1. **Couper l'eau** au robinet d'arrêt de la cuisine ou à l'arrêt général, puis ouvrir les robinets pour vidanger.
+2. **Déposer l'ancien évier et sa robinetterie**, en repérant l'état des flexibles et des siphons.
+3. **Poser le nouvel évier** avec un joint étanche, puis le mitigeur et ses flexibles d'alimentation.
+4. **Raccorder le siphon** et la vidange, en vérifiant qu'il n'y a ni contre-pente ni fuite aux jonctions.
+5. **Brancher le lave-vaisselle** avec un robinet d'arrêt et un raccord d'alimentation dédiés, et une évacuation correctement raccordée au siphon.
+6. **Remettre l'eau lentement** et contrôler chaque raccord à sec avec un papier absorbant, puis après plusieurs heures de fonctionnement.
+
+Prévoyez un robinet d'arrêt indépendant pour chaque appareil : en cas de problème sur le lave-vaisselle, vous couperez l'eau sans priver toute la cuisine.
+
+## Les points de vigilance dans les logements toulousains
+
+- **Appartement en copropriété** : l'évacuation rejoint une colonne commune. Un déplacement important de l'évier peut nécessiter de vérifier ce qui est possible avec le syndic ou le règlement de copropriété.
+- **Échoppe ou maison de ville ancienne** : les anciennes canalisations peuvent être entartrées ou corrodées. Profitez des travaux pour les contrôler plutôt que de les recouvrir par des meubles neufs.
+- **Maison plus récente** : l'installation est généralement plus simple, mais l'évacuation du lave-linge et du lave-vaisselle doit rester bien raccordée et ventilée.
+
+Autre point souvent oublié : l'accès. Les robinets d'arrêt et le siphon doivent rester accessibles derrière les meubles. Une trappe ou un meuble sous évier bien conçu vous épargnera de tout démonter à la première fuite.
+
+## Les erreurs fréquentes à éviter
+
+- Raccorder trop vite sans vérifier l'état des flexibles et des joints, qui vieillissent.
+- Oublier le siphon du lave-vaisselle, source de mauvaises odeurs en cuisine.
+- Fermer le plan de travail avant d'avoir testé tous les raccordements en eau.
+- Cacher un vieux tuyau suspect derrière des caissons neufs.
+
+## Quand faire appel à un professionnel
+
+Le remplacement d'un simple mitigeur se fait souvent seul. En revanche, dès qu'il faut déplacer l'évier, modifier une évacuation, créer une alimentation ou intervenir sur une colonne, mieux vaut un plombier : une erreur peut provoquer un dégât des eaux chez vous, ou chez le voisin du dessous. Un professionnel peut aussi coordonner le raccordement avec la pose des meubles pour que tout soit étanche avant la finition.
+
+Nino Plomberie, basé à Muret (11 Rue François Arago), intervient à Toulouse et dans toute la Haute-Garonne pour la pose de cuisine et les raccordements de plomberie. Plus de 20 ans d'expérience, garantie 2 ans, devis gratuit pour vos travaux : appelez le 06 50 57 96 20.`,
+  },
+  {
     slug: "achat-immobilier-toulouse-verifier-plomberie",
     title: "Achat immobilier à Toulouse : ce qu'il faut vérifier en plomberie avant de signer",
     metaTitle: "Achat immobilier Toulouse : vérifier la plomberie",
