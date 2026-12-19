@@ -27,6 +27,17 @@ export function Header() {
     return () => window.removeEventListener("scroll", handleScroll)
   }, [])
 
+  // Menu mobile : se referme dès que la personne fait défiler la page
+  useEffect(() => {
+    if (!menuOpen) return
+    const startY = window.scrollY
+    const closeOnScroll = () => {
+      if (Math.abs(window.scrollY - startY) > 30) setMenuOpen(false)
+    }
+    window.addEventListener("scroll", closeOnScroll, { passive: true })
+    return () => window.removeEventListener("scroll", closeOnScroll)
+  }, [menuOpen])
+
   const isActive = (to: string) => (to === "/" ? currentPath === "/" : currentPath.startsWith(to))
 
   return (
@@ -141,7 +152,7 @@ export function Header() {
           border: 1px solid var(--gray-200); border-radius: var(--radius-sm);
         }
 
-        .hdr-mobile { display: flex; flex-direction: column; gap: 4px; padding: 12px 16px 20px; background: var(--sand-50); border-top: 1px solid var(--gray-100); }
+        .hdr-mobile { position: absolute; top: 100%; left: 0; right: 0; max-height: calc(100dvh - 100px); overflow-y: auto; box-shadow: 0 16px 32px rgba(0,0,0,0.12); display: flex; flex-direction: column; gap: 4px; padding: 12px 16px 20px; background: var(--sand-50); border-top: 1px solid var(--gray-100); }
         .hdr-mobile .hdr-link { padding: 13px 16px; }
 
         @media (max-width: 1100px) {
@@ -151,13 +162,13 @@ export function Header() {
         }
         @media (max-width: 768px) {
           .hdr-inner { padding: 0 16px; height: 76px; }
-          .hdr-logo svg { height: 48px; }
+          .hdr-logo svg, .hdr.is-scrolled .hdr-logo svg { height: 48px; }
         }
         @media (max-width: 420px) {
           .hdr-inner { gap: 8px; }
           .hdr-actions { gap: 8px; }
           .hdr-actions .hdr-btn { padding: 8px 12px; }
-          .hdr-logo svg { height: 38px; }
+          .hdr-logo svg, .hdr.is-scrolled .hdr-logo svg { height: 38px; }
         }
       `}</style>
     </>
