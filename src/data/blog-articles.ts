@@ -27,6 +27,62 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "choisir-chauffe-eau-toulouse",
+    title: "Choisir son chauffe-eau à Toulouse : capacité, type et emplacement",
+    metaTitle: "Choisir son chauffe-eau à Toulouse : guide pratique",
+    excerpt:
+      "Électrique, thermodynamique, vertical ou horizontal : comment choisir la capacité, le type et l'emplacement de votre chauffe-eau à Toulouse, en appartement comme en maison.",
+    publishedAt: "2026-12-22",
+    category: "Conseils",
+    readTime: 4,
+    service: { slug: "chauffe-eau", label: "Chauffe-eau & Cumulus" },
+    content: `Un chauffe-eau se remplace rarement par choix : on s'en occupe quand l'ancien fuit ou ne chauffe plus. C'est pourtant le bon moment pour se poser les bonnes questions, car un ballon mal dimensionné ou mal placé se paie pendant des années, en confort comme en consommation. À Toulouse, entre petits appartements en copropriété, échoppes en brique et maisons de la métropole, les contraintes ne sont pas les mêmes d'un logement à l'autre.
+
+## Commencer par évaluer ses besoins réels
+
+La capacité se choisit d'abord selon le nombre d'occupants et les habitudes de la maison :
+
+- **Le nombre de personnes** : plus le foyer est grand, plus la réserve doit l'être.
+- **Les usages** : une baignoire se remplit avec beaucoup plus d'eau chaude qu'une douche rapide.
+- **Les pics de consommation** : si tout le monde se douche le matin dans un court laps de temps, une réserve trop juste donnera de l'eau tiède pour les derniers.
+- **Les évolutions prévues** : arrivée d'un enfant, télétravail, location à plusieurs.
+
+Un ballon trop petit s'épuise vite et chauffe en continu ; un ballon trop grand chauffe inutilement un volume que vous n'utilisez pas. Dans le doute, mieux vaut demander un avis sur place plutôt que de commander sur catalogue.
+
+## Les grands types de chauffe-eau
+
+1. **Le chauffe-eau électrique à accumulation** : le plus répandu, simple à installer et à entretenir. C'est le choix classique en remplacement à l'identique.
+2. **Le chauffe-eau thermodynamique** : il récupère les calories de l'air pour chauffer l'eau. Il demande un volume d'installation suffisant et un local adapté, ce qui n'est pas toujours possible en appartement.
+3. **Le chauffe-eau gaz** : présent dans certains logements anciens, il impose le contrôle de l'évacuation des fumées.
+4. **Le chauffe-eau solaire** : envisageable en maison individuelle, avec une installation plus lourde.
+
+Le bon choix dépend moins de la technologie que de votre logement : place disponible, accès, alimentation électrique ou gaz, avis de la copropriété si l'appareil est en partie commune ou visible de l'extérieur.
+
+## L'emplacement : vertical, horizontal, mural ou sur socle
+
+C'est souvent le point qui décide de tout :
+
+- **Sous-pente ou placard** : un modèle horizontal ou compact peut s'y glisser là où un vertical ne passe pas.
+- **Cuisine ou salle de bain d'appartement** : on privilégie un modèle mural, à fixer sur une cloison capable de supporter le poids du ballon rempli.
+- **Garage ou cellier** : un modèle sur socle est possible, avec l'espace nécessaire pour l'entretien.
+
+Pensez aussi à l'évacuation du groupe de sécurité, qui doit être raccordée à une vidange, et à l'accès pour l'entretien futur. Dans un logement ancien, la solidité du mur et l'état des arrivées d'eau méritent d'être contrôlés avant de poser un appareil neuf.
+
+## Ce qu'il faut vérifier avant de remplacer
+
+- Le **type d'alimentation** existant, électrique ou gaz, et sa conformité.
+- L'état des **raccords et des flexibles**, souvent à renouveler en même temps.
+- Le **groupe de sécurité**, à remplacer avec le ballon.
+- La **vidange du groupe de sécurité**, qui doit être possible sans bricolage.
+- L'**accessibilité** du ballon pour l'entretien et un futur remplacement.
+
+## Quand faire appel à un professionnel
+
+Le raccordement d'un chauffe-eau mêle eau, électricité ou gaz, et pression : une erreur peut provoquer une fuite, un dégât des eaux ou un problème de sécurité. Un plombier vous aide à choisir la capacité et le type adaptés à votre logement, vérifie que l'installation est conforme, et assure la pose et la mise en service. Si votre ballon fuit déjà, coupez l'arrivée d'eau froide et l'alimentation électrique, puis faites-le vérifier sans attendre.
+
+Nino Plomberie, basé à Muret (11 Rue François Arago), intervient à Toulouse et dans toute la Haute-Garonne pour le remplacement et l'installation de chauffe-eau, et reste joignable 24h/24 et 7j/7 en cas d'urgence. Plus de 20 ans d'expérience, garantie 2 ans, devis gratuit pour vos travaux : appelez le 06 50 57 96 20.`,
+  },
+  {
     slug: "raccordements-plomberie-cuisine-toulouse",
     title: "Changer sa cuisine à Toulouse : les raccordements de plomberie à prévoir",
     metaTitle: "Raccordement plomberie cuisine Toulouse : à prévoir",
