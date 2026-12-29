@@ -3,7 +3,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router"
 import { getCommuneBySlug, communes } from "../data/communes"
 import { getZoneContent, type ZoneCta, type ZoneSection, type ZonePhoto } from "../data/zone-content"
 import { realisations } from "../data/realisations"
-import { avis } from "../data/avis"
+import { avis, avisVilles } from "../data/avis"
 import { Phone, MapPin, Calendar, ArrowUpRight, Mail } from "lucide-react"
 import { PageHero } from "../components/PageHero"
 import { richText } from "../components/RichText"
@@ -226,7 +226,7 @@ function VillePage() {
               {section.avis && section.avis.length > 0 && (
                 <>
                   <div style={{ display: "grid", gap: "16px", marginTop: "20px" }}>
-                    {avis.filter((a) => section.avis!.includes(a.nom)).map((a) => (
+                    {[...avisVilles, ...avis].filter((a) => section.avis!.includes(a.nom)).map((a) => (
                       <figure key={a.nom} style={{ margin: 0, background: "white", border: "1px solid #e2e8f0", borderRadius: "12px", padding: "20px 22px" }}>
                         <blockquote style={{ ...textStyle, margin: 0 }}>« {a.texte} »</blockquote>
                         <figcaption style={{ marginTop: "10px", fontSize: "0.88rem", color: "#64748b" }}>

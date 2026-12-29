@@ -1,3 +1,13 @@
+// Avis Google affichés uniquement sur la page de la ville citée par le client
+export const avisVilles = [
+  {
+    nom: "Jordan P.",
+    note: 5,
+    texte: "Un immense merci à Nino pour son intervention rapide et efficace ! Il est intervenu chez moi à Toulouse pour une fuite sous l'évier et l'installation d'un raccord de lave-linge dans mes toilettes. Travail très propre, finitions soignées et surtout, Nino est de très bon conseil pour optimiser l'espace. Ponctuel et transparent sur les prix, je le recommande les yeux fermés !",
+    service: "Fuite d'eau à Toulouse",
+  },
+]
+
 // Avis réels tirés de la fiche Google Business de Nino Plomberie
 export const avis = [
   {

@@ -99,7 +99,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       {
         "h2": "Ce que mes clients disent de mes dépannages",
         "text": "Trois avis publiés par mes clients sur ma fiche Google :",
-        "avis": ["Nicolas N.", "Coralie L.", "Cynthia M."]
+        "avis": ["Jordan P.", "Coralie L.", "Nicolas N."]
       },
       {
         "h2": "Pourquoi la plomberie toulousaine n'est pas celle de Muret",
