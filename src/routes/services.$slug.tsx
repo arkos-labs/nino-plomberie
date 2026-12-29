@@ -273,6 +273,26 @@ function ServiceDetailPage() {
                 </div>
               ) : null}
 
+              {/* Bloc de preuve */}
+              {service.preuve && (
+                <div className="svc-card">
+                  <h2 className="svc-h2">
+                    <span className="svc-bar" style={{ background: accent }} />
+                    {service.preuve.h2}
+                  </h2>
+                  {service.preuve.text && <p className="svc-text">{richText(service.preuve.text)}</p>}
+                  {service.preuve.photos?.map((photo) => (
+                    <figure key={photo.src} style={{ margin: "0 0 16px", maxWidth: "360px", background: "#f8fafc", borderRadius: "10px", overflow: "hidden", border: "1px solid #e2e8f0" }}>
+                      <img src={photo.src} alt={photo.alt} width={600} height={450} loading="lazy" style={{ width: "100%", height: "220px", objectFit: "cover", display: "block" }} />
+                      <figcaption style={{ padding: "10px 12px", fontSize: "0.84rem", color: "#475569", lineHeight: 1.5 }}>
+                        {photo.legende}
+                      </figcaption>
+                    </figure>
+                  ))}
+                  {service.preuve.after && <p className="svc-text" style={{ marginBottom: 0 }}>{richText(service.preuve.after)}</p>}
+                </div>
+              )}
+
               {/* FAQ */}
               {service.faq.length > 0 && (
                 <div className="svc-card">

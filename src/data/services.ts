@@ -37,6 +37,8 @@ export interface ServiceFiche {
   ctaLead?: string
   temoignage?: { nom: string; service: string; texte: string }
   photos?: Array<{ src: string; alt: string; legende: string }>
+  /** Bloc de preuve affiché entre les photos et la FAQ */
+  preuve?: ServiceSection
 }
 
 export interface ServiceSection {
@@ -740,6 +742,18 @@ export const services: ServiceFiche[] = [
         "legende": "Toulouse : test de stabilité de l'eau chaude après révision du corps de chauffe."
       }
     ],
+    "preuve": {
+      "h2": "Chauffage en Haute-Garonne : un exemple de mes interventions",
+      "text": "Je suis noté 4,2/5 sur 100 avis Google, tous travaux confondus. Pour votre chaudière : entretien annuel à 130 € TTC.",
+      "photos": [
+        {
+          "src": "/realisations/photo-11.jpg",
+          "alt": "Pose et raccordement d'un radiateur sèche-serviettes sur circuit de chauffage à Toulouse",
+          "legende": "Toulouse : installation d'un sèche-serviettes, équilibrage et purge du réseau."
+        }
+      ],
+      "after": "[Voir tous les avis de mes clients](/avis-clients) · [Lire les avis sur Google](https://maps.google.com/?cid=9239381501337303445)"
+    },
     "faq": [
       {
         "question": "Mes radiateurs restent froids en haut alors que la chaudière tourne, pourquoi ?",
