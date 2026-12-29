@@ -372,8 +372,8 @@ function ServiceDetailPage() {
                   {[...Array(5)].map((_, i) => <Star key={i} size={14} fill={i < 4 ? "#eab308" : "none"} color="#eab308" />)}
                 </div>
                 <div>
-                  <div style={{ fontSize: "0.9rem", fontWeight: 700, color: "#1e293b" }}>4,3 / 5 sur Google</div>
-                  <div style={{ fontSize: "0.75rem", color: "#64748b", marginTop: "1px" }}>97 avis clients</div>
+                  <div style={{ fontSize: "0.9rem", fontWeight: 700, color: "#1e293b" }}>4,2 / 5 sur Google</div>
+                  <div style={{ fontSize: "0.75rem", color: "#64748b", marginTop: "1px" }}>100 avis clients</div>
                 </div>
               </a>
             </aside>
