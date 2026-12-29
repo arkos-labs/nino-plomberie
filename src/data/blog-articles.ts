@@ -27,6 +27,59 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "bruit-canalisations-coup-de-belier-toulouse",
+    title: "Bruits dans les canalisations à Toulouse : coups de bélier, sifflements et vibrations",
+    metaTitle: "Bruit dans les canalisations à Toulouse : causes, solutions",
+    excerpt:
+      "Coup sec à la fermeture d'un robinet, sifflement ou vibrations dans les murs : les causes possibles et les vérifications à faire à Toulouse avant d'appeler un plombier.",
+    publishedAt: "2026-12-29",
+    category: "Entretien",
+    readTime: 4,
+    service: { slug: "robinetterie-sanitaires", label: "Robinetterie & Sanitaires" },
+    content: `Un claquement dans le mur quand on ferme le robinet, un sifflement en tirant la chasse, des tuyaux qui vibrent la nuit : ces bruits ne sont pas qu'une gêne. Ils indiquent souvent une pression mal maîtrisée, une pièce usée ou des tuyaux mal fixés. À Toulouse, on les rencontre aussi bien dans les appartements en copropriété, où le bruit se propage d'un étage à l'autre, que dans les échoppes en brique ou les maisons plus anciennes aux réseaux modifiés au fil des années.
+
+## Identifier le type de bruit
+
+Avant de chercher la cause, notez quand le bruit se produit :
+
+- **Un coup sec à la fermeture d'un robinet** : c'est le coup de bélier. L'eau en mouvement s'arrête brutalement et la surpression fait claquer la canalisation.
+- **Un sifflement ou un chuintement** : il vient souvent d'un robinet, d'un flotteur de chasse d'eau ou d'un réducteur de pression qui ne fonctionne plus correctement.
+- **Des vibrations ou un ronflement** : un tuyau mal fixé ou une pression trop forte peut faire vibrer toute une colonne.
+- **Des gargouillis** : ils signalent plutôt un problème d'évacuation ou de ventilation, pas d'arrivée d'eau.
+- **Des craquements liés à l'eau chaude** : les tuyaux se dilatent à la chaleur et frottent sur leurs supports.
+
+## Les causes les plus fréquentes
+
+1. **Une pression trop élevée** : si le réducteur de pression en entrée de logement est absent, usé ou mal réglé, tout le réseau travaille sous contrainte.
+2. **Des tuyaux mal fixés** : des colliers desserrés ou manquants laissent la canalisation bouger et heurter la cloison.
+3. **Un robinet ou un joint usé** : un clapet fatigué ou un robinet d'arrêt partiellement ouvert fait siffler l'eau.
+4. **Un mécanisme de chasse d'eau défaillant** : le robinet flotteur qui se referme mal provoque sifflement et vibrations.
+5. **L'absence d'anti-bélier** : sur certains équipements comme un lave-linge ou un lave-vaisselle, la fermeture rapide de l'électrovanne génère le claquement.
+
+## Les vérifications à faire soi-même
+
+- **Repérez le point de départ** : le bruit apparaît-il avec un seul robinet ou avec tous ? Un seul robinet oriente vers une pièce défaillante, tous vers le réseau ou la pression.
+- **Ouvrez complètement les robinets d'arrêt** : un robinet d'arrêt à moitié fermé sous un évier ou derrière un WC est une cause courante de sifflement.
+- **Contrôlez la chasse d'eau** : si le bruit continue après le remplissage, le mécanisme est probablement en cause.
+- **Observez les tuyaux apparents** : cherchez des colliers desserrés ou des tuyaux en contact direct avec un mur ou une poutre.
+- **Fermez les robinets doucement** : un geste brusque aggrave le coup de bélier, surtout avec des mitigeurs à levier.
+
+Si vous êtes en copropriété, vérifiez aussi si vos voisins entendent le même bruit : la cause peut se situer dans une colonne commune, ce qui relève alors du syndic.
+
+## Quand faire appel à un plombier
+
+Un bruit ponctuel et bénin peut attendre une visite programmée. En revanche, appelez un professionnel si :
+
+- les coups de bélier sont forts ou répétés, car ils fatiguent les raccords et peuvent finir par provoquer une fuite ;
+- vous constatez une trace d'humidité ou une auréole près d'une canalisation ;
+- le bruit persiste après le contrôle des robinets et de la chasse d'eau ;
+- vous soupçonnez un problème de pression sur l'ensemble du logement.
+
+Le plombier contrôle la pression, remplace la pièce défaillante, remet en place les fixations ou installe un dispositif anti-bélier adapté. Ne tentez pas de modifier vous-même un réducteur de pression ou un raccord sous pression : une mauvaise manipulation peut causer un dégât des eaux.
+
+Nino Plomberie, basé à Muret (11 Rue François Arago), intervient à Toulouse et dans toute la Haute-Garonne pour diagnostiquer et réparer les bruits de canalisations, et reste joignable 24h/24 et 7j/7 si une fuite se déclare. Plus de 20 ans d'expérience, garantie 2 ans, devis gratuit pour vos travaux : appelez le 06 50 57 96 20.`,
+  },
+  {
     slug: "choisir-chauffe-eau-toulouse",
     title: "Choisir son chauffe-eau à Toulouse : capacité, type et emplacement",
     metaTitle: "Choisir son chauffe-eau à Toulouse : guide pratique",
