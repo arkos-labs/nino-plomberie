@@ -10,6 +10,76 @@
   ],
   "redirects": [
     {
+      "source": "/intervention/toulouse-capitole",
+      "destination": "/intervention/toulouse",
+      "statusCode": 301
+    },
+    {
+      "source": "/intervention/toulouse-capitole/",
+      "destination": "/intervention/toulouse",
+      "statusCode": 301
+    },
+    {
+      "source": "/intervention/toulouse-jean-jaures",
+      "destination": "/intervention/toulouse",
+      "statusCode": 301
+    },
+    {
+      "source": "/intervention/toulouse-jean-jaures/",
+      "destination": "/intervention/toulouse",
+      "statusCode": 301
+    },
+    {
+      "source": "/intervention/toulouse-minimes",
+      "destination": "/intervention/toulouse",
+      "statusCode": 301
+    },
+    {
+      "source": "/intervention/toulouse-minimes/",
+      "destination": "/intervention/toulouse",
+      "statusCode": 301
+    },
+    {
+      "source": "/intervention/toulouse-rangueil",
+      "destination": "/intervention/toulouse",
+      "statusCode": 301
+    },
+    {
+      "source": "/intervention/toulouse-rangueil/",
+      "destination": "/intervention/toulouse",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/plombier-pas-cher-toulouse",
+      "destination": "/intervention/toulouse",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/plombier-pas-cher-toulouse/",
+      "destination": "/intervention/toulouse",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/renovation-salle-de-bain-toulouse",
+      "destination": "/services/renovation-salle-de-bain",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/renovation-salle-de-bain-toulouse/",
+      "destination": "/services/renovation-salle-de-bain",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/chauffagiste-muret",
+      "destination": "/services/chauffage-chaudiere",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/chauffagiste-muret/",
+      "destination": "/services/chauffage-chaudiere",
+      "statusCode": 301
+    },
+    {
       "source": "/intervention/pibrac",
       "destination": "/zones",
       "statusCode": 301

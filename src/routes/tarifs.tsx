@@ -284,7 +284,7 @@ function TarifsPage() {
           </p>
           <p style={{ color: "#475569", fontSize: "1rem", lineHeight: 1.75, marginBottom: "28px" }}>
             Découvrez aussi notre page dédiée{" "}
-            <Link to="/services/$slug" params={{ slug: "plombier-pas-cher-toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 700 }}>
+            <Link to="/intervention/$ville" params={{ ville: "toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 700 }}>
               plombier pas cher à Toulouse : comment éviter les pièges
             </Link>, ainsi que nos interventions comme{" "}
             <Link to="/intervention/$ville" params={{ ville: "muret" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>
@@ -316,7 +316,7 @@ function TarifsPage() {
               { label: "Débouchage canalisation Toulouse", href: "/services/debouchage" },
               { label: "Entretien chaudière Toulouse", href: "/services/entretien-chaudiere-toulouse" },
               { label: "Chauffe-eau Toulouse & Muret", href: "/services/chauffe-eau" },
-              { label: "Rénovation salle de bain Toulouse", href: "/services/renovation-salle-de-bain-toulouse" },
+              { label: "Rénovation salle de bain Toulouse", href: "/services/renovation-salle-de-bain" },
             ].map(({ label, href }) => (
               <Link
                 key={href}

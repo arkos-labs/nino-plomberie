@@ -372,7 +372,7 @@ function HomePage() {
             <Link to="/services/$slug" params={{ slug: "plombier-chauffagiste-toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>plombier chauffagiste à Toulouse</Link>,{" "}
             <Link to="/services/$slug" params={{ slug: "entretien-chaudiere-toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>entretien de chaudière à Toulouse</Link>{" "}
             et{" "}
-            <Link to="/services/$slug" params={{ slug: "renovation-salle-de-bain-toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>rénovation de salle de bain à Toulouse</Link>. Chaudière à réviser ou en panne :{" "}
+            <Link to="/services/$slug" params={{ slug: "renovation-salle-de-bain" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>rénovation de salle de bain à Toulouse</Link>. Chaudière à réviser ou en panne :{" "}
             <Link to="/services/$slug" params={{ slug: "chauffage-chaudiere" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>entretien chaudière à Toulouse</Link>.
           </p>
         </div>

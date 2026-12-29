@@ -425,44 +425,12 @@ export const communes: Commune[] = [
     "description": "Commune du Muretain Agglo, à environ 6 km de Muret."
   },
   {
-    "slug": "toulouse-capitole",
-    "nom": "Toulouse Capitole",
-    "codePostal": "31000",
-    "lat": 43.6045,
-    "lng": 1.4442,
-    "description": "Centre historique de Toulouse, autour de la place du Capitole."
-  },
-  {
-    "slug": "toulouse-jean-jaures",
-    "nom": "Toulouse Jean-Jaurès",
-    "codePostal": "31000",
-    "lat": 43.6062,
-    "lng": 1.449,
-    "description": "Quartier de Jean-Jaurès, entre le centre et la gare Matabiau, à Toulouse."
-  },
-  {
-    "slug": "toulouse-minimes",
-    "nom": "Toulouse Minimes",
-    "codePostal": "31200",
-    "lat": 43.629,
-    "lng": 1.438,
-    "description": "Quartier des Minimes, au nord du centre de Toulouse."
-  },
-  {
     "slug": "toulouse-purpan",
     "nom": "Toulouse Purpan",
     "codePostal": "31300",
     "lat": 43.61,
     "lng": 1.395,
     "description": "Quartier de Purpan, à l'ouest de Toulouse."
-  },
-  {
-    "slug": "toulouse-rangueil",
-    "nom": "Toulouse Rangueil",
-    "codePostal": "31400",
-    "lat": 43.5655,
-    "lng": 1.464,
-    "description": "Quartier de Rangueil, au sud-est de Toulouse."
   },
   {
     "slug": "lasserre-pradere",

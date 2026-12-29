@@ -88,7 +88,7 @@ export function Footer() {
                 { label: "Débouchage canalisation",     to: "/services/$slug", params: { slug: "debouchage" } },
                 { label: "Chauffe-eau & Cumulus",        to: "/services/$slug", params: { slug: "chauffe-eau" } },
                 { label: "Chauffage & Chaudière",        to: "/services/$slug", params: { slug: "chauffage-chaudiere" } },
-                { label: "Rénovation salle de bain",    to: "/services/$slug", params: { slug: "renovation-salle-de-bain-toulouse" } },
+                { label: "Rénovation salle de bain",    to: "/services/$slug", params: { slug: "renovation-salle-de-bain" } },
               ].map((item) => (
                 <li key={item.label}>
                   <Link

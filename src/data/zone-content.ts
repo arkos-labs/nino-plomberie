@@ -52,7 +52,8 @@ export const zoneContent: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Quel plombier appeler à Toulouse quand ça fuit ?",
-        "text": "Quand l'eau coule sur le parquet ou que le voisin du dessous frappe à votre porte, le piège est d'appeler un numéro de plateforme nationale. Vous tombez sur un centre d'appels qui envoie un sous-traitant sans prix annoncé.\n\nAu 06 50 57 96 20, c'est moi qui décroche et qui me déplace. Fermez d'abord le robinet d'arrêt de votre appartement, coupez le disjoncteur si l'eau approche d'une prise et prenez deux photos.\n\nPour un [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse) ou un [plombier urgence à Toulouse](/services/urgence-plombier-toulouse), je vous guide au téléphone pour stopper l'eau avant de prendre l'A64 depuis Muret."
+        "text": "Quand l'eau coule sur le parquet ou que le voisin du dessous frappe à votre porte, le piège est d'appeler un numéro de plateforme nationale. Vous tombez sur un centre d'appels qui envoie un sous-traitant sans prix annoncé.\n\nAu 06 50 57 96 20, c'est moi qui décroche et qui me déplace. Fermez d'abord le robinet d'arrêt de votre appartement, coupez le disjoncteur si l'eau approche d'une prise et prenez deux photos.\n\nPour un [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse) ou un [plombier urgence à Toulouse](/services/urgence-plombier-toulouse), je vous guide au téléphone pour stopper l'eau avant de prendre l'A64 depuis Muret.",
+        "afterText": "Entre l'hypercentre et la gare Matabiau, le quartier Jean-Jaurès compte de nombreux immeubles collectifs. Une fuite chez soi touche vite le voisin du dessous : j'interviens comme plombier à Toulouse 24h/24 et 7j/7 pour stopper l'écoulement et réparer durablement.\n\nFermez immédiatement votre arrivée d'eau générale, prévenez le voisin du dessous et le syndic si besoin, et photographiez les traces d'humidité avant d'éponger. Le sinistre se déclare à l'assurance dans les 5 jours ouvrés : mon rapport d'intervention précise l'origine de la fuite pour faciliter votre dossier.\n\nEn cas de dégât des eaux entre voisins, un constat amiable est rempli et envoyé à son assurance. Savoir précisément d'où vient la fuite évite les discussions sur les responsabilités.\n\nUne fois l'eau coupée, j'identifie la pièce défaillante, je la répare et je contrôle la pression du réseau pour éviter toute récidive."
       },
       {
         "h2": "Les pannes que je traite le plus à Toulouse",
@@ -103,15 +104,29 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Pourquoi la plomberie toulousaine n'est pas celle de Muret",
-        "text": "Intervenir comme plombier à Toulouse centre-ville ne ressemble pas à un dépannage en pavillon. Dans l'hypercentre (Capitole, Carmes, Saint-Étienne, Saint-Cyprien), les immeubles anciens en brique cachent des réseaux repris depuis cinquante ans : conduites en plomb ou acier, faibles pentes et colonnes montantes partagées.\n\nEn copropriété, il faut distinguer ce qui relève de votre partie privative (après votre robinet d'arrêt) des colonnes communes gérées par le syndic. Avant d'ouvrir une gaine ou de couper l'eau de l'immeuble, je repère les vannes d'isolement et je rédige un diagnostic précis pour votre assurance."
+        "text": "Intervenir comme plombier à Toulouse centre-ville ne ressemble pas à un dépannage en pavillon. Dans l'hypercentre (Capitole, Carmes, Saint-Étienne, Saint-Cyprien), les immeubles anciens en brique cachent des réseaux repris depuis cinquante ans : conduites en plomb ou acier, faibles pentes et colonnes montantes partagées.\n\nEn copropriété, il faut distinguer ce qui relève de votre partie privative (après votre robinet d'arrêt) des colonnes communes gérées par le syndic. Avant d'ouvrir une gaine ou de couper l'eau de l'immeuble, je repère les vannes d'isolement et je rédige un diagnostic précis pour votre assurance.\n\nDans un immeuble ancien du Capitole, l'accès aux colonnes, au compteur ou aux vannes d'arrêt communes demande souvent de prévenir le syndic ou le voisinage. Je repère l'origine exacte d'une fuite avant d'ouvrir un coffrage, afin d'éviter toute casse inutile et de préserver vos murs.\n\nDerrière les façades de brique autour du Capitole, les réseaux d'eau ont souvent été repris par morceaux au fil des propriétaires. Avant de réparer, il faut savoir ce qu'on a en face :",
+        "bullets": [
+          "**Canalisations en plomb** : interdites pour l'eau potable depuis 1995, elles subsistent dans certains immeubles anciens. Le plomb peut passer dans l'eau, et le seuil réglementaire est de 10 microgrammes par litre.",
+          "**Colonnes vétustes** : une colonne montante fatiguée fuit aux raccords et touche plusieurs étages. Une [recherche de fuite](/services/fuite-d-eau) localise l'origine avant d'ouvrir.",
+          "**Pression insuffisante en étage** : réseau entartré, tuyaux de faible section, vanne à moitié fermée. Le débit chute dès que deux points d'eau coulent.",
+          "**Évacuation en fonte** : solide, mais corrodée avec le temps. Elle se bouche et suinte aux joints."
+        ],
+        "afterText": "Ces reprises se préparent souvent avec une [rénovation de salle de bain](/services/renovation-salle-de-bain) : l'alimentation et l'évacuation sont refaites en même temps que les équipements. Pour une colonne commune, l'accord du syndic est nécessaire. Mon devis gratuit distingue clairement ce qui relève de votre logement et ce qui relève de la copropriété."
       },
       {
         "h2": "Délais d'intervention par secteur",
-        "text": "Basé à Muret au pied de l'A64, j'accède directement au périphérique toulousain. Dès votre appel au 06 50 57 96 20, je vous donne mon heure d'arrivée réelle avant de partir : elle dépend de votre quartier, du trafic et de mes interventions en cours, et je ne vous promets pas un délai que je ne peux pas tenir.\n\nLes quartiers sud et ouest proches de la rocade ([Purpan](/intervention/toulouse-purpan), [Rangueil](/intervention/toulouse-rangueil), Saint-Simon, Lardenne, Basso Cambo, Empalot) sont rejoints très vite par l'A64. Pour le centre ([Capitole](/intervention/toulouse-capitole), [Jean-Jaurès](/intervention/toulouse-jean-jaures), Carmes) et le nord ([Les Minimes](/intervention/toulouse-minimes), Borderouge, Croix-Daurade), je vous annonce un créneau tenant compte du trafic."
+        "text": "Basé à Muret au pied de l'A64, j'accède directement au périphérique toulousain. Dès votre appel au 06 50 57 96 20, je vous donne mon heure d'arrivée réelle avant de partir : elle dépend de votre quartier, du trafic et de mes interventions en cours, et je ne vous promets pas un délai que je ne peux pas tenir.\n\nLes quartiers sud et ouest proches de la rocade ([Purpan](/intervention/toulouse-purpan), Rangueil, Saint-Simon, Lardenne, Basso Cambo, Empalot) sont rejoints très vite par l'A64. Pour le centre (Capitole, Jean-Jaurès, Carmes) et le nord (Les Minimes, Borderouge, Croix-Daurade), je vous annonce un créneau tenant compte du trafic."
       },
       {
         "h2": "Combien coûte un dépannage à Toulouse ?",
-        "text": "Le devis est gratuit et signé avant le premier coup de clé. Si le prix change, c'est moi qui vous appelle, pas l'inverse.\n\nVoici mes ordres de prix à Toulouse : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC.\n\nConsultez la grille complète sur la page [tarifs plombier à Muret et Toulouse](/tarifs), ou la page [rénovation de salle de bain à Toulouse](/services/renovation-salle-de-bain-toulouse) pour un projet complet."
+        "text": "Le devis est gratuit et signé avant le premier coup de clé. Si le prix change, c'est moi qui vous appelle, pas l'inverse.\n\nVoici mes ordres de prix à Toulouse : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC.\n\nConsultez la grille complète sur la page [tarifs plombier à Muret et Toulouse](/tarifs), ou la page [rénovation de salle de bain à Toulouse](/services/renovation-salle-de-bain) pour un projet complet.\n\nComment éviter les arnaques au dépannage :",
+        "bullets": [
+          "**Méfiez-vous des prix d'appel irréalistes sur Internet** : un tarif minuscule affiché sur un prospectus sert uniquement à faire entrer un commercial chez vous.",
+          "**Exigez un devis écrit avant le démontage** : tant que vous n'avez pas signé le devis, le technicien n'a pas le droit de démonter votre installation.",
+          "**Vérifiez l'adresse et les avis de l'entreprise** : mon entreprise est immatriculée à Muret et cumule 100 avis vérifiés sur Google (note de 4,2/5).",
+          "**Aucun intermédiaire** : je n'achète pas de fiches clients à des plateformes qui prélèvent une forte commission sur votre facture.",
+          "**Je répare quand c'est réparable** : si un joint, une cartouche de mitigeur ou un groupe de sécurité suffit à stopper la fuite, je ne vous pousse jamais à changer tout l'appareil."
+        ]
       },
       {
         "h2": "Un artisan, pas une plateforme",
@@ -125,13 +140,14 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Les quartiers où j'interviens",
-        "text": "J'interviens dans les 42 quartiers toulousains. Pages dédiées : [Capitole](/intervention/toulouse-capitole), [Jean-Jaurès](/intervention/toulouse-jean-jaures), [Les Minimes](/intervention/toulouse-minimes), [Purpan](/intervention/toulouse-purpan), [Rangueil](/intervention/toulouse-rangueil), ainsi que [plombier à Muret](/intervention/muret).",
+        "text": "J'interviens dans les 42 quartiers toulousains. Page dédiée : [Purpan](/intervention/toulouse-purpan), ainsi que [plombier à Muret](/intervention/muret).",
         "bullets": [
           "**Centre et rive gauche** : Capitole, Les Carmes, Saint-Étienne, Saint-Michel, Jean-Jaurès, Compans-Caffarelli, Saint-Cyprien, Patte d'Oie, Les Arènes, Casselardit.",
           "**Nord** : Les Minimes, Barrière de Paris, Sept Deniers, Ponts-Jumeaux, Sesquières, Lalande, Borderouge, Croix-Daurade, Les Izards.",
           "**Est et sud-est** : Marengo, Bonnefoy, Jolimont, La Roseraie, Soupetard, Côte Pavée, Busca, Pont-des-Demoiselles, Montaudran, Rangueil, Saint-Agne, Empalot.",
           "**Ouest et sud-ouest** : Purpan, Lardenne, Saint-Martin-du-Touch, Saint-Simon, Lafourguette, Basso Cambo, Bellefontaine, Reynerie, Bagatelle, Papus, Faourette."
-        ]
+        ],
+        "afterText": "Au nord du canal du Midi, le quartier des Minimes mêle toulousaines traditionnelles et résidences récentes. J'y interviens comme plombier à Toulouse aussi bien pour le dépannage 24h/24 que pour la rénovation complète de salle de bain. Avant le chantier, je passe sur place mesurer la pièce, vérifier les pentes d'évacuation et chiffrer les travaux : à partir de 1 500 € TTC pour la plomberie, sur devis (voir [nos tarifs](/tarifs)).\n\nAu sud-est de Toulouse, autour du campus universitaire et du CHU, Rangueil compte beaucoup de logements loués. En location, l'entretien courant (joints, flexible de douche, nettoyage de siphon) est en général à la charge du locataire, tandis que la vétusté d'un chauffe-eau ou une canalisation encastrée relève du propriétaire. Un devis ou une facture qui décrit la cause de la panne aide à régler la question entre locataire et propriétaire. Gardez-en une trace avant de commencer les travaux.\n\nDans un logement partagé, on repère rarement une petite fuite à temps. Un point rapide chaque mois suffit : regarder sous l'évier, autour du lave-linge et derrière les toilettes, et signaler aussitôt tout suintement."
       },
       {
         "h2": "Questions fréquentes",
@@ -155,6 +171,42 @@ export const zoneContent: Record<string, ZoneContent> = {
           {
             "q": "Combien coûte un plombier à Toulouse pour un dépannage ?",
             "a": "À titre indicatif : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC. Le montant exact figure sur le devis gratuit que vous signez avant le début des travaux."
+          },
+          {
+            "q": "Comment être sûr que le prix ne changera pas à la fin de l'intervention ?",
+            "a": "Le montant total (déplacement, main-d'œuvre et pièces) est inscrit sur le devis que vous signez avant que je commence. La facture finale reprend exactement ce montant."
+          },
+          {
+            "q": "Qui paie un débouchage en location ?",
+            "a": "En général l'entretien courant revient au locataire, sauf cause liée à la vétusté."
+          },
+          {
+            "q": "Comment déboucher un évier sans produit agressif ?",
+            "a": "Avant d'utiliser un produit chimique, essayez la ventouse puis le démontage du siphon. Les produits agressifs abîment les canalisations anciennes et ne suppriment pas toujours le bouchon. Un débouchage mécanique est plus fiable."
+          },
+          {
+            "q": "Un robinet qui goutte, c'est un joint ou une cartouche ?",
+            "a": "Un robinet qui goutte vient le plus souvent d'un joint usé ou, sur un mitigeur, d'une cartouche fatiguée. Fermez l'arrivée d'eau, démontez le robinet et examinez l'élément qui fuit. Si le corps du robinet est entartré ou abîmé, le remplacer complet est plus durable."
+          },
+          {
+            "q": "D'où vient une odeur sous mon évier ?",
+            "a": "Une odeur persistante sous l'évier vient souvent d'un siphon encrassé ou d'un siphon à sec. Démontez-le, nettoyez-le, puis remontez-le avec un joint en bon état. Si l'odeur revient, la cause peut se trouver plus loin dans l'évacuation."
+          },
+          {
+            "q": "Pourquoi ma pression d'eau est-elle faible ?",
+            "a": "Une faible pression peut venir d'un robinet d'arrêt partiellement fermé, d'un réducteur de pression mal réglé, d'un filtre entartré ou d'une fuite. Vérifiez si le problème touche tous les points d'eau ou un seul : cela oriente le diagnostic."
+          },
+          {
+            "q": "Que faire si une canalisation gèle ?",
+            "a": "Par grand froid, protégez les robinets extérieurs et les canalisations exposées. Si l'eau ne sort plus, ne chauffez pas brutalement le tuyau et coupez l'arrivée d'eau pour éviter une fuite au dégel."
+          },
+          {
+            "q": "Quel receveur choisir ?",
+            "a": "Le receveur peut être en résine, en céramique ou en acrylique, plat ou extra-plat. Le choix dépend de l'état du sol, de la hauteur d'évacuation disponible et de l'esthétique recherchée. Un receveur extra-plat demande une évacuation bien positionnée."
+          },
+          {
+            "q": "Quelle pente pour une douche italienne ?",
+            "a": "Dans une douche à l'italienne, le sol doit être incliné vers la bonde, de l'ordre de 1 à 2 %, pour que l'eau s'écoule sans stagner. Une pente insuffisante provoque des flaques et des odeurs, d'où l'importance de soigner la préparation du sol."
           }
         ]
       },
@@ -186,7 +238,7 @@ export const zoneContent: Record<string, ZoneContent> = {
           "**Fuite d'eau sur arrivée, robinetterie ou canalisation** : raccord qui cède sous un évier, vanne d'arrêt grippée par le calcaire, tuyau percé dans un garage ou infiltration sous carrelage. J'assure la [recherche de fuite d'eau](/services/fuite-d-eau) sans casse inutile.",
           "**Débouchage WC Muret et débouchage canalisation Muret** : toilettes qui débordent, évier de cuisine engorgé par les graisses ou regard extérieur bloqué dans le jardin. J'interviens avec l'outillage mécanique et haute pression adapté (voir [débouchage canalisation](/services/debouchage)).",
           "**Panne de chauffe-eau et cumulus entartré** : ballon qui ne produit plus d'eau chaude, résistance en court-circuit ou groupe de sécurité qui fuit en continu. Je répare ou remplace votre équipement dans la journée (voir [chauffe-eau et cumulus](/services/chauffe-eau)).",
-          "**Dépannage et entretien de chaudière** : en tant que [chauffagiste à Muret](/services/chauffagiste-muret), j'assure l'entretien annuel obligatoire de votre chaudière gaz, la purge des radiateurs, le désembouage et la réparation des pannes de [chauffage et chaudière](/services/chauffage-chaudiere) en plein hiver."
+          "**Dépannage et entretien de chaudière** : en tant que [chauffagiste à Muret](/services/chauffage-chaudiere), j'assure l'entretien annuel obligatoire de votre chaudière gaz, la purge des radiateurs, le désembouage et la réparation des pannes de [chauffage et chaudière](/services/chauffage-chaudiere) en plein hiver."
         ]
       },
       {

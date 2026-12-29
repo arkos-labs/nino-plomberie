@@ -58,7 +58,7 @@ const GUIDE = [
   { probleme: "Visite annuelle obligatoire de votre chaudière gaz avec attestation", slug: "entretien-chaudiere-toulouse", service: "Entretien chaudière à Toulouse" },
   { probleme: "Panne urgente la nuit, le dimanche ou un jour férié", slug: "depannage-plomberie-toulouse", service: "Dépannage plomberie à Toulouse 24h/24" },
   { probleme: "Robinet qui goutte, chasse d'eau qui coule, WC ou mitigeur à changer", slug: "robinetterie-sanitaires", service: "Robinetterie et sanitaires" },
-  { probleme: "Refaire ou créer une salle de bain, remplacer la baignoire par une douche", slug: "renovation-salle-de-bain-toulouse", service: "Rénovation salle de bain à Toulouse" },
+  { probleme: "Refaire ou créer une salle de bain, remplacer la baignoire par une douche", slug: "renovation-salle-de-bain", service: "Rénovation salle de bain à Toulouse" },
   { probleme: "Maison neuve, extension, installation à remettre aux normes", slug: "installation-plomberie-neuve", service: "Installation plomberie neuve" },
   { probleme: "Nouvelle cuisine à monter et à raccorder", slug: "pose-cuisine", service: "Pose et raccordement de cuisine" },
 ]

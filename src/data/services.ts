@@ -705,7 +705,7 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Entretien chaudière à Toulouse : prix et délais",
-        "text": "Je réalise la révision complète de votre chaudière à [Toulouse](/intervention/toulouse), [Muret](/intervention/muret), [Tournefeuille](/intervention/tournefeuille), [Colomiers](/intervention/colomiers) et dans tout le département : nettoyage du brûleur et du corps de chauffe, contrôle des sécurités, vérification du tirage et du vase d'expansion, puis remise de votre attestation officielle pour l'assurance. À titre indicatif : entretien annuel à 130 € TTC, avec un créneau confirmé dès la prise de rendez-vous. Pour connaître tout le détail de la visite, consultez ma page dédiée [entretien chaudière à Toulouse](/services/entretien-chaudiere-toulouse) ainsi que mes [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Je réalise la révision complète de votre chaudière à [Toulouse](/intervention/toulouse), [Muret](/intervention/muret), [Tournefeuille](/intervention/tournefeuille), [Colomiers](/intervention/colomiers) et dans tout le département : nettoyage du brûleur et du corps de chauffe, contrôle des sécurités, vérification du tirage et du vase d'expansion, puis remise de votre attestation officielle pour l'assurance. À titre indicatif : entretien annuel à 130 € TTC, avec un créneau confirmé dès la prise de rendez-vous. En cas de panne, le dépannage démarre à partir de 130 € TTC, hors pièces, avec un devis gratuit avant toute réparation. Pour connaître tout le détail de la visite, consultez ma page dédiée [entretien chaudière à Toulouse](/services/entretien-chaudiere-toulouse) ainsi que mes [tarifs plombier à Muret et Toulouse](/tarifs)."
       },
       {
         "h2": "À quelle fréquence faire entretenir sa chaudière ?",
@@ -722,7 +722,8 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Pourquoi un seul artisan pour l'eau et le chauffage",
-        "text": "Cette page détaille mes interventions techniques sur votre chaudière et vos radiateurs. Si vous cherchez à comprendre comment j'interviens à la fois sur vos réseaux d'eau sanitaire et sur votre chauffage central, consultez ma page [plombier chauffagiste à Toulouse](/services/plombier-chauffagiste-toulouse). Une baisse de pression sur la chaudière cache souvent une micro-fuite sur un tuyau ou un raccord de radiateur : en traitant les deux métiers moi-même depuis mon atelier du 11 rue François Arago à Muret (note de 4,2/5 sur 100 avis), je trouve la cause réelle dès la première visite."
+        "text": "Cette page détaille mes interventions techniques sur votre chaudière et vos radiateurs. Si vous cherchez à comprendre comment j'interviens à la fois sur vos réseaux d'eau sanitaire et sur votre chauffage central, consultez ma page [plombier chauffagiste à Toulouse](/services/plombier-chauffagiste-toulouse). Une baisse de pression sur la chaudière cache souvent une micro-fuite sur un tuyau ou un raccord de radiateur : en traitant les deux métiers moi-même depuis mon atelier du 11 rue François Arago à Muret (note de 4,2/5 sur 100 avis), je trouve la cause réelle dès la première visite.",
+        "after": "Je suis chauffagiste à [Muret](/intervention/muret), au 11 rue François Arago. Quand votre chaudière s'arrête ou que vos radiateurs restent froids, vous appelez directement l'artisan qui se déplace, au 06 50 57 96 20, sans plateforme ni intermédiaire. Radiateur qui ne chauffe plus, purge, équilibrage du circuit, remplacement d'un sèche-serviettes : je règle le problème et je vous annonce le prix avant de commencer. Le remplacement d'un [chauffe-eau](/services/chauffe-eau) de 200 L, pose comprise, va de 650 à 1 100 € TTC selon la marque et le groupe de sécurité."
       }
     ],
     "photos": [
@@ -770,6 +771,14 @@ export const services: ServiceFiche[] = [
       {
         "question": "Remettez-vous l'attestation d'entretien annuel pour l'assurance ?",
         "reponse": "Oui, je vous remets l'attestation officielle d'entretien dès la fin de ma visite annuelle."
+      },
+      {
+        "question": "Combien coûte l'entretien d'une chaudière à Muret ?",
+        "reponse": "À partir de 130 € TTC, attestation d'entretien incluse. Le prix est annoncé à la prise de rendez-vous et, si une pièce d'usure est à prévoir, je vous établis un devis gratuit avant de la remplacer."
+      },
+      {
+        "question": "Êtes-vous plombier ou chauffagiste ?",
+        "reponse": "Les deux. Je suis plombier-chauffagiste depuis plus de 20 ans, ce qui permet de trouver la cause réelle d'une panne qui touche à la fois l'eau et le chauffage."
       }
     ],
     "aLireAussi": [
@@ -784,10 +793,6 @@ export const services: ServiceFiche[] = [
       {
         "label": "Plombier urgence à Toulouse",
         "to": "/services/urgence-plombier-toulouse"
-      },
-      {
-        "label": "Chauffagiste à Muret",
-        "to": "/services/chauffagiste-muret"
       },
       {
         "label": "Tarifs plombier à Muret et Toulouse",
@@ -842,9 +847,20 @@ export const services: ServiceFiche[] = [
         "bullets": [
           "**Visite technique à domicile** : je viens chez vous à [Muret](/intervention/muret), [Toulouse](/intervention/toulouse), [Colomiers](/intervention/colomiers) ou [Blagnac](/intervention/blagnac) pour relever les cotes exactes, vérifier l'emplacement de la colonne de chute en fonte ou en PVC et mesurer la réserve disponible dans le plancher.",
           "**Choix de l'implantation et des équipements** : nous définissons ensemble ce qui bouge et ce qui reste en place (passage d'une baignoire à une douche, création d'une double vasque, déplacement du WC). Vous pouvez acheter vos meubles, votre robinetterie et votre carrelage ou me confier la fourniture.",
-          "**Devis gratuit détaillé par poste** : je chiffre séparément la dépose, la plomberie, l'étanchéité, la pose sanitaire et les finitions. Sur les rénovations complètes, mon binôme assure le placo, le carrelage et la peinture dans la foulée pour tenir les délais annoncés."
+          "**Devis gratuit détaillé par poste** : je chiffre séparément la dépose, la plomberie, l'étanchéité, la pose sanitaire et les finitions. Sur les rénovations complètes, mon binôme assure le placo, le carrelage et la peinture dans la foulée pour tenir les délais annoncés.",
+          "**Les travaux coordonnés jusqu'aux finitions** : je protège vos sols et les parties communes dès le premier jour, je coupe l'eau uniquement quand c'est indispensable et je livre la salle de bain propre, testée sous pression et prête à l'emploi."
         ],
-        "after": "Vous habitez dans Toulouse même ? Consultez aussi ma page dédiée à la [rénovation de salle de bain à Toulouse](/services/renovation-salle-de-bain-toulouse)."
+        "after": "En appartement ancien au Capitole ou aux Carmes comme en maison aux Minimes ou à Lardenne, je pilote la rénovation complète de votre salle de bain à Toulouse. Vous gardez un seul interlocuteur du premier métré jusqu'aux finitions. Rénover une salle de bain dans un immeuble toulousain demande de l'expérience : murs qui ne sont pas d'équerre, planchers bois anciens, colonnes en fonte à respecter et accès parfois étroits par l'escalier."
+      },
+      {
+        "h2": "Ce que je prends en charge",
+        "text": "Vous n'avez pas besoin de chercher et de coordonner quatre corps de métier différents :",
+        "bullets": [
+          "**Plomberie et alimentation** : reprise des tuyauteries cuivre, PER ou multicouche encastrées, pose de nourrices d'isolement et création des arrivées pour colonne thermostatique, double vasque ou lave-linge.",
+          "**Évacuation et étanchéité** : modification de la pente d'écoulement vers la colonne de chute, pose de siphon de sol ou de receveur extra-plat et application du système d'étanchéité sous carrelage (SPEC) avec bandes d'angle.",
+          "**Carrelage, placo et peinture** : création de coffrages et niches en placo hydrofuge, pose de faïence murale toute hauteur, carrelage antidérapant au sol et mise en peinture du plafond.",
+          "**Sanitaires et chauffage** : montage du bâti-support de WC suspendu, paroi vitrée ou verrière de douche, meuble vasque, miroir LED et raccordement du radiateur sèche-serviettes."
+        ]
       },
       {
         "h2": "Douche à l'italienne, WC suspendu : ce qui change vraiment",
@@ -867,8 +883,8 @@ export const services: ServiceFiche[] = [
           },
           {
             "src": "/realisations/photo-09.jpg",
-            "alt": "Pose de meuble double vasque bois et miroir LED à Toulouse",
-            "legende": "Toulouse : installation d'un meuble double vasque suspendu, robinetterie noire et miroir rétroéclairé."
+            "alt": "Meuble double vasque bois et miroir LED posés à Toulouse Saint-Cyprien",
+            "legende": "Toulouse (Saint-Cyprien) : pose d'un meuble double vasque, mitigeurs noirs et grand miroir LED."
           },
           {
             "src": "/realisations/photo-12.jpg",
@@ -882,13 +898,13 @@ export const services: ServiceFiche[] = [
           },
           {
             "src": "/realisations/photo-10.jpg",
-            "alt": "Pose de receveur extra-plat et paroi vitrée coulissante à Toulouse",
-            "legende": "Toulouse : remplacement d'une baignoire par une douche extra-plate et faïence grand format."
+            "alt": "Pose d'un receveur extra-plat et paroi coulissante à Toulouse Les Minimes",
+            "legende": "Toulouse (Les Minimes) : remplacement d'une baignoire par un receveur extra-plat avec paroi vitrée."
           },
           {
             "src": "/realisations/photo-02.jpg",
-            "alt": "Colonne de douche thermostatique et faïence murale à Toulouse",
-            "legende": "Toulouse : pose d'une colonne de douche thermostatique sur faïence neuve."
+            "alt": "Installation d'une colonne de douche thermostatique et faïence à Toulouse Capitole",
+            "legende": "Toulouse (Capitole) : reprise des arrivées encastrées et pose d'une colonne thermostatique."
           },
           {
             "src": "/realisations/photo-03.jpg",
@@ -897,19 +913,19 @@ export const services: ServiceFiche[] = [
           },
           {
             "src": "/realisations/photo-06.jpg",
-            "alt": "Douche carrelée avec mitigeur encastré à Toulouse",
-            "legende": "Toulouse : étanchéité sous carrelage, faïence et pose de robinetterie de douche."
+            "alt": "Douche carrelée avec mitigeur thermostatique à Toulouse Rangueil",
+            "legende": "Toulouse (Rangueil) : réfection de l'étanchéité, faïence murale et robinetterie de douche."
           },
           {
             "src": "/realisations/photo-11.jpg",
-            "alt": "Pose d'un radiateur sèche-serviettes en salle de bain à Toulouse",
-            "legende": "Toulouse : raccordement d'un sèche-serviettes sur le réseau de chauffage."
+            "alt": "Pose de radiateur sèche-serviettes dans une salle de bain rénovée à Toulouse Côte Pavée",
+            "legende": "Toulouse (Côte Pavée) : installation et raccordement d'un sèche-serviettes mural."
           }
         ]
       },
       {
         "h2": "Combien de temps durent les travaux ?",
-        "text": "La durée dépend de l'ampleur du chantier (simple remplacement d'une baignoire par une douche ou réfection totale sols, murs et plomberie). À titre indicatif : de 3 à 5 jours pour une douche seule, de 2 à 3 semaines pour une rénovation complète. Je m'engage sur un calendrier précis dès la remise du devis gratuit et je mène votre chantier jusqu'au bout sans le déserter."
+        "text": "La durée dépend de l'ampleur du chantier (simple remplacement d'une baignoire par une douche ou réfection totale sols, murs et plomberie). À titre indicatif : de 3 à 5 jours pour une douche seule, de 2 à 3 semaines pour une rénovation complète. Je m'engage sur un calendrier précis dès la remise du devis gratuit et je mène votre chantier jusqu'au bout sans le déserter. La durée d'un chantier en appartement ou en maison à Toulouse dépend des travaux de dépose, du temps de séchage des chapes et de la surface à carreler."
       },
       {
         "h2": "Combien ça coûte ?",
@@ -924,8 +940,8 @@ export const services: ServiceFiche[] = [
     "photos": [
       {
         "src": "/realisations/photo-14.jpg",
-        "alt": "Douche à l'italienne avec verrière et niche éclairée à Toulouse",
-        "legende": "Toulouse : douche sur mesure avec niche carrelée rétroéclairée et colonne noire."
+        "alt": "Douche à l'italienne avec verrière noire et niche éclairée à Toulouse Les Carmes",
+        "legende": "Toulouse (Les Carmes) : création d'une douche avec verrière sur mesure et niche lumineuse."
       },
       {
         "src": "/realisations/photo-13.jpg",
@@ -952,15 +968,19 @@ export const services: ServiceFiche[] = [
         "reponse": "Oui, tout à fait. Je vérifie avec vous avant l'achat que les dimensions, les entraxes et les vidages correspondent bien à votre salle de bain."
       },
       {
+        "question": "Puis-je remplacer ma baignoire par une douche sans refaire toute la salle de bain ?",
+        "reponse": "Oui. Je peux déposer uniquement la baignoire, adapter la vidange et les arrivées d'eau, poser un receveur extra-plat, reprendre la faïence sur la zone concernée et monter la paroi vitrée."
+      },
+      {
+        "question": "Comment gérez-vous les chantiers en étage sans ascenseur à Toulouse ?",
+        "reponse": "J'anticipe l'accès lors de ma visite technique : protection des parties communes, évacuation des gravats en sacs adaptés et organisation des livraisons aux horaires autorisés par la copropriété."
+      },
+      {
         "question": "Vos travaux de rénovation sont-ils garantis ?",
         "reponse": "Oui, mes travaux de plomberie et d'installation sont garantis 2 ans, pièces et main-d'œuvre."
       }
     ],
     "aLireAussi": [
-      {
-        "label": "Rénovation salle de bain à Toulouse",
-        "to": "/services/renovation-salle-de-bain-toulouse"
-      },
       {
         "label": "Robinetterie et sanitaires",
         "to": "/services/robinetterie-sanitaires"
@@ -1397,148 +1417,6 @@ export const services: ServiceFiche[] = [
     "ctaH2": "Une urgence ou un devis ?"
   },
   {
-    "slug": "renovation-salle-de-bain-toulouse",
-    "titre": "Rénovation salle de bain Toulouse",
-    "sousTitre": "Rénovation de salle de bain à Toulouse, de A à Z",
-    "listed": false,
-    "galerieSlug": "renovation-salle-de-bain",
-    "metaTitle": "Rénovation salle de bain Toulouse - Devis gratuit | Nino",
-    "metaDescription": "Rénovation de salle de bain à Toulouse : plomberie, carrelage, douche à l'italienne. Artisan depuis 20 ans, devis gratuit, garantie 2 ans. 06 50 57 96 20.",
-    "h1": "Rénovation de salle de bain à Toulouse : un seul artisan du début à la fin",
-    "serviceType": "Rénovation de salle de bain",
-    "areaServed": [
-      "Toulouse",
-      "Muret",
-      "Colomiers",
-      "Blagnac",
-      "Tournefeuille",
-      "Portet-sur-Garonne",
-      "Cugnaux",
-      "Balma",
-      "Plaisance-du-Touch",
-      "Ramonville-Saint-Agne"
-    ],
-    "heroImage": "/realisations/photo-14.jpg",
-    "enBref": "Je rénove votre salle de bain à Toulouse du début à la fin : dépose, arrivées et évacuations d'eau, étanchéité, carrelage, douche à l'italienne ou receveur extra-plat, WC suspendu et meuble vasque. Artisan depuis plus de 20 ans (4,2/5 sur 100 avis), devis gratuit détaillé et garantie 2 ans.",
-    "description": "En appartement ancien au Capitole ou aux Carmes comme en maison aux Minimes ou à Lardenne, je pilote la rénovation complète de votre salle de bain à Toulouse. Vous gardez un seul interlocuteur du premier métré jusqu'aux finitions.",
-    "details": [
-      "Visite technique et prise de cotes à Toulouse",
-      "Dépose des anciens équipements et protection des parties communes",
-      "Reprise complète des réseaux d'eau et des pentes d'évacuation",
-      "Étanchéité sous carrelage, pose de faïence et de carrelage au sol",
-      "Création de douche à l'italienne ou pose de receveur extra-plat",
-      "Installation de WC suspendu, meuble double vasque et sèche-serviettes"
-    ],
-    "prix": "Devis gratuit détaillé poste par poste avant le démarrage du chantier",
-    "urgence": false,
-    "icon": "Bath",
-    "seoContent": [
-      "Rénover une salle de bain dans un immeuble toulousain demande de l'expérience : murs qui ne sont pas d'équerre, planchers bois anciens, colonnes en fonte à respecter et accès parfois étroits par l'escalier. Basé au 11 rue François Arago à [Muret](/intervention/muret), j'ai réalisé plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans (note de 4,2/5 sur 100 avis Google). Sur les chantiers complets, je travaille en binôme avec un second professionnel de confiance pour que la plomberie, le placo, le carrelage et la peinture s'enchaînent sans temps mort.",
-      "Avant le moindre démontage, nous validons ensemble l'implantation de chaque élément (douche, meuble vasque, WC suspendu, sèche-serviettes) et je vous remets un devis gratuit détaillé poste par poste. Mes installations sont couvertes par ma garantie de 2 ans pièces et main-d'œuvre, et vous pouvez découvrir d'autres chantiers sur ma page [réalisations](/realisations)."
-    ],
-    "sections": [
-      {
-        "h2": "Par où commencer ?",
-        "text": "Votre projet de salle de bain à Toulouse avance en trois étapes claires :",
-        "numbered": true,
-        "bullets": [
-          "**L'idée et la visite sur place** : vous m'appelez au 06 50 57 96 20. Je me déplace gratuitement chez vous à Toulouse pour mesurer la pièce, vérifier où passent les colonnes d'eau, inspecter l'état des tuyaux existants pour prévenir toute [fuite d'eau](/services/fuite-d-eau) et valider la faisabilité technique d'une douche à l'italienne ou d'un WC suspendu.",
-          "**Le devis gratuit poste par poste** : je vous remets un chiffrage écrit et détaillé (dépose, plomberie, étanchéité, carrelage, pose des sanitaires). Vous pouvez fournir vos équipements ou me demander de les commander chez mes fournisseurs professionnels.",
-          "**Les travaux coordonnés jusqu'aux finitions** : je protège vos sols et les parties communes dès le premier jour, je coupe l'eau uniquement quand c'est indispensable et je livre la salle de bain propre, testée sous pression et prête à l'emploi."
-        ]
-      },
-      {
-        "h2": "Ce que je prends en charge",
-        "text": "Vous n'avez pas besoin de chercher et de coordonner quatre corps de métier différents :",
-        "bullets": [
-          "**Plomberie et alimentation** : reprise des tuyauteries cuivre, PER ou multicouche encastrées, pose de nourrices d'isolement et création des arrivées pour colonne thermostatique, double vasque ou lave-linge.",
-          "**Évacuation et étanchéité** : modification de la pente d'écoulement vers la colonne de chute, pose de siphon de sol ou de receveur extra-plat et application du système d'étanchéité sous carrelage (SPEC) avec bandes d'angle.",
-          "**Carrelage, placo et peinture** : création de coffrages et niches en placo hydrofuge, pose de faïence murale toute hauteur, carrelage antidérapant au sol et mise en peinture du plafond.",
-          "**Sanitaires et chauffage** : montage du bâti-support de WC suspendu, paroi vitrée ou verrière de douche, meuble vasque, miroir LED et raccordement du radiateur sèche-serviettes."
-        ],
-        "after": "Pour voir aussi mes chantiers dans le reste du département ([Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac), Muret), consultez ma page générale [rénovation de salle de bain](/services/renovation-salle-de-bain) et ma galerie de [réalisations](/realisations)."
-      },
-      {
-        "h2": "Avant / après à Toulouse",
-        "text": "Voici six exemples de réalisations et d'aménagements de salles de bain menés sur le secteur toulousain :",
-        "photos": [
-          {
-            "src": "/realisations/photo-14.jpg",
-            "alt": "Douche à l'italienne avec verrière noire et niche éclairée à Toulouse Les Carmes",
-            "legende": "Toulouse (Les Carmes) : création d'une douche avec verrière sur mesure et niche lumineuse."
-          },
-          {
-            "src": "/realisations/photo-09.jpg",
-            "alt": "Meuble double vasque bois et miroir LED posés à Toulouse Saint-Cyprien",
-            "legende": "Toulouse (Saint-Cyprien) : pose d'un meuble double vasque, mitigeurs noirs et grand miroir LED."
-          },
-          {
-            "src": "/realisations/photo-10.jpg",
-            "alt": "Pose d'un receveur extra-plat et paroi coulissante à Toulouse Les Minimes",
-            "legende": "Toulouse (Les Minimes) : remplacement d'une baignoire par un receveur extra-plat avec paroi vitrée."
-          },
-          {
-            "src": "/realisations/photo-02.jpg",
-            "alt": "Installation d'une colonne de douche thermostatique et faïence à Toulouse Capitole",
-            "legende": "Toulouse (Capitole) : reprise des arrivées encastrées et pose d'une colonne thermostatique."
-          },
-          {
-            "src": "/realisations/photo-06.jpg",
-            "alt": "Douche carrelée avec mitigeur thermostatique à Toulouse Rangueil",
-            "legende": "Toulouse (Rangueil) : réfection de l'étanchéité, faïence murale et robinetterie de douche."
-          },
-          {
-            "src": "/realisations/photo-11.jpg",
-            "alt": "Pose de radiateur sèche-serviettes dans une salle de bain rénovée à Toulouse Côte Pavée",
-            "legende": "Toulouse (Côte Pavée) : installation et raccordement d'un sèche-serviettes mural."
-          }
-        ]
-      },
-      {
-        "h2": "Combien de temps durent les travaux ?",
-        "text": "La durée d'un chantier en appartement ou en maison à Toulouse dépend des travaux de dépose, du temps de séchage des chapes et de la surface à carreler. À titre indicatif : de 3 à 5 jours pour une douche seule, de 2 à 3 semaines pour une rénovation complète. Je vous communique le planning précis avec le devis gratuit pour que vous puissiez vous organiser et prévenir vos voisins."
-      },
-      {
-        "h2": "Combien ça coûte ?",
-        "text": "Le coût dépend de la configuration de votre pièce et des matériaux retenus. À titre indicatif : à partir de 5 000 € TTC pour une salle de bain complète, selon la surface. Mon devis est gratuit, détaillé et validé avant toute intervention. Consultez aussi ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
-      }
-    ],
-    "faq": [
-      {
-        "question": "Puis-je remplacer ma baignoire par une douche sans refaire toute la salle de bain ?",
-        "reponse": "Oui. Je peux déposer uniquement la baignoire, adapter la vidange et les arrivées d'eau, poser un receveur extra-plat, reprendre la faïence sur la zone concernée et monter la paroi vitrée."
-      },
-      {
-        "question": "Comment gérez-vous les chantiers en étage sans ascenseur à Toulouse ?",
-        "reponse": "J'anticipe l'accès lors de ma visite technique : protection des parties communes, évacuation des gravats en sacs adaptés et organisation des livraisons aux horaires autorisés par la copropriété."
-      },
-      {
-        "question": "Qui s'occupe du carrelage et du placo pendant le chantier ?",
-        "reponse": "Je réalise toute la plomberie et les sanitaires et j'interviens en binôme avec un second professionnel pour le placo, le carrelage et la peinture. Vous n'avez qu'un seul interlocuteur."
-      },
-      {
-        "question": "Quelle est la garantie sur ma nouvelle salle de bain ?",
-        "reponse": "Mes travaux d'installation et de plomberie sont couverts par ma garantie de 2 ans pièces et main-d'œuvre."
-      }
-    ],
-    "aLireAussi": [
-      {
-        "label": "Rénovation de salle de bain (Muret & 31)",
-        "to": "/services/renovation-salle-de-bain"
-      },
-      {
-        "label": "Robinetterie et sanitaires",
-        "to": "/services/robinetterie-sanitaires"
-      },
-      {
-        "label": "Tarifs plombier à Muret et Toulouse",
-        "to": "/tarifs"
-      }
-    ],
-    "ctaH2": "Un projet ? Demandez un devis gratuit",
-    "ctaLead": "Appelez-moi au 06 50 57 96 20 pour organiser une visite gratuite chez vous à Toulouse et recevoir un devis détaillé pour votre salle de bain."
-  },
-  {
     "slug": "robinetterie-sanitaires",
     "titre": "Robinetterie & Sanitaires",
     "sousTitre": "Robinets, mitigeurs, douches, WC et vasques",
@@ -1923,109 +1801,6 @@ export const services: ServiceFiche[] = [
     "ctaH2": "Un projet ? Demandez un devis gratuit"
   },
   {
-    "slug": "plombier-pas-cher-toulouse",
-    "titre": "Plombier pas cher Toulouse : prix clairs",
-    "sousTitre": "Prix annoncés avant travaux, sans surprise",
-    "listed": false,
-    "metaTitle": "Plombier pas cher Toulouse : prix clairs, devis gratuit | Nino",
-    "metaDescription": "Un plombier à prix clairs à Toulouse : ordres de prix annoncés, devis gratuit validé avant travaux, pas de surprise sur la facture. Appelez le 06 50 57 96 20.",
-    "h1": "Plombier pas cher à Toulouse : prix clairs, devis gratuit",
-    "serviceType": "Plomberie à prix annoncé",
-    "areaServed": [
-      "Toulouse",
-      "Muret",
-      "Colomiers",
-      "Blagnac",
-      "Tournefeuille",
-      "Portet-sur-Garonne",
-      "Cugnaux",
-      "Balma",
-      "Plaisance-du-Touch",
-      "Ramonville-Saint-Agne"
-    ],
-    "heroImage": "/realisations/photo-02.jpg",
-    "enBref": "À Toulouse et Muret, je travaille avec une règle simple : mon devis est gratuit et le prix est écrit et validé avec vous avant le début des travaux. Artisan indépendant depuis plus de 20 ans (4,2/5 sur 100 avis Google), je travaille sans plateforme ni intermédiaire, avec une garantie de 2 ans pièces et main-d'œuvre.",
-    "description": "Un plombier honnête n'est pas celui qui promet un prix dérisoire au téléphone pour tripler la note une fois la pièce démontée : c'est celui dont la facture finale correspond au centime près au devis signé avant travaux.",
-    "details": [
-      "Devis gratuit écrit avant toute intervention",
-      "Prix fixe validé par votre signature avant travaux",
-      "Pièces et main-d'œuvre détaillées ligne par ligne",
-      "Zéro commission de plateforme ou de centre d'appels",
-      "Réparations garanties 2 ans pièces et main-d'œuvre",
-      "Réparation privilégiée plutôt que le remplacement systématique"
-    ],
-    "prix": "Devis gratuit validé avec vous avant travaux, garantie 2 ans pièces et main-d'œuvre",
-    "urgence": false,
-    "icon": "Wrench",
-    "sections": [
-      {
-        "h2": "Comment je garde des tarifs justes à Toulouse et Muret",
-        "text": "Basé au 11 rue François Arago à [Muret](/intervention/muret), j'interviens seul à [Toulouse](/intervention/toulouse), [Colomiers](/intervention/colomiers) et dans toute la Haute-Garonne. Mon organisation réduit les coûts inutiles :",
-        "bullets": [
-          "**Aucun intermédiaire** : je n'achète pas de fiches clients à des plateformes qui prélèvent une forte commission sur votre facture.",
-          "**Je répare quand c'est réparable** : si un joint, une cartouche de mitigeur ou un groupe de sécurité suffit à stopper la fuite, je ne vous pousse jamais à changer tout l'appareil.",
-          "**Ordres de prix transparents** : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC. Retrouvez toute ma grille sur la page [tarifs plombier à Muret et Toulouse](/tarifs)."
-        ]
-      },
-      {
-        "h2": "Comment éviter les arnaques au dépannage",
-        "numbered": true,
-        "bullets": [
-          "**Méfiez-vous des prix d'appel irréalistes sur Internet** : un tarif minuscule affiché sur un prospectus sert uniquement à faire entrer un commercial chez vous.",
-          "**Exigez un devis écrit avant le démontage** : tant que vous n'avez pas signé le devis, le technicien n'a pas le droit de démonter votre installation.",
-          "**Vérifiez l'adresse et les avis de l'entreprise** : mon entreprise est immatriculée à Muret et cumule 100 avis vérifiés sur Google (note de 4,2/5)."
-        ],
-        "after": "Besoin d'une intervention rapide aujourd'hui ? Consultez ma page [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse) ou ma page [plombier urgence à Toulouse](/services/urgence-plombier-toulouse)."
-      }
-    ],
-    "photos": [
-      {
-        "src": "/realisations/photo-02.jpg",
-        "alt": "Intervention plomberie sur colonne de douche à Toulouse avec devis gratuit",
-        "legende": "Toulouse : pose et réparation de robinetterie sur devis gratuit validé avant travaux."
-      },
-      {
-        "src": "/realisations/photo-03.jpg",
-        "alt": "Réparation d'un mitigeur et siphon de vasque à Muret",
-        "legende": "Muret : dépannage ciblé sur meuble vasque sans remplacement inutile."
-      },
-      {
-        "src": "/realisations/photo-07.jpg",
-        "alt": "Remplacement de chauffe-eau à tarif clair à Muret",
-        "legende": "Muret : installation d'un cumulus neuf avec facture détaillée et garantie 2 ans."
-      }
-    ],
-    "faq": [
-      {
-        "question": "Le devis est-il vraiment gratuit ?",
-        "reponse": "Oui, mon devis est gratuit et le prix est validé avec vous avant le début des travaux."
-      },
-      {
-        "question": "Comment être sûr que le prix ne changera pas à la fin de l'intervention ?",
-        "reponse": "Le montant total (déplacement, main-d'œuvre et pièces) est inscrit sur le devis que vous signez avant que je commence. La facture finale reprend exactement ce montant."
-      },
-      {
-        "question": "Vos réparations sont-elles garanties même sur un petit dépannage ?",
-        "reponse": "Oui, toutes mes réparations sont garanties 2 ans, pièces et main-d'œuvre."
-      }
-    ],
-    "aLireAussi": [
-      {
-        "label": "Tarifs plombier à Muret et Toulouse",
-        "to": "/tarifs"
-      },
-      {
-        "label": "Dépannage plomberie à Toulouse",
-        "to": "/services/depannage-plomberie-toulouse"
-      },
-      {
-        "label": "Plombier urgence à Toulouse",
-        "to": "/services/urgence-plombier-toulouse"
-      }
-    ],
-    "ctaH2": "Une urgence ou un devis ?"
-  },
-  {
     "slug": "debouchage-wc-toulouse",
     "titre": "Débouchage WC Toulouse",
     "sousTitre": "Débouchage de toilettes et WC suspendus 24h/24 à Toulouse",
@@ -2126,99 +1901,6 @@ export const services: ServiceFiche[] = [
       }
     ],
     "ctaH2": "Une urgence ou un devis ?"
-  },
-  {
-    "slug": "chauffagiste-muret",
-    "titre": "Chauffagiste Muret",
-    "sousTitre": "Chaudière, radiateurs et chauffe-eau à Muret, un seul artisan",
-    "listed": false,
-    "metaTitle": "Chauffagiste Muret - Chaudière, entretien, dépannage | Nino",
-    "metaDescription": "Chauffagiste à Muret : entretien et dépannage de chaudière, radiateurs, chauffe-eau. Artisan local, 20 ans de métier, devis gratuit, garantie 2 ans.",
-    "h1": "Chauffagiste à Muret : entretien, dépannage et remplacement de chaudière",
-    "serviceType": "Chauffagiste",
-    "areaServed": [
-      "Muret",
-      "Saubens",
-      "Seysses",
-      "Eaunes",
-      "Roques",
-      "Portet-sur-Garonne",
-      "Toulouse"
-    ],
-    "heroImage": "/realisations/photo-11.jpg",
-    "enBref": "Chauffagiste installé au 11 rue François Arago à Muret, j'entretiens, dépanne et remplace votre chaudière, vos radiateurs et votre chauffe-eau. Plus de 20 ans de métier, 4,2/5 sur 100 avis Google, devis gratuit validé avant travaux et garantie de 2 ans pièces et main-d'œuvre.",
-    "description": "Chaudière en panne, radiateurs froids, pression qui chute ou entretien annuel à faire avant l'hiver : je suis basé à Muret, je me déplace moi-même et je vous annonce le prix avant de commencer.",
-    "details": [
-      "Entretien annuel de chaudière avec attestation d'entretien",
-      "Dépannage de chaudière en panne ou en sécurité",
-      "Purge, équilibrage et remplacement de radiateurs",
-      "Dépannage et remplacement de chauffe-eau et cumulus",
-      "Recherche de la fuite qui fait chuter la pression du circuit"
-    ],
-    "prix": "Entretien annuel de chaudière à 130 € TTC, dépannage à partir de 130 € TTC hors pièces. Devis gratuit validé avant travaux.",
-    "urgence": false,
-    "icon": "Thermometer",
-    "seoContent": [
-      "Je suis chauffagiste à [Muret](/intervention/muret), au 11 rue François Arago. Quand votre chaudière s'arrête ou que vos radiateurs restent froids, vous appelez directement l'artisan qui se déplace, au 06 50 57 96 20, sans plateforme ni intermédiaire.",
-      "Je traite aussi la plomberie : une baisse de pression sur le circuit de chauffage cache souvent une micro-fuite sur un raccord. En intervenant sur les deux, je cherche la vraie cause dès la première visite."
-    ],
-    "sections": [
-      {
-        "h2": "Entretien et dépannage de chaudière à Muret",
-        "text": "L'entretien annuel de votre chaudière gaz est obligatoire et évite la plupart des pannes d'hiver. Je nettoie le brûleur et le corps de chauffe, je contrôle les sécurités et je vous remets l'attestation d'entretien demandée par votre assurance : 130 € TTC. En cas de panne, le dépannage démarre à partir de 130 € TTC, hors pièces, avec un devis gratuit avant toute réparation. Pour le détail de la visite, consultez ma page [entretien chaudière à Toulouse](/services/entretien-chaudiere-toulouse) et ma page [chauffage et dépannage de chaudière](/services/chauffage-chaudiere)."
-      },
-      {
-        "h2": "Radiateurs, chauffe-eau et circuit de chauffage",
-        "text": "Radiateur qui ne chauffe plus, purge, équilibrage du circuit, remplacement d'un sèche-serviettes : je règle le problème et je vous annonce le prix avant de commencer. Le remplacement d'un [chauffe-eau](/services/chauffe-eau) de 200 L, pose comprise, va de 650 à 1 100 € TTC selon la marque et le groupe de sécurité."
-      },
-      {
-        "h2": "Pourquoi me confier votre chauffage",
-        "text": "Un seul interlocuteur pour l'eau et le chauffage :",
-        "numbered": true,
-        "bullets": [
-          "**Un seul devis gratuit** : je cherche la cause réelle sans facturer deux déplacements.",
-          "**Un seul numéro, 24h/24 et 7j/7** : au 06 50 57 96 20, c'est moi qui décroche.",
-          "**Une garantie de 2 ans** sur mes réparations, pièces et main-d'œuvre."
-        ]
-      }
-    ],
-    "faq": [
-      {
-        "question": "Combien coûte l'entretien d'une chaudière à Muret ?",
-        "reponse": "À partir de 130 € TTC, attestation d'entretien incluse. Le prix est annoncé à la prise de rendez-vous et, si une pièce d'usure est à prévoir, je vous établis un devis gratuit avant de la remplacer."
-      },
-      {
-        "question": "Intervenez-vous en urgence si ma chaudière tombe en panne ?",
-        "reponse": "Oui, je réponds 24h/24 et 7j/7 au 06 50 57 96 20. Je vous annonce mon heure d'arrivée dès votre appel et le prix avant de commencer."
-      },
-      {
-        "question": "Êtes-vous plombier ou chauffagiste ?",
-        "reponse": "Les deux. Je suis plombier-chauffagiste depuis plus de 20 ans, ce qui permet de trouver la cause réelle d'une panne qui touche à la fois l'eau et le chauffage."
-      },
-      {
-        "question": "Vos interventions sont-elles garanties ?",
-        "reponse": "Oui, toutes mes réparations sont garanties 2 ans, pièces et main-d'œuvre, avec un devis gratuit validé avant le début des travaux."
-      }
-    ],
-    "aLireAussi": [
-      {
-        "label": "Chauffage et dépannage de chaudière",
-        "to": "/services/chauffage-chaudiere"
-      },
-      {
-        "label": "Entretien chaudière à Toulouse",
-        "to": "/services/entretien-chaudiere-toulouse"
-      },
-      {
-        "label": "Plombier à Muret",
-        "to": "/intervention/muret"
-      },
-      {
-        "label": "Tarifs plombier à Muret et Toulouse",
-        "to": "/tarifs"
-      }
-    ],
-    "ctaH2": "Une panne de chauffage ou un devis ?"
   }
 ]
 
