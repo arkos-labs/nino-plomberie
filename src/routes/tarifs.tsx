@@ -311,7 +311,7 @@ function TarifsPage() {
 
           <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", justifyContent: "center" }}>
             {[
-              { label: "Dépannage plomberie Toulouse", href: "/services/depannage-plomberie-toulouse" },
+              { label: "Dépannage plomberie Toulouse", href: "/intervention/toulouse" },
               { label: "Plombier urgence Toulouse 24h/24", href: "/services/urgence-plombier-toulouse" },
               { label: "Débouchage canalisation Toulouse", href: "/services/debouchage" },
               { label: "Entretien chaudière Toulouse", href: "/services/entretien-chaudiere-toulouse" },

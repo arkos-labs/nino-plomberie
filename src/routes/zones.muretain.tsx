@@ -127,7 +127,7 @@ function MuretainPage() {
           </ul>
           <p style={{ color: "#475569", marginTop: "20px", marginBottom: 0 }}>
             J'interviens également pour tout{" "}
-            <Link to="/services/$slug" params={{ slug: "depannage-plomberie-toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 700 }}>
+            <Link to="/intervention/$ville" params={{ ville: "toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 700 }}>
               dépannage plomberie à Toulouse
             </Link>{" "}
             et sur l'ensemble des <Link to="/zones" style={{ fontWeight: 600 }}>{communes.length} communes d'intervention en Haute-Garonne</Link>.

@@ -1,11 +1,9 @@
 // src/routes/services.index.tsx — Listing services SEO v3 (Brief section 6.4)
 import { createFileRoute, Link } from "@tanstack/react-router"
-import { services as allServices } from "../data/services"
+import { cartesServices as services } from "../data/services"
 import { Droplets, Flame, Wind, Wrench, Bath, Building2, Thermometer, ArrowRight, ArrowUpRight, Phone, Calendar, CheckCircle2 } from "lucide-react"
 import { PageHero } from "../components/PageHero"
 import { SITE_URL, pageHead, ldScript, breadcrumbJsonLd, faqJsonLd, type Faq } from "../lib/site"
-
-const services = allServices.filter((s) => s.listed !== false)
 
 const CARD_COPY: Record<string, { desc: string; cta: string }> = {
   "urgence-plombier-toulouse": {
@@ -50,13 +48,13 @@ const CARD_COPY: Record<string, { desc: string; cta: string }> = {
   },
 }
 
-const GUIDE = [
+const GUIDE: Array<{ probleme: string; slug: string; service: string; to?: string }> = [
   { probleme: "De l'eau coule, une tache d'humidité apparaît, le compteur tourne", slug: "fuite-d-eau", service: "Recherche de fuite à Toulouse et Muret" },
   { probleme: "WC, évier, douche ou baignoire qui ne s'écoule plus", slug: "debouchage", service: "Débouchage canalisation à Toulouse" },
   { probleme: "Plus d'eau chaude, cumulus qui fuit, groupe de sécurité qui goutte", slug: "chauffe-eau", service: "Dépannage chauffe-eau Toulouse & Muret" },
   { probleme: "Radiateurs froids, chaudière en panne, pression qui chute", slug: "chauffage-chaudiere", service: "Entretien et dépannage chaudière" },
   { probleme: "Visite annuelle obligatoire de votre chaudière gaz avec attestation", slug: "entretien-chaudiere-toulouse", service: "Entretien chaudière à Toulouse" },
-  { probleme: "Panne urgente la nuit, le dimanche ou un jour férié", slug: "depannage-plomberie-toulouse", service: "Dépannage plomberie à Toulouse 24h/24" },
+  { probleme: "Panne urgente la nuit, le dimanche ou un jour férié", slug: "toulouse", to: "/intervention/toulouse", service: "Dépannage plomberie à Toulouse 24h/24" },
   { probleme: "Robinet qui goutte, chasse d'eau qui coule, WC ou mitigeur à changer", slug: "robinetterie-sanitaires", service: "Robinetterie et sanitaires" },
   { probleme: "Refaire ou créer une salle de bain, remplacer la baignoire par une douche", slug: "renovation-salle-de-bain", service: "Rénovation salle de bain à Toulouse" },
   { probleme: "Maison neuve, extension, installation à remettre aux normes", slug: "installation-plomberie-neuve", service: "Installation plomberie neuve" },
@@ -99,7 +97,7 @@ export const Route = createFileRoute("/services/")({
           "@type": "ListItem",
           position: i + 1,
           name: s.titre,
-          url: `${SITE_URL}/services/${s.slug}`,
+          url: `${SITE_URL}${s.to}`,
         })),
       }),
       ldScript(breadcrumbJsonLd([{ name: "Accueil", path: "/" }, { name: "Services", path: "/services" }])),
@@ -156,7 +154,7 @@ function ServicesIndex() {
               <div key={g.slug} className="srv-guide-row" role="row">
                 <span role="cell">{g.probleme}</span>
                 <span role="cell">
-                  <Link to="/services/$slug" params={{ slug: g.slug }}>{g.service} <ArrowRight size={13} aria-hidden="true" /></Link>
+                  <Link to={(g.to ?? `/services/${g.slug}`) as "/services"}>{g.service} <ArrowRight size={13} aria-hidden="true" /></Link>
                 </span>
               </div>
             ))}
@@ -179,7 +177,7 @@ function ServicesIndex() {
               const Icon = iconMap[s.icon] ?? Wrench
               const copy = CARD_COPY[s.slug] ?? { desc: s.description, cta: `Voir ${s.titre.toLowerCase()}` }
               return (
-                <Link key={s.slug} to="/services/$slug" params={{ slug: s.slug }} className="feature-card">
+                <Link key={s.slug} to={s.to as "/services"} className="feature-card">
                   <div className="feature-card-top">
                     <span className="feature-card-icon"><Icon size={22} strokeWidth={1.8} /></span>
                     <span className="feature-card-tag">Urgence 24h/7j</span>
@@ -209,7 +207,7 @@ function ServicesIndex() {
               const Icon = iconMap[s.icon] ?? Wrench
               const copy = CARD_COPY[s.slug] ?? { desc: s.description, cta: `Voir ${s.titre.toLowerCase()}` }
               return (
-                <Link key={s.slug} to="/services/$slug" params={{ slug: s.slug }} className="feature-card">
+                <Link key={s.slug} to={s.to as "/services"} className="feature-card">
                   <div className="feature-card-top">
                     <span className="feature-card-icon"><Icon size={22} strokeWidth={1.8} /></span>
                   </div>

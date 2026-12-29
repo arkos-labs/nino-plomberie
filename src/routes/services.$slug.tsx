@@ -1,6 +1,6 @@
 // src/routes/services.$slug.tsx — v5 (réécriture SEO complète, H2 stricts, 1re personne)
 import { createFileRoute, Link, notFound } from "@tanstack/react-router"
-import { getServiceBySlug, services } from "../data/services"
+import { getServiceBySlug, cartesServices } from "../data/services"
 import { realisations } from "../data/realisations"
 import {
   Phone, CheckCircle2, ChevronRight, ChevronDown,
@@ -97,7 +97,7 @@ const iconMap: Record<string, React.ComponentType<{ size?: number; color?: strin
 function ServiceDetailPage() {
   const { service } = Route.useLoaderData()
 
-  const others = services.filter((s) => s.slug !== service.slug && s.listed !== false)
+  const others = cartesServices.filter((s) => s.slug !== service.slug)
   const h1Parts = service.h1?.split(" : ")
   const serviceRealisations = realisations.filter((r) => r.services.includes(service.galerieSlug ?? service.slug))
   const accent = "var(--brand-400)"
@@ -416,7 +416,7 @@ function ServiceDetailPage() {
             {others.map((s) => {
               const RI = iconMap[s.icon] ?? Wrench
               return (
-                <Link key={s.slug} to="/services/$slug" params={{ slug: s.slug }} className="feature-card">
+                <Link key={s.slug} to={s.to as "/services"} className="feature-card">
                   <div className="feature-card-top">
                     <span className="feature-card-icon"><RI size={22} strokeWidth={1.8} /></span>
                   </div>

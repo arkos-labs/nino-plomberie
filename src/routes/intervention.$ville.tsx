@@ -193,6 +193,29 @@ function VillePage() {
               {section.text && section.text.split("\n\n").map((para: string, idx: number) => (
                 <p key={idx} style={{ ...textStyle, margin: "0 0 14px" }}>{richText(para)}</p>
               ))}
+              {section.table && (
+                <div style={{ overflowX: "auto", margin: "14px 0 18px", border: "1px solid #e2e8f0", borderRadius: "10px", background: "white" }}>
+                  <table style={{ width: "100%", borderCollapse: "collapse", textAlign: "left" }}>
+                    {section.tableHeaders && (
+                      <thead>
+                        <tr style={{ background: "#f8fafc", borderBottom: "1px solid #e2e8f0" }}>
+                          {section.tableHeaders.map((t: string) => (
+                            <th key={t} scope="col" style={{ padding: "12px 16px", fontSize: "0.78rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.06em", color: "#64748b" }}>{t}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                    )}
+                    <tbody>
+                      {section.table.map((row) => (
+                        <tr key={row.col1} style={{ borderBottom: "1px solid #f1f5f9" }}>
+                          <td style={{ padding: "12px 16px", color: "#1e293b", fontSize: "0.95rem" }}>{richText(row.col1)}</td>
+                          <td style={{ padding: "12px 16px", color: "#475569", fontSize: "0.95rem" }}>{richText(row.col2)}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
               {section.bullets && (
                 <List style={{ ...textStyle, paddingLeft: "22px", margin: "0 0 14px" }}>
                   {section.bullets.map((b: string) => <li key={b} style={{ marginBottom: "6px" }}>{richText(b)}</li>)}

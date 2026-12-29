@@ -10,6 +10,16 @@
   ],
   "redirects": [
     {
+      "source": "/services/depannage-plomberie-toulouse",
+      "destination": "/intervention/toulouse",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/depannage-plomberie-toulouse/",
+      "destination": "/intervention/toulouse",
+      "statusCode": 301
+    },
+    {
       "source": "/intervention/toulouse-capitole",
       "destination": "/intervention/toulouse",
       "statusCode": 301

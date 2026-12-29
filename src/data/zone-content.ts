@@ -16,6 +16,8 @@ export type ZoneSection = {
   afterText?: string
   bullets?: string[]
   numbered?: boolean
+  tableHeaders?: [string, string]
+  table?: Array<{ col1: string; col2: string }>
   faq?: Array<{ q: string; a: string }>
   photos?: ZonePhoto[]
   /** Noms d'avis déjà publiés dans data/avis.ts, affichés mot pour mot */
@@ -52,8 +54,42 @@ export const zoneContent: Record<string, ZoneContent> = {
     "sections": [
       {
         "h2": "Quel plombier appeler à Toulouse quand ça fuit ?",
-        "text": "Quand l'eau coule sur le parquet ou que le voisin du dessous frappe à votre porte, le piège est d'appeler un numéro de plateforme nationale. Vous tombez sur un centre d'appels qui envoie un sous-traitant sans prix annoncé.\n\nAu 06 50 57 96 20, c'est moi qui décroche et qui me déplace. Fermez d'abord le robinet d'arrêt de votre appartement, coupez le disjoncteur si l'eau approche d'une prise et prenez deux photos.\n\nPour un [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse) ou un [plombier urgence à Toulouse](/services/urgence-plombier-toulouse), je vous guide au téléphone pour stopper l'eau avant de prendre l'A64 depuis Muret.",
+        "text": "Quand l'eau coule sur le parquet ou que le voisin du dessous frappe à votre porte, le piège est d'appeler un numéro de plateforme nationale. Vous tombez sur un centre d'appels qui envoie un sous-traitant sans prix annoncé.\n\nAu 06 50 57 96 20, c'est moi qui décroche et qui me déplace. Fermez d'abord le robinet d'arrêt de votre appartement, coupez le disjoncteur si l'eau approche d'une prise et prenez deux photos.\n\nPour un dépannage plomberie à Toulouse ou un [plombier urgence à Toulouse](/services/urgence-plombier-toulouse), je vous guide au téléphone pour stopper l'eau avant de prendre l'A64 depuis Muret.",
         "afterText": "Entre l'hypercentre et la gare Matabiau, le quartier Jean-Jaurès compte de nombreux immeubles collectifs. Une fuite chez soi touche vite le voisin du dessous : j'interviens comme plombier à Toulouse 24h/24 et 7j/7 pour stopper l'écoulement et réparer durablement.\n\nFermez immédiatement votre arrivée d'eau générale, prévenez le voisin du dessous et le syndic si besoin, et photographiez les traces d'humidité avant d'éponger. Le sinistre se déclare à l'assurance dans les 5 jours ouvrés : mon rapport d'intervention précise l'origine de la fuite pour faciliter votre dossier.\n\nEn cas de dégât des eaux entre voisins, un constat amiable est rempli et envoyé à son assurance. Savoir précisément d'où vient la fuite évite les discussions sur les responsabilités.\n\nUne fois l'eau coupée, j'identifie la pièce défaillante, je la répare et je contrôle la pression du réseau pour éviter toute récidive."
+      },
+      {
+        "h2": "Quelle panne avez-vous ?",
+        "text": "Identifiez votre panne dans ce tableau pour connaître le bon geste immédiat et la page dédiée :",
+        "tableHeaders": [
+          "Panne constatée",
+          "Action immédiate & service associé"
+        ],
+        "table": [
+          {
+            "col1": "**Fuite d'eau** (robinet, tuyau, plafond)",
+            "col2": "Fermez la vanne d'arrêt, épongez et consultez ma page [recherche et réparation de fuite](/services/fuite-d-eau)."
+          },
+          {
+            "col1": "**WC bouché** (eau qui monte dans la cuvette)",
+            "col2": "Ne tirez plus la chasse, n'utilisez pas d'acide. Voir mon service [débouchage de WC et canalisation](/services/debouchage)."
+          },
+          {
+            "col1": "**Évier ou lavabo bouché** (eau stagnante)",
+            "col2": "Videz le siphon avec une bassine ; si le bouchon est dans le mur, j'interviens au furet ([débouchage](/services/debouchage))."
+          },
+          {
+            "col1": "**Chauffe-eau en panne** (plus d'eau chaude ou fuite)",
+            "col2": "Vérifiez le disjoncteur au tableau électrique puis consultez ma page [chauffe-eau et cumulus](/services/chauffe-eau)."
+          },
+          {
+            "col1": "**Chaudière en sécurité** (code erreur, arrêt)",
+            "col2": "Vérifiez que la pression est entre 1 et 1,5 bar et relevez le code défaut ([chauffage et chaudière](/services/chauffage-chaudiere))."
+          },
+          {
+            "col1": "**Radiateur froid** (haut froid ou radiateur glacé)",
+            "col2": "Purgez l'air ou faites débloquer le robinet thermostatique et équilibrer le circuit ([chauffage](/services/chauffage-chaudiere))."
+          }
+        ]
       },
       {
         "h2": "Les pannes que je traite le plus à Toulouse",
@@ -63,7 +99,20 @@ export const zoneContent: Record<string, ZoneContent> = {
           "**WC, évier ou colonne bouchés** : l'eau remonte dans la cuvette ou le bac à douche. J'interviens pour le [débouchage de canalisation à Toulouse](/services/debouchage) (voir aussi le [débouchage de WC à Toulouse](/services/debouchage-wc-toulouse)) au furet électrique ou à haute pression.",
           "**Panne de chauffe-eau électrique** : plus d'eau chaude, disjoncteur qui saute ou groupe de sécurité qui fuit. Je contrôle thermostat, résistance et cuve sur place (voir [chauffe-eau à Toulouse](/services/chauffe-eau)).",
           "**Panne de chauffage et chaudière gaz** : chaudière en sécurité ou radiateurs froids. Comme [plombier chauffagiste à Toulouse](/services/plombier-chauffagiste-toulouse), j'assure le dépannage et l'[entretien de chaudière à Toulouse](/services/entretien-chaudiere-toulouse)."
-        ]
+        ],
+        "afterText": "Le bâti toulousain a ses particularités selon l'âge des immeubles et des maisons. Voici les cinq dépannages les plus fréquents sur lesquels j'interviens :\n\n**À Saint-Cyprien** : dans les immeubles anciens proches de la Garonne, je remplace souvent des robinets d'arrêt grippés par le calcaire et je répare des fuites sur d'anciennes soudures cuivre sous évier.\n\n**Aux Minimes** : dans les toulousaines et maisons de ville, j'interviens régulièrement pour des groupes de sécurité de chauffe-eau qui coulent en continu et des détartrages de ballons électriques.\n\n**Aux Carmes** : dans les appartements de caractère aux colonnes étroites, je débouche au furet mécanique des évacuations de WC et de cuisine engorgées sans abîmer les parquets ni les coffrages.\n\n**À Rangueil** : dans les studios étudiants et résidences, je répare les mécanismes de chasse d'eau qui fuient jour et nuit et je remplace les mitigeurs de douche ou de lavabo cassés.\n\n**Au Capitole** : en hypercentre, je recherche et répare les fuites encastrées derrière les cloisons de salle de bain avant qu'elles ne tachent le plafond de l'étage inférieur.\n\nSi l'eau inonde déjà votre sol la nuit ou le dimanche, passez par ma page [plombier urgence à Toulouse](/services/urgence-plombier-toulouse)."
+      },
+      {
+        "h2": "Ce qui se passe quand vous appelez",
+        "text": "Chaque dépannage suit exactement les quatre mêmes étapes :",
+        "numbered": true,
+        "bullets": [
+          "**Appel direct avec moi au 06 50 57 96 20** : vous me décrivez la panne, je vous indique comment couper l'eau si nécessaire et nous fixons mon heure de passage.",
+          "**Diagnostic précis sur place** : j'examine l'installation et je vous montre la pièce défectueuse ou l'origine de la fuite.",
+          "**Devis gratuit signé avant travaux** : j'inscris le détail des pièces et de la main-d'œuvre sur un devis écrit. Rien ne commence sans votre signature.",
+          "**Réparation garantie 2 ans** : j'effectue la réparation proprement, je remets en eau pour contrôler l'étanchéité et vous bénéficiez de ma garantie 2 ans pièces et main-d'œuvre."
+        ],
+        "afterText": "En immeuble ancien comme en résidence récente, une panne de plomberie bien décrite au téléphone se règle souvent en un seul passage grâce aux pièces que je garde dans mon camion."
       },
       {
         "h2": "Cas réels traités à Toulouse",
@@ -136,7 +185,8 @@ export const zoneContent: Record<string, ZoneContent> = {
           "**Devis gratuit avant travaux** : diagnostic expliqué et prix écrit avant toute intervention.",
           "**Garantie 2 ans pièces et main-d'œuvre** : si la panne revient dans les deux ans, je reviens sans vous refacturer.",
           "**4,2/5 sur 100 avis Google** : avis vérifiables sur la page [avis clients](/avis-clients)."
-        ]
+        ],
+        "afterText": "Quand vous cliquez sur une annonce de plateforme nationale, votre appel tombe dans un standard qui revend votre adresse à un sous-traitant contre une forte commission. Le technicien envoyé sur place doit gonfler la facture pour rentabiliser sa course. En m'appelant, vous parlez directement à l'artisan qui se déplace, qui chiffre au juste prix et qui garantit personnellement son travail pendant 2 ans."
       },
       {
         "h2": "Les quartiers où j'interviens",
@@ -171,6 +221,14 @@ export const zoneContent: Record<string, ZoneContent> = {
           {
             "q": "Combien coûte un plombier à Toulouse pour un dépannage ?",
             "a": "À titre indicatif : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC. Le montant exact figure sur le devis gratuit que vous signez avant le début des travaux."
+          },
+          {
+            "q": "Intervenez-vous la nuit, le week-end et les jours fériés ?",
+            "a": "Oui, je suis joignable 24h/24 et 7j/7. Toute majoration éventuelle de nuit ou de week-end est annoncée clairement avant mon intervention et écrite sur le devis."
+          },
+          {
+            "q": "Le devis est-il vraiment gratuit et sans engagement ?",
+            "a": "Oui. Je diagnostique la panne et je vous présente mon devis gratuit avant de commencer quoi que ce soit. Vous êtes libre d'accepter ou non."
           },
           {
             "q": "Comment être sûr que le prix ne changera pas à la fin de l'intervention ?",
@@ -1928,7 +1986,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       "label": "Appelez-moi au 06 50 57 96 20 : on coupe la fuite d'abord.",
       "kind": "tel"
     },
-    "retour": "Retrouvez tous les quartiers et les délais d'intervention sur la page [plombier à Toulouse](/intervention/toulouse), ou consultez le [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse)."
+    "retour": "Retrouvez tous les quartiers et les délais d'intervention sur la page [plombier à Toulouse](/intervention/toulouse), ou consultez le [dépannage plomberie à Toulouse](/intervention/toulouse)."
   },
   "toulouse-minimes": {
     "title": "Plombier Toulouse Minimes - Salle de bain, 24h/24 | Nino",
@@ -1953,7 +2011,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       "label": "Envoyez les dimensions de la pièce et une photo via le formulaire ou appelez le 06 50 57 96 20.",
       "kind": "form"
     },
-    "retour": "Retrouvez tous les quartiers et les délais d'intervention sur la page [plombier à Toulouse](/intervention/toulouse), ou consultez le [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse)."
+    "retour": "Retrouvez tous les quartiers et les délais d'intervention sur la page [plombier à Toulouse](/intervention/toulouse), ou consultez le [dépannage plomberie à Toulouse](/intervention/toulouse)."
   },
   "toulouse-purpan": {
     "title": "Plombier Toulouse Purpan - Chauffe-eau, 24h/24 | Nino",
@@ -1978,7 +2036,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       "label": "Appelez-moi au 06 50 57 96 20 pour un chauffe-eau en panne ou demandez un devis gratuit.",
       "kind": "tel"
     },
-    "retour": "Retrouvez tous les quartiers et les délais d'intervention sur la page [plombier à Toulouse](/intervention/toulouse), ou consultez le [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse)."
+    "retour": "Retrouvez tous les quartiers et les délais d'intervention sur la page [plombier à Toulouse](/intervention/toulouse), ou consultez le [dépannage plomberie à Toulouse](/intervention/toulouse)."
   },
   "toulouse-rangueil": {
     "title": "Plombier Toulouse Rangueil - Dépannage 24h/24 | Nino",
@@ -2003,7 +2061,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       "label": "Envoyez une photo du problème via le formulaire ou appelez le 06 50 57 96 20.",
       "kind": "form"
     },
-    "retour": "Retrouvez tous les quartiers et les délais d'intervention sur la page [plombier à Toulouse](/intervention/toulouse), ou consultez le [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse)."
+    "retour": "Retrouvez tous les quartiers et les délais d'intervention sur la page [plombier à Toulouse](/intervention/toulouse), ou consultez le [dépannage plomberie à Toulouse](/intervention/toulouse)."
   },
   "lasserre-pradere": {
     "title": "Plombier Lasserre-Pradère : devis gratuit, artisan de Muret",
@@ -2259,7 +2317,7 @@ export const zoneContent: Record<string, ZoneContent> = {
       },
       {
         "h2": "Garantie 2 ans et tarifs annoncés",
-        "text": "Toutes mes réparations bénéficient d'une garantie de 2 ans pièces et main-d'œuvre. Consultez le [débouchage de canalisation](/services/debouchage), le [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse) et nos [tarifs plombier à Muret et Toulouse](/tarifs)."
+        "text": "Toutes mes réparations bénéficient d'une garantie de 2 ans pièces et main-d'œuvre. Consultez le [débouchage de canalisation](/services/debouchage), le [dépannage plomberie à Toulouse](/intervention/toulouse) et nos [tarifs plombier à Muret et Toulouse](/tarifs)."
       }
     ],
     "cta": {

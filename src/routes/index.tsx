@@ -367,7 +367,7 @@ function HomePage() {
 
           <p style={{ marginTop: "32px", textAlign: "center", color: "var(--gray-600)", fontSize: "1rem", lineHeight: 1.75 }}>
             Besoin d'une intervention ciblée ? Consultez mes pages dédiées :{" "}
-            <Link to="/services/$slug" params={{ slug: "depannage-plomberie-toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>dépannage plomberie à Toulouse</Link>,{" "}
+            <Link to="/intervention/$ville" params={{ ville: "toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>dépannage plomberie à Toulouse</Link>,{" "}
             <Link to="/services/$slug" params={{ slug: "urgence-plombier-toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>plombier urgence à Toulouse 24h/24</Link>,{" "}
             <Link to="/services/$slug" params={{ slug: "plombier-chauffagiste-toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>plombier chauffagiste à Toulouse</Link>,{" "}
             <Link to="/services/$slug" params={{ slug: "entretien-chaudiere-toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>entretien de chaudière à Toulouse</Link>{" "}

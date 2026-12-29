@@ -148,7 +148,7 @@ export const services: ServiceFiche[] = [
           "**Réparation immédiate** : dès signature, je répare avec les pièces de mon camion (raccords, joints, groupes de sécurité, thermostats, furet).",
           "**Facture claire et garantie 2 ans** : remise en eau, nettoyage et garantie 2 ans pièces et main-d'œuvre."
         ],
-        "after": "Pour une panne non urgente en semaine, consultez ma page [dépannage plomberie à Toulouse](/services/depannage-plomberie-toulouse)."
+        "after": "Pour une panne non urgente en semaine, consultez ma page [dépannage plomberie à Toulouse](/intervention/toulouse)."
       },
       {
         "h2": "Combien coûte une urgence la nuit ou le week-end ?",
@@ -202,7 +202,7 @@ export const services: ServiceFiche[] = [
     "aLireAussi": [
       {
         "label": "Dépannage plomberie à Toulouse",
-        "to": "/services/depannage-plomberie-toulouse"
+        "to": "/intervention/toulouse"
       },
       {
         "label": "Débouchage canalisation",
@@ -994,179 +994,6 @@ export const services: ServiceFiche[] = [
     "ctaLead": "Appelez-moi au 06 50 57 96 20 ou décrivez votre projet en ligne. Je me déplace gratuitement à Muret, Toulouse et en Haute-Garonne pour chiffrer votre salle de bain."
   },
   {
-    "slug": "depannage-plomberie-toulouse",
-    "titre": "Dépannage plomberie Toulouse",
-    "sousTitre": "Dépannage plomberie à Toulouse, de jour comme de nuit",
-    "metaTitle": "Dépannage plomberie Toulouse 24h/24 - Devis gratuit | Nino",
-    "metaDescription": "Dépannage plomberie à Toulouse 24h/24 7j/7 : fuite, WC bouché, chauffe-eau. Artisan basé à Muret, 20 ans de métier. Devis gratuit, garantie 2 ans. 06 50 57 96 20.",
-    "h1": "Dépannage plomberie à Toulouse : 24h/24, par un artisan",
-    "serviceType": "Dépannage de plomberie",
-    "areaServed": [
-      "Toulouse",
-      "Muret",
-      "Colomiers",
-      "Blagnac",
-      "Tournefeuille",
-      "Portet-sur-Garonne",
-      "Cugnaux",
-      "Balma",
-      "Plaisance-du-Touch",
-      "Ramonville-Saint-Agne"
-    ],
-    "heroImage": "/realisations/photo-02.jpg",
-    "enBref": "J'assure le dépannage de plomberie à Toulouse et en Haute-Garonne, 24h/24 et 7j/7 : fuite d'eau, WC ou évier bouché, chauffe-eau en panne, robinetterie, chasse d'eau et chaudière. Artisan indépendant basé à Muret avec plus de 20 ans de métier (4,2/5 sur 100 avis), devis gratuit signé avant travaux et garantie 2 ans.",
-    "description": "Un robinet qui fuit, une chasse d'eau qui coule en continu, un WC bouché ou un chauffe-eau froid : à Toulouse, j'interviens personnellement avec mon camion-atelier. Vous m'appelez en direct au 06 50 57 96 20, sans plateforme.",
-    "details": [
-      "Réparation de fuite sur robinet, siphon, raccord ou canalisation",
-      "Débouchage de WC, évier, lavabo et douche au furet",
-      "Dépannage de chauffe-eau et remplacement de groupe de sécurité",
-      "Réparation de chasse d'eau qui coule ou ne remplit plus",
-      "Dépannage de chaudière et purge de radiateurs froids",
-      "Remplacement de robinetterie, mitigeurs et vannes d'arrêt"
-    ],
-    "prix": "Devis gratuit validé avec vous avant travaux, garantie 2 ans pièces et main-d'œuvre",
-    "urgence": true,
-    "icon": "Wrench",
-    "seoContent": [
-      "Depuis mon atelier du 11 rue François Arago à [Muret](/intervention/muret), j'ai réalisé plus de 150 interventions à [Toulouse](/intervention/toulouse) sur trois ans. En immeuble ancien comme en résidence récente, une panne de plomberie bien décrite au téléphone se règle souvent en un seul passage grâce aux pièces que je garde dans mon camion."
-    ],
-    "sections": [
-      {
-        "h2": "Quelle panne avez-vous ?",
-        "text": "Identifiez votre panne dans ce tableau pour connaître le bon geste immédiat et la page dédiée :",
-        "tableHeaders": [
-          "Panne constatée",
-          "Action immédiate & service associé"
-        ],
-        "table": [
-          {
-            "col1": "**Fuite d'eau** (robinet, tuyau, plafond)",
-            "col2": "Fermez la vanne d'arrêt, épongez et consultez ma page [recherche et réparation de fuite](/services/fuite-d-eau)."
-          },
-          {
-            "col1": "**WC bouché** (eau qui monte dans la cuvette)",
-            "col2": "Ne tirez plus la chasse, n'utilisez pas d'acide. Voir mon service [débouchage de WC et canalisation](/services/debouchage)."
-          },
-          {
-            "col1": "**Évier ou lavabo bouché** (eau stagnante)",
-            "col2": "Videz le siphon avec une bassine ; si le bouchon est dans le mur, j'interviens au furet ([débouchage](/services/debouchage))."
-          },
-          {
-            "col1": "**Chauffe-eau en panne** (plus d'eau chaude ou fuite)",
-            "col2": "Vérifiez le disjoncteur au tableau électrique puis consultez ma page [chauffe-eau et cumulus](/services/chauffe-eau)."
-          },
-          {
-            "col1": "**Chaudière en sécurité** (code erreur, arrêt)",
-            "col2": "Vérifiez que la pression est entre 1 et 1,5 bar et relevez le code défaut ([chauffage et chaudière](/services/chauffage-chaudiere))."
-          },
-          {
-            "col1": "**Radiateur froid** (haut froid ou radiateur glacé)",
-            "col2": "Purgez l'air ou faites débloquer le robinet thermostatique et équilibrer le circuit ([chauffage](/services/chauffage-chaudiere))."
-          }
-        ]
-      },
-      {
-        "h2": "Ce qui se passe quand vous appelez",
-        "text": "Chaque dépannage suit exactement les quatre mêmes étapes :",
-        "numbered": true,
-        "bullets": [
-          "**Appel direct avec moi au 06 50 57 96 20** : vous me décrivez la panne, je vous indique comment couper l'eau si nécessaire et nous fixons mon heure de passage.",
-          "**Diagnostic précis sur place** : j'examine l'installation et je vous montre la pièce défectueuse ou l'origine de la fuite.",
-          "**Devis gratuit signé avant travaux** : j'inscris le détail des pièces et de la main-d'œuvre sur un devis écrit. Rien ne commence sans votre signature.",
-          "**Réparation garantie 2 ans** : j'effectue la réparation proprement, je remets en eau pour contrôler l'étanchéité et vous bénéficiez de ma garantie 2 ans pièces et main-d'œuvre."
-        ]
-      },
-      {
-        "h2": "Les pannes que je traite le plus à Toulouse",
-        "text": "Le bâti toulousain a ses particularités selon l'âge des immeubles et des maisons. Voici les cinq dépannages les plus fréquents sur lesquels j'interviens :",
-        "bullets": [
-          "**À Saint-Cyprien** : dans les immeubles anciens proches de la Garonne, je remplace souvent des robinets d'arrêt grippés par le calcaire et je répare des fuites sur d'anciennes soudures cuivre sous évier.",
-          "**Aux Minimes** : dans les toulousaines et maisons de ville, j'interviens régulièrement pour des groupes de sécurité de chauffe-eau qui coulent en continu et des détartrages de ballons électriques.",
-          "**Aux Carmes** : dans les appartements de caractère aux colonnes étroites, je débouche au furet mécanique des évacuations de WC et de cuisine engorgées sans abîmer les parquets ni les coffrages.",
-          "**À Rangueil** : dans les studios étudiants et résidences, je répare les mécanismes de chasse d'eau qui fuient jour et nuit et je remplace les mitigeurs de douche ou de lavabo cassés.",
-          "**Au Capitole** : en hypercentre, je recherche et répare les fuites encastrées derrière les cloisons de salle de bain avant qu'elles ne tachent le plafond de l'étage inférieur."
-        ],
-        "after": "Si l'eau inonde déjà votre sol la nuit ou le dimanche, passez par ma page [plombier urgence à Toulouse](/services/urgence-plombier-toulouse)."
-      },
-      {
-        "h2": "Délais d'intervention",
-        "text": "En partant de [Muret](/intervention/muret) par l'A64 et le périphérique, je rejoins rapidement l'ensemble des quartiers de [Toulouse](/intervention/toulouse) ainsi que [Colomiers](/intervention/colomiers), [Blagnac](/intervention/blagnac) et [Tournefeuille](/intervention/tournefeuille). Je vous confirme toujours mon créneau réel dès votre appel."
-      },
-      {
-        "h2": "Combien coûte un dépannage ?",
-        "text": "Mon devis est gratuit et validé avec vous avant toute intervention. Les ordres de prix dépendent de la nature de la réparation : déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC. Consultez l'ensemble des informations tarifaires sur ma page [tarifs plombier à Muret et Toulouse](/tarifs)."
-      },
-      {
-        "h2": "Pourquoi un artisan plutôt qu'une plateforme",
-        "text": "Quand vous cliquez sur une annonce de plateforme nationale, votre appel tombe dans un standard qui revend votre adresse à un sous-traitant contre une forte commission. Le technicien envoyé sur place doit gonfler la facture pour rentabiliser sa course. En m'appelant, vous parlez directement à l'artisan qui se déplace, qui chiffre au juste prix et qui garantit personnellement son travail pendant 2 ans."
-      }
-    ],
-    "temoignage": {
-      "nom": "Coralie L.",
-      "service": "Dépannage & débouchage",
-      "texte": "Je recommande Nino sans hésiter, que j'ai contacté pour venir déboucher mon évier et réparer une fuite. Il est arrivé dans l'heure qui a suivi mon appel et a été très efficace."
-    },
-    "photos": [
-      {
-        "src": "/realisations/photo-02.jpg",
-        "alt": "Dépannage de robinetterie et colonne de douche à Toulouse",
-        "legende": "Toulouse : remplacement et contrôle d'étanchéité d'une colonne de douche thermostatique."
-      },
-      {
-        "src": "/realisations/photo-03.jpg",
-        "alt": "Réparation de mitigeur et vidage sous vasque en dépannage à Muret",
-        "legende": "Muret : remise en état du mitigeur et de l'évacuation sous meuble vasque."
-      },
-      {
-        "src": "/realisations/photo-06.jpg",
-        "alt": "Dépannage plomberie sur douche et arrivée d'eau à Toulouse",
-        "legende": "Toulouse : réglage de pression et remplacement d'un mitigeur mural."
-      }
-    ],
-    "faq": [
-      {
-        "question": "Combien coûte un dépannage de plomberie à Toulouse ?",
-        "reponse": "Le tarif dépend de la pièce à réparer ou du bouchon à extraire (déplacement et diagnostic à 130 € TTC, fuite simple à partir de 130 € TTC, WC ou évier bouché à 140 € TTC). Dans tous les cas, j'établis un devis gratuit sur place et vous validez le prix avant le début des travaux."
-      },
-      {
-        "question": "Quel est votre délai d'intervention à Toulouse ?",
-        "reponse": "Mon délai dépend de votre quartier et des interventions en cours. Je vous donne toujours mon heure d'arrivée exacte dès votre appel au 06 50 57 96 20."
-      },
-      {
-        "question": "Intervenez-vous la nuit, le week-end et les jours fériés ?",
-        "reponse": "Oui, je suis joignable 24h/24 et 7j/7. Toute majoration éventuelle de nuit ou de week-end est annoncée clairement avant mon intervention et écrite sur le devis."
-      },
-      {
-        "question": "Le devis est-il vraiment gratuit et sans engagement ?",
-        "reponse": "Oui. Je diagnostique la panne et je vous présente mon devis gratuit avant de commencer quoi que ce soit. Vous êtes libre d'accepter ou non."
-      },
-      {
-        "question": "Quelle garantie couvre vos dépannages ?",
-        "reponse": "Toutes mes réparations de plomberie et de chauffage sont garanties 2 ans, pièces et main-d'œuvre."
-      }
-    ],
-    "aLireAussi": [
-      {
-        "label": "Plombier urgence à Toulouse",
-        "to": "/services/urgence-plombier-toulouse"
-      },
-      {
-        "label": "Débouchage canalisation",
-        "to": "/services/debouchage"
-      },
-      {
-        "label": "Recherche de fuite d'eau",
-        "to": "/services/fuite-d-eau"
-      },
-      {
-        "label": "Tarifs plombier à Muret et Toulouse",
-        "to": "/tarifs"
-      }
-    ],
-    "ctaH2": "Une urgence maintenant ?",
-    "ctaLead": "Appelez-moi directement au 06 50 57 96 20. Je vous réponds 24h/24 et 7j/7 à Toulouse et Muret, avec devis gratuit validé avant travaux."
-  },
-  {
     "slug": "entretien-chaudiere-toulouse",
     "titre": "Entretien chaudière Toulouse",
     "sousTitre": "Entretien annuel de chaudière à Toulouse et Muret",
@@ -1903,6 +1730,25 @@ export const services: ServiceFiche[] = [
     "ctaH2": "Une urgence ou un devis ?"
   }
 ]
+
+export type CarteService = Pick<ServiceFiche, "slug" | "titre" | "sousTitre" | "description" | "icon" | "urgence"> & { to: string }
+
+/** Cartes services des listes. « Dépannage plomberie Toulouse » mène à la page Toulouse, qui a repris son contenu. */
+export const cartesServices: CarteService[] = services
+  .filter((s) => s.listed !== false)
+  .flatMap((s) => {
+    const carte: CarteService = { slug: s.slug, titre: s.titre, sousTitre: s.sousTitre, description: s.description, icon: s.icon, urgence: s.urgence, to: `/services/${s.slug}` }
+    if (s.slug !== "renovation-salle-de-bain") return [carte]
+    return [carte, {
+      slug: "depannage-plomberie-toulouse",
+      titre: "Dépannage plomberie Toulouse",
+      sousTitre: "Dépannage plomberie à Toulouse, de jour comme de nuit",
+      description: "Un robinet qui fuit, une chasse d'eau qui coule en continu, un WC bouché ou un chauffe-eau froid : à Toulouse, j'interviens personnellement avec mon camion-atelier. Vous m'appelez en direct au 06 50 57 96 20, sans plateforme.",
+      icon: "Wrench",
+      urgence: true,
+      to: "/intervention/toulouse",
+    }]
+  })
 
 export function getServiceBySlug(slug: string): ServiceFiche | undefined {
   return services.find((s) => s.slug === slug)
