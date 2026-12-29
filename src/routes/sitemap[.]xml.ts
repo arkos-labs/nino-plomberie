@@ -16,11 +16,18 @@ const LASTMOD = {
   blog: "2026-11-03",
 }
 
+// Pages modifiées après la date commune de leur groupe
+const LASTMOD_PAGE: Record<string, string> = {
+  "/intervention/toulouse": "2026-12-29",
+  "/services/renovation-salle-de-bain": "2026-12-29",
+  "/services/chauffage-chaudiere": "2026-12-29",
+}
+
 function url(loc: string, lastmod: string, priority = "0.5", changefreq = "monthly") {
   return `
   <url>
     <loc>${SITE_URL}${loc}</loc>
-    <lastmod>${lastmod}</lastmod>
+    <lastmod>${LASTMOD_PAGE[loc] ?? lastmod}</lastmod>
     <changefreq>${changefreq}</changefreq>
     <priority>${priority}</priority>
   </url>`
