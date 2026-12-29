@@ -372,7 +372,8 @@ function HomePage() {
             <Link to="/services/$slug" params={{ slug: "plombier-chauffagiste-toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>plombier chauffagiste à Toulouse</Link>,{" "}
             <Link to="/services/$slug" params={{ slug: "entretien-chaudiere-toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>entretien de chaudière à Toulouse</Link>{" "}
             et{" "}
-            <Link to="/services/$slug" params={{ slug: "renovation-salle-de-bain-toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>rénovation de salle de bain à Toulouse</Link>.
+            <Link to="/services/$slug" params={{ slug: "renovation-salle-de-bain-toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>rénovation de salle de bain à Toulouse</Link>. Chaudière à réviser ou en panne :{" "}
+            <Link to="/services/$slug" params={{ slug: "chauffage-chaudiere" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>entretien chaudière à Toulouse</Link>.
           </p>
         </div>
       </section>
@@ -610,7 +611,8 @@ function HomePage() {
                 <Link to="/intervention/$ville" params={{ ville: "tournefeuille" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>Tournefeuille</Link>,{" "}
                 <Link to="/intervention/$ville" params={{ ville: "cugnaux" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>Cugnaux</Link>{" "}
                 et{" "}
-                <Link to="/intervention/$ville" params={{ ville: "portet-sur-garonne" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>Portet-sur-Garonne</Link>.
+                <Link to="/intervention/$ville" params={{ ville: "portet-sur-garonne" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>Portet-sur-Garonne</Link>. Une panne en ville ? Voyez ma page{" "}
+                <Link to="/intervention/$ville" params={{ ville: "toulouse" }} style={{ color: "var(--brand-600)", fontWeight: 600 }}>dépannage plomberie à Toulouse</Link>.
               </p>
 
               {/* Questions fréquentes intégrées sous H3 pour respecter la hiérarchie H2 */}

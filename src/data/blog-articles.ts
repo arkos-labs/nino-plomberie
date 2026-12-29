@@ -1921,7 +1921,7 @@ L'idée n'est pas de vous décourager de bricoler, mais de savoir où s'arrête 
 
 ## Quand appeler un plombier
 
-Appelez sans attendre si la fuite continue malgré l'arrêt de l'arrivée d'eau, si l'eau atteint un tableau électrique, si plusieurs appareils refoulent en même temps, si la chaudière reste en défaut ou si vous ne trouvez pas l'origine du problème. Pour ces situations, je me déplace à Toulouse, Muret et en Haute-Garonne, en 24h/24 et 7j/7 pour les urgences.
+Appelez sans attendre si la fuite continue malgré l'arrêt de l'arrivée d'eau, si l'eau atteint un tableau électrique, si plusieurs appareils refoulent en même temps, si la chaudière reste en défaut ou si vous ne trouvez pas l'origine du problème. Pour ces situations, je me déplace à Toulouse, Muret et en Haute-Garonne, en 24h/24 et 7j/7 pour les urgences. Tout est détaillé sur ma page [plombier urgence à Toulouse](/intervention/toulouse).
 
 Pour un problème moins urgent, vous pouvez aussi [demander un devis gratuit](/contact) : je me déplace pour établir un diagnostic clair avant toute intervention. Les pages détaillées de mes [interventions de débouchage](/services/debouchage), de [recherche de fuite](/services/fuite-d-eau) et de [dépannage chauffage et chaudière](/services/chauffage-chaudiere) vous donnent le détail de chaque prestation.
 

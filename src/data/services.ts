@@ -1202,7 +1202,8 @@ export const services: ServiceFiche[] = [
       },
       {
         "h2": "Entretien ou dépannage : comment savoir ?",
-        "text": "Un entretien annuel se fait sur une chaudière qui fonctionne normalement, dans le but de la nettoyer et de prévenir les pannes. En revanche, si votre chaudière affiche déjà un code erreur, s'arrête toute seule, perd de la pression chaque jour ou ne donne plus d'eau chaude, il ne s'agit plus d'un simple entretien mais d'un dépannage : consultez alors ma page [chauffage et dépannage de chaudière](/services/chauffage-chaudiere) ou ma page [plombier chauffagiste à Toulouse](/services/plombier-chauffagiste-toulouse)."
+        "text": "Un entretien annuel se fait sur une chaudière qui fonctionne normalement, dans le but de la nettoyer et de prévenir les pannes. En revanche, si votre chaudière affiche déjà un code erreur, s'arrête toute seule, perd de la pression chaque jour ou ne donne plus d'eau chaude, il ne s'agit plus d'un simple entretien mais d'un dépannage : consultez alors ma page [chauffage et dépannage de chaudière](/services/chauffage-chaudiere) ou ma page [plombier chauffagiste à Toulouse](/services/plombier-chauffagiste-toulouse).",
+        "after": "Votre chaudière est déjà en panne ? Voyez ma page [dépannage chaudière à Toulouse](/services/chauffage-chaudiere)."
       }
     ],
     "photos": [

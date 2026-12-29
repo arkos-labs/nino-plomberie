@@ -18,6 +18,8 @@ export type ZoneSection = {
   numbered?: boolean
   faq?: Array<{ q: string; a: string }>
   photos?: ZonePhoto[]
+  /** Noms d'avis déjà publiés dans data/avis.ts, affichés mot pour mot */
+  avis?: string[]
 }
 
 export type ZoneContent = {
@@ -74,25 +76,30 @@ export const zoneContent: Record<string, ZoneContent> = {
         "photos": [
           {
             "src": "/realisations/photo-09.jpg",
-            "alt": "Meuble double vasque et miroir LED posés dans une salle de bain à Toulouse par Nino Plomberie",
+            "alt": "Intervention plomberie à Toulouse — rénovation de salle de bain : meuble double vasque et miroir LED",
             "legende": "Rénovation de salle de bain à Toulouse : meuble double vasque et miroir LED."
           },
           {
             "src": "/realisations/photo-14.jpg",
-            "alt": "Douche avec verrière et niche éclairée réalisée à Toulouse par Nino Plomberie",
+            "alt": "Intervention plomberie à Toulouse — création de douche à l'italienne avec verrière et niche éclairée",
             "legende": "Création de douche à l'italienne avec verrière et niche éclairée à Toulouse."
           },
           {
             "src": "/realisations/photo-02.jpg",
-            "alt": "Colonne de douche thermostatique installée dans un appartement à Toulouse",
+            "alt": "Intervention plomberie à Toulouse — pose de colonne de douche thermostatique et faïence",
             "legende": "Pose de colonne de douche thermostatique et faïence à Toulouse."
           },
           {
             "src": "/realisations/photo-10.jpg",
-            "alt": "Receveur extra-plat et paroi coulissante posés à Toulouse par Nino Plomberie",
+            "alt": "Intervention plomberie à Toulouse — remplacement de baignoire par un receveur extra-plat",
             "legende": "Remplacement de baignoire par un receveur extra-plat à Toulouse."
           }
         ]
+      },
+      {
+        "h2": "Ce que mes clients disent de mes dépannages",
+        "text": "Trois avis publiés par mes clients sur ma fiche Google :",
+        "avis": ["Nicolas N.", "Coralie L.", "Cynthia M."]
       },
       {
         "h2": "Pourquoi la plomberie toulousaine n'est pas celle de Muret",
